@@ -1,0 +1,87 @@
+{
+  "elements": [
+    {
+      "center": {
+        "lat": 38.5488831,
+        "lon": -121.7471495
+      },
+      "id": 28310821,
+      "tags": {
+        "addr:housenumber": "646",
+        "addr:street": "A Street",
+        "amenity": "community_centre",
+        "building": "civic",
+        "name": "Davis Senior Center",
+        "source": "survey"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5567291,
+        "lon": -121.7478353
+      },
+      "id": 34686114,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "civic",
+        "name": "Veterans Memorial Building"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6538078,
+        "lon": -121.7640763
+      },
+      "id": 270124366,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Woodland Community & Senior Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5465994,
+        "lon": -121.7504837
+      },
+      "id": 305748245,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "10",
+        "addr:postcode": "95616",
+        "addr:street": "College Park",
+        "amenity": "community_centre",
+        "building": "university",
+        "name": "International House Davis",
+        "note": "Non-profit organization supporting global community and cross-cultural exchange. Holds language classes and internationally-focused events.",
+        "operator": "UC Davis",
+        "phone": "+1-530-753-5007",
+        "website": "http://www.internationalhousedavis.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5453882,
+        "lon": -121.7656477
+      },
+      "id": 1092546556,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "yes",
+        "community_centre": "orchard_park_north_community_center"
+      },
+      "type": "way"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:10:43Z"
+  },
+  "version": 0.6
+}

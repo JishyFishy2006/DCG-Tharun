@@ -1,0 +1,755 @@
+{
+  "elements": [
+    {
+      "id": 358822693,
+      "lat": 38.6751825,
+      "lon": -121.774686,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "21",
+        "gnis:feature_id": "1703125",
+        "name": "Christian Church of Woodland",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822697,
+      "lat": 38.6751825,
+      "lon": -121.7721859,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "mormon",
+        "ele": "21",
+        "gnis:feature_id": "1703127",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822699,
+      "lat": 38.6796268,
+      "lon": -121.7691304,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "20",
+        "gnis:feature_id": "1703128",
+        "name": "Church of the Nazarene",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822751,
+      "lat": 38.6763517,
+      "lon": -121.7715528,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "21",
+        "gnis:feature_id": "1703160",
+        "name": "Greater Second Baptist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822760,
+      "lat": 38.6754602,
+      "lon": -121.7882975,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "24",
+        "gnis:feature_id": "1703168",
+        "name": "Holy Rosary Convent",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822768,
+      "lat": 38.678238,
+      "lon": -121.7671858,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "jehovahs_witness",
+        "ele": "20",
+        "gnis:feature_id": "1703172",
+        "name": "Kingdom Hall of Jehovahs Witnesses",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822804,
+      "lat": 38.6767741,
+      "lon": -121.7796596,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "22",
+        "gnis:feature_id": "1703196",
+        "name": "Saint Johns United Church of Christ",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822807,
+      "lat": 38.6751825,
+      "lon": -121.7716304,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "21",
+        "gnis:feature_id": "1703197",
+        "name": "Saint Lukes Episcopal Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822809,
+      "lat": 38.6737051,
+      "lon": -121.7780226,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "22",
+        "gnis:feature_id": "1703198",
+        "name": "New Life Community Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831828,
+      "lat": 38.4471306,
+      "lon": -121.8369074,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "mormon",
+        "ele": "21",
+        "gnis:feature_id": "1799882",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831834,
+      "lat": 38.4401864,
+      "lon": -121.8230179,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "19",
+        "gnis:feature_id": "1799884",
+        "name": "Cornerstone Baptist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831840,
+      "lat": 38.4526861,
+      "lon": -121.8282961,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "19",
+        "gnis:feature_id": "1799890",
+        "name": "Dixon Neighborhood Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831842,
+      "lat": 38.4526861,
+      "lon": -121.824407,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "19",
+        "gnis:feature_id": "1799893",
+        "name": "Family Christian Center"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831879,
+      "lat": 38.4454011,
+      "lon": -121.8209769,
+      "tags": {
+        "addr:city": "Dixon",
+        "addr:housenumber": "105",
+        "addr:postcode": "95620",
+        "addr:state": "CA",
+        "addr:street": "South 2nd Street",
+        "amenity": "place_of_worship",
+        "denomination": "roman_catholic",
+        "diocese": "Sacramento",
+        "ele": "19",
+        "gnis:feature_id": "1799933",
+        "name": "Saint Peter Catholic Church",
+        "phone": "+1 707-678-9424",
+        "religion": "christian",
+        "website": "https://www.stpeterschurchdixon.com"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1192382300,
+      "lat": 38.5510163,
+      "lon": -121.7458088,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "317",
+        "addr:postcode": "95616",
+        "addr:street": "East 8th Street",
+        "amenity": "place_of_worship",
+        "denomination": "lutheran",
+        "name": "Davis Lutheran Church",
+        "phone": "+1-530-756-5052",
+        "religion": "christian",
+        "website": "https://www.davislc.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1192384606,
+      "lat": 38.557807,
+      "lon": -121.6948987,
+      "tags": {
+        "addr:housenumber": "315",
+        "addr:street": "Mace Boulevard",
+        "amenity": "place_of_worship",
+        "denomination": "evangelical",
+        "name": "University Covenant Church",
+        "religion": "christian",
+        "source": "local_knowledge",
+        "website": "https://www.ucov.com/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4580512394,
+      "lat": 38.5463,
+      "lon": -121.8003822,
+      "tags": {
+        "addr:housenumber": "38141",
+        "addr:postcode": "95616",
+        "addr:street": "Russell Boulevard",
+        "amenity": "place_of_worship",
+        "check_date": "2024-04-26",
+        "denomination": "baptist",
+        "name": "First Baptist Church of Davis, California",
+        "name:en": "First Baptist Church of Davis, California",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5601074897,
+      "lat": 38.5504802,
+      "lon": -121.7167299,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Gracepoint Davis Church",
+        "religion": "christian",
+        "website": "http://gracepointdavis.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5631031272,
+      "lat": 38.5597881,
+      "lon": -121.7525833,
+      "tags": {
+        "addr:housenumber": "1801",
+        "addr:street": "Oak Ave",
+        "amenity": "place_of_worship",
+        "name": "Christ Church Davis",
+        "phone": "+1-530-746-2146",
+        "religion": "christian",
+        "website": "https://www.christchurchdavis.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6180225134,
+      "lat": 38.663712,
+      "lon": -121.8017162,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "presbyterian",
+        "name": "Woodland Presbyterian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6180243167,
+      "lat": 38.6656285,
+      "lon": -121.7751971,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "lutheran",
+        "name": "American Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6180243168,
+      "lat": 38.6801449,
+      "lon": -121.7670635,
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "muslim"
+      },
+      "type": "node"
+    },
+    {
+      "id": 7707665388,
+      "lat": 38.5556581,
+      "lon": -121.7478651,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "1275",
+        "addr:postcode": "95616",
+        "addr:state": "CA",
+        "addr:street": "B Street",
+        "amenity": "place_of_worship",
+        "denomination": "roman_catholic",
+        "diocese": "Sacramento",
+        "name": "Saint James Catholic Church",
+        "phone": "+1 530-756-3636",
+        "religion": "christian",
+        "website": "https://www.stjamesdavis.org"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12761025588,
+      "lat": 38.6741845,
+      "lon": -121.7644581,
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "islamic"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 38.5443677,
+        "lon": -121.7469156
+      },
+      "id": 45212573,
+      "tags": {
+        "addr:housenumber": "328",
+        "addr:street": "A Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Sam Len Hillel House",
+        "religion": "jewish",
+        "website": "https://hillelhouse.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5465108,
+        "lon": -121.756333
+      },
+      "id": 254084682,
+      "tags": {
+        "addr:housenumber": "539",
+        "addr:street": "Russell Boulevard",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Islamic Center of Davis",
+        "religion": "muslim",
+        "source": "local knowledge",
+        "website": "https://www.davismasjid.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5469913,
+        "lon": -121.7441172
+      },
+      "id": 254569247,
+      "tags": {
+        "addr:housenumber": "411",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "name": "Newman Catholic Center",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.547058,
+        "lon": -121.7437694
+      },
+      "id": 254569250,
+      "tags": {
+        "addr:housenumber": "413",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "name": "Newman House",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5586235,
+        "lon": -121.7590365
+      },
+      "id": 256261740,
+      "tags": {
+        "addr:housenumber": "1715",
+        "addr:street": "Anderson Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Congregation Bet Haverim",
+        "religion": "jewish",
+        "source": "Davis_Wiki",
+        "website": "https://www.bethaverim.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6763104,
+        "lon": -121.7797544
+      },
+      "id": 270510756,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6760577,
+        "lon": -121.773568
+      },
+      "id": 270510800,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "seventh_day_adventist",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.679768,
+        "lon": -121.7721799
+      },
+      "id": 270513457,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "methodist",
+        "name": "Woodland Methodist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6785713,
+        "lon": -121.7777917
+      },
+      "id": 270513483,
+      "tags": {
+        "addr:city": "Woodland",
+        "addr:housenumber": "301",
+        "addr:postcode": "95695",
+        "addr:state": "CA",
+        "addr:street": "Walnut Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "diocese": "Sacramento",
+        "ele": "21",
+        "name": "Holy Rosary Catholic Church",
+        "phone": "+1 530-662-2805",
+        "religion": "christian",
+        "website": "https://www.holyrosary.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6760166,
+        "lon": -121.7716236
+      },
+      "id": 270513959,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Church of the Living Word"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5572308,
+        "lon": -121.758176
+      },
+      "id": 303264201,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "1620",
+        "addr:postcode": "95616",
+        "addr:street": "Anderson Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "methodist",
+        "name": "Davis United Methodist Church",
+        "phone": "+1-530-756-2170",
+        "religion": "christian",
+        "website": "https://www.davisumc.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5467731,
+        "lon": -121.7711412
+      },
+      "id": 386422937,
+      "tags": {
+        "addr:housenumber": "1701",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "name": "Lutheran Church of the Incarnation",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.550285,
+        "lon": -121.755167
+      },
+      "id": 391848109,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.662713,
+        "lon": -121.7943291
+      },
+      "id": 394806128,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "name": "St. Paul's Lutheran Church and Preschool",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6617441,
+        "lon": -121.7928316
+      },
+      "id": 394808949,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "mormon",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5480914,
+        "lon": -121.7432098
+      },
+      "id": 410980081,
+      "tags": {
+        "addr:housenumber": "510",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "christ_scientist",
+        "name": "First Church of Christ Scientist",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5472058,
+        "lon": -121.7439663
+      },
+      "id": 412588353,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5471641,
+        "lon": -121.7438587
+      },
+      "id": 412588382,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5471645,
+        "lon": -121.7442323
+      },
+      "id": 412588395,
+      "tags": {
+        "addr:housenumber": "514",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.675374,
+        "lon": -121.7937014
+      },
+      "id": 479820274,
+      "tags": {
+        "addr:city": "Woodland",
+        "addr:housenumber": "506",
+        "addr:postcode": "95695",
+        "addr:state": "CA",
+        "addr:street": "Cottonwood Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "name": "Calvary Baptist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4459165,
+        "lon": -121.811168
+      },
+      "id": 732809859,
+      "tags": {
+        "addr:housenumber": "955",
+        "amenity": "place_of_worship",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5466841,
+        "lon": -121.8279705
+      },
+      "id": 1149555188,
+      "tags": {
+        "addr:housenumber": "36681",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "jehovahs_witness",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4468238,
+        "lon": -121.8253949
+      },
+      "id": 1290331817,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "methodist",
+        "ele": "20",
+        "gnis:feature_id": "1799889",
+        "name": "Dixon Methodist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5442042,
+        "lon": -121.8021495
+      },
+      "id": 1340896216,
+      "tags": {
+        "addr:housenumber": "27173",
+        "addr:postcode": "95616",
+        "addr:street": "County Road 98",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "email": "gvcc@gracevalley.org",
+        "name": "Grace Valley Christian Center",
+        "name:en": "Grace Valley Christian Center",
+        "source": "microsoft/BuildingFootprints",
+        "website": "https://www.gracevalley.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5452538,
+        "lon": -121.7982851
+      },
+      "id": 1340896518,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "27074",
+        "addr:postcode": "95616",
+        "addr:street": "Patwin Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Unitarian Universalist Church Of Davis",
+        "phone": "+1-530-753-2581",
+        "religion": "unitarian_universalist",
+        "source": "microsoft/BuildingFootprints",
+        "website": "https://uudavis.org/"
+      },
+      "type": "way"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:11:50Z"
+  },
+  "version": 0.6
+}

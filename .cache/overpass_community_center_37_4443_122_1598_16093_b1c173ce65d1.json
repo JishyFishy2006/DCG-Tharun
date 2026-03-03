@@ -1,0 +1,632 @@
+{
+  "elements": [
+    {
+      "id": 1262531733,
+      "lat": 37.4529787,
+      "lon": -122.1754146,
+      "tags": {
+        "amenity": "community_centre",
+        "name": "Burgess Sports Center"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2641042494,
+      "lat": 37.3796915,
+      "lon": -122.1189319,
+      "tags": {
+        "addr:housenumber": "141",
+        "amenity": "community_centre",
+        "name": "Silicon Velley Meditation Center",
+        "source": "photograph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5031346686,
+      "lat": 37.3982565,
+      "lon": -122.0928589,
+      "tags": {
+        "amenity": "community_centre",
+        "community_centre": "youth_centre",
+        "community_centre:for": "juvenile",
+        "name": "The View Teen Center",
+        "opening_hours": "Mo-Th 13:00-17:00; Fr,Sa 13:00-18:00",
+        "operator": "City of Mountain View",
+        "website": "https://www.mountainview.gov/depts/cs/rec/youthandteens/teens/theviewteencenter/default.asp"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5935224397,
+      "lat": 37.5375647,
+      "lon": -122.2358523,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "797",
+        "addr:postcode": "94065",
+        "addr:state": "CA",
+        "addr:street": "Redwood Shores Parkway",
+        "amenity": "community_centre",
+        "internet_access": "wlan",
+        "name": "Sandpiper Community Center",
+        "operator": "Redwood City, CA"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6920713360,
+      "lat": 37.4247727,
+      "lon": -122.1699817,
+      "tags": {
+        "alt_name": "A3C Clubhouse",
+        "amenity": "community_centre",
+        "club": "student",
+        "level": "2",
+        "name": "Asian American Activities Center",
+        "short_name": "A\u00b3C",
+        "website": "https://a3c.stanford.edu/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6920713361,
+      "lat": 37.4252967,
+      "lon": -122.1697001,
+      "tags": {
+        "amenity": "community_centre",
+        "club": "student",
+        "level": "-1",
+        "name": "El Centro Chicano y Latino",
+        "name:es": "El Centro Chicano y Latino",
+        "old_name": "El Centro Chicano",
+        "old_name:es": "El Centro Chicano",
+        "website": "https://elcentro.stanford.edu/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 7165706935,
+      "lat": 37.4250457,
+      "lon": -122.1717069,
+      "tags": {
+        "amenity": "community_centre",
+        "level": "0",
+        "name": "Women\u2019s Community Center",
+        "short_name": "WCC",
+        "website": "https://wcc.stanford.edu/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 7165706936,
+      "lat": 37.4251214,
+      "lon": -122.1716841,
+      "tags": {
+        "amenity": "community_centre",
+        "lgbtq": "primary",
+        "name": "Lesbian, Gay, Bisexual, Transgender Community Resources Center",
+        "short_name": "LGBT-CRC"
+      },
+      "type": "node"
+    },
+    {
+      "id": 7165706938,
+      "lat": 37.4250876,
+      "lon": -122.1716943,
+      "tags": {
+        "amenity": "community_centre",
+        "lgbtq": "primary",
+        "name": "QSpot",
+        "website": "https://queer.stanford.edu/center/qspot/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 13247232534,
+      "lat": 37.517101,
+      "lon": -122.2848226,
+      "tags": {
+        "amenity": "community_centre",
+        "community_centre": "community_hall",
+        "name": "Campus Center"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 37.4242076,
+        "lon": -122.170959
+      },
+      "id": 26252222,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "459",
+        "addr:postcode": "94305",
+        "addr:state": "CA",
+        "addr:street": "Lagunita Drive",
+        "amenity": "community_centre",
+        "building": "university",
+        "community_centre": "student_union",
+        "community_centre:for": "student",
+        "ele": "35",
+        "gnis:feature_id": "1669799",
+        "loc_name": "Tresidder",
+        "name": "Tresidder Memorial Union",
+        "operator": "Stanford University",
+        "operator:type": "private_non_profit",
+        "operator:wikidata": "Q41506",
+        "source": "USGS Geonames"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4165031,
+        "lon": -122.1083515
+      },
+      "id": 38169413,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4000",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "community_centre",
+        "gnis:feature_id": "2123278",
+        "name": "Cubberley Community Center",
+        "operator": "City of Palo Alto",
+        "source:addr": "http://www.cityofpaloalto.org/gov/depts/csd/facilities/cubberley/default.asp",
+        "website": "https://www.cityofpaloalto.org/gov/depts/csd/facilities/cubberley/default.asp",
+        "wikidata": "Q5192185"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3453143,
+        "lon": -122.0697046
+      },
+      "id": 52867129,
+      "tags": {
+        "amenity": "community_centre",
+        "ele": "71",
+        "gnis:feature_id": "224429",
+        "name": "Grant Park Community Center",
+        "website": "https://www.losaltosca.gov/parksrec/page/grant-park-community-center-0"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.35771,
+        "lon": -122.0265525
+      },
+      "id": 61114765,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "550",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "East Remington Drive",
+        "amenity": "community_centre",
+        "building": "public",
+        "community_centre": "senior_centre",
+        "community_centre:for": "senior",
+        "name": "Sunnyvale Senior Center",
+        "opening_hours": "Mo-Fr 08:30-17:00",
+        "operator": "City of Sunnyvale",
+        "phone": "+1-408-730-7360",
+        "website": "https://www.sunnyvale.ca.gov/recreation-and-community/community-centers/senior-center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3575168,
+        "lon": -122.0253836
+      },
+      "id": 61114766,
+      "tags": {
+        "amenity": "community_centre",
+        "name": "Sunnyvale Community Center",
+        "website": "https://www.sunnyvale.ca.gov/recreation-and-community/community-centers/community-center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4530964,
+        "lon": -122.1779669
+      },
+      "id": 110427623,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "sports_centre",
+        "layer": "1",
+        "name": "Arrillaga Family Recreation Center",
+        "operator": "City of Menlo Park",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4233823,
+        "lon": -122.102818
+      },
+      "id": 111403015,
+      "tags": {
+        "alt_name": "Oshman Family Jewish Communitiy Center",
+        "amenity": "community_centre",
+        "name": "Taube Coret Campus",
+        "website": "https://www.paloaltojcc.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3766555,
+        "lon": -122.1163849
+      },
+      "id": 119005960,
+      "tags": {
+        "addr:housenumber": "347",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "American Legion Hall"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4773138,
+        "lon": -122.2132747
+      },
+      "id": 130839452,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2600",
+        "addr:street": "Middlefield Road",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Fair Oaks Community Center",
+        "redwood_city_ca:addr_id": "16011",
+        "redwood_city_ca:bld_gid": "33790",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4443264,
+        "lon": -122.1455902
+      },
+      "id": 231246591,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1305",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "community_centre",
+        "architect": "Birge Clark",
+        "building": "yes",
+        "community_centre": "events_venue",
+        "ele": "9",
+        "gnis:feature_id": "1669735",
+        "name": "Lucie Stern Community Center",
+        "operator": "City of Palo Alto",
+        "paloalto_ca:id": "16358",
+        "phone": "+1-650-463-4900",
+        "source": "USGS Geonames",
+        "start_date": "1934",
+        "website": "https://www.cityofpaloalto.org/gov/depts/csd/facilities/stern.asp",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5565624,
+        "lon": -122.2726689
+      },
+      "id": 264241942,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "yes",
+        "layer": "1",
+        "name": "Public Gazebo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5586827,
+        "lon": -122.2707432
+      },
+      "id": 264242422,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "1000",
+        "addr:postcode": "94404",
+        "addr:street": "East Hillsdale Boulevard",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Foster City Community Center",
+        "opening_hours": "Mo-Th 08:00-17:00"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5584367,
+        "lon": -122.2665527
+      },
+      "id": 264242707,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "800",
+        "addr:postcode": "94404",
+        "addr:street": "Foster City Boulevard",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Peninsula Jewish Community Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4219106,
+        "lon": -122.1132458
+      },
+      "id": 305221718,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3700",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Mitchell Park Community Center",
+        "website": "https://www.cityofpaloalto.org/gov/depts/csd/facilities/mitchell.asp"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4009124,
+        "lon": -122.0977066
+      },
+      "id": 366218639,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "201",
+        "addr:state": "CA",
+        "addr:street": "South Rengstorff Avenue",
+        "amenity": "community_centre",
+        "building": "public",
+        "building:levels": "1",
+        "community_centre": "events_venue",
+        "name": "Mountain View Community Center",
+        "operator": "Mountain View Recreation Division",
+        "operator:type": "public",
+        "operator:wikidata": "Q123570786",
+        "website": "https://www.mountainview.gov/our-city/departments/community-services/recreation/facilities-rentals/community-center",
+        "wikidata": "Q49529354"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3471305,
+        "lon": -122.0318137
+      },
+      "id": 391615595,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Sunset Park Clubhouse"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5401992,
+        "lon": -122.2630626
+      },
+      "id": 392328209,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "1309",
+        "addr:postcode": "94404",
+        "addr:state": "CA",
+        "addr:street": "Melbourne Street",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Sea Colony Clubhouse"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4003479,
+        "lon": -122.0789624
+      },
+      "id": 450138146,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "432",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "Stierlin Road",
+        "amenity": "community_centre",
+        "name": "IFES Society of Mountain View",
+        "website": "https://www.ifessociety.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3889285,
+        "lon": -122.0321688
+      },
+      "id": 805079275,
+      "tags": {
+        "addr:housenumber": "477",
+        "addr:street": "North Mathilda Avenue",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Gateway Neighborhood Center",
+        "website": "http://www.gatewaysv.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5203943,
+        "lon": -122.2580494
+      },
+      "id": 829209269,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "330-350",
+        "addr:postcode": "94065",
+        "addr:street": "Twin Dolphin Drive",
+        "amenity": "community_centre",
+        "name": "Sobrato Center for Nonprofits"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.382093,
+        "lon": -122.0177325
+      },
+      "id": 874839378,
+      "tags": {
+        "amenity": "community_centre",
+        "architect": "Summerhill Homes",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Arques Place Club House",
+        "opening_hours:covid19": "closed",
+        "operator": "Arques Place Homeowners Assocation",
+        "operator:type": "cooperative"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3824422,
+        "lon": -122.0154228
+      },
+      "id": 881804634,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3803801,
+        "lon": -122.1110243
+      },
+      "id": 937462867,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "97",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Hillview Avenue",
+        "amenity": "community_centre",
+        "architect": "Noll & Tam",
+        "building": "civic",
+        "building:levels": "1",
+        "name": "Los Altos Community Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4784987,
+        "lon": -122.1685212
+      },
+      "id": 1274695684,
+      "tags": {
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Belle Haven Community Campus"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4284269,
+        "lon": -122.1164236
+      },
+      "id": 1363158013,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3412",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Ross Road",
+        "amenity": "community_centre",
+        "name": "Palo Alto Family YMCA",
+        "operator": "YMCA",
+        "operator:type": "ngo",
+        "operator:wikidata": "Q54834579"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3705519,
+        "lon": -122.0790869
+      },
+      "id": 1476059830,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "2400",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "amenity": "community_centre",
+        "building:part": "yes",
+        "name": "El Camino Branch YMCA",
+        "operator": "YMCA",
+        "operator:type": "ngo",
+        "operator:wikidata": "Q54834579",
+        "website": "https://www.ymca.org/locations/el-camino-branch-ymca"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5141235,
+        "lon": -122.2920817
+      },
+      "id": 5768006,
+      "tags": {
+        "addr:city": "Belmont",
+        "addr:housenumber": "1835",
+        "addr:postcode": "94002",
+        "addr:state": "CA",
+        "addr:street": "Belburn Drive",
+        "amenity": "community_centre",
+        "building": "yes",
+        "name": "Barrett Community Center",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:15:56Z"
+  },
+  "version": 0.6
+}

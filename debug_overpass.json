@@ -1,0 +1,2082 @@
+{
+  "community_center": {
+    "elements": [
+      {
+        "center": {
+          "lat": 38.5488831,
+          "lon": -121.7471495
+        },
+        "id": 28310821,
+        "tags": {
+          "addr:housenumber": "646",
+          "addr:street": "A Street",
+          "amenity": "community_centre",
+          "building": "civic",
+          "name": "Davis Senior Center",
+          "source": "survey"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5567291,
+          "lon": -121.7478353
+        },
+        "id": 34686114,
+        "tags": {
+          "amenity": "community_centre",
+          "building": "civic",
+          "name": "Veterans Memorial Building"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6538078,
+          "lon": -121.7640763
+        },
+        "id": 270124366,
+        "tags": {
+          "amenity": "community_centre",
+          "building": "yes",
+          "building:levels": "1",
+          "name": "Woodland Community & Senior Center"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5465994,
+          "lon": -121.7504837
+        },
+        "id": 305748245,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "10",
+          "addr:postcode": "95616",
+          "addr:street": "College Park",
+          "amenity": "community_centre",
+          "building": "university",
+          "name": "International House Davis",
+          "note": "Non-profit organization supporting global community and cross-cultural exchange. Holds language classes and internationally-focused events.",
+          "operator": "UC Davis",
+          "phone": "+1-530-753-5007",
+          "website": "http://www.internationalhousedavis.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5453882,
+          "lon": -121.7656477
+        },
+        "id": 1092546556,
+        "tags": {
+          "amenity": "community_centre",
+          "building": "yes",
+          "community_centre": "orchard_park_north_community_center"
+        },
+        "type": "way"
+      }
+    ],
+    "generator": "Overpass API 0.7.62.10 2d4cfc48",
+    "osm3s": {
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "timestamp_osm_base": "2026-03-03T03:10:43Z"
+    },
+    "version": 0.6
+  },
+  "faith_center": {
+    "elements": [
+      {
+        "id": 358822693,
+        "lat": 38.6751825,
+        "lon": -121.774686,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "21",
+          "gnis:feature_id": "1703125",
+          "name": "Christian Church of Woodland",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822697,
+        "lat": 38.6751825,
+        "lon": -121.7721859,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "mormon",
+          "ele": "21",
+          "gnis:feature_id": "1703127",
+          "name": "The Church of Jesus Christ of Latter-day Saints",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822699,
+        "lat": 38.6796268,
+        "lon": -121.7691304,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "20",
+          "gnis:feature_id": "1703128",
+          "name": "Church of the Nazarene",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822751,
+        "lat": 38.6763517,
+        "lon": -121.7715528,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "baptist",
+          "ele": "21",
+          "gnis:feature_id": "1703160",
+          "name": "Greater Second Baptist Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822760,
+        "lat": 38.6754602,
+        "lon": -121.7882975,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "catholic",
+          "ele": "24",
+          "gnis:feature_id": "1703168",
+          "name": "Holy Rosary Convent",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822768,
+        "lat": 38.678238,
+        "lon": -121.7671858,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "jehovahs_witness",
+          "ele": "20",
+          "gnis:feature_id": "1703172",
+          "name": "Kingdom Hall of Jehovahs Witnesses",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822804,
+        "lat": 38.6767741,
+        "lon": -121.7796596,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "22",
+          "gnis:feature_id": "1703196",
+          "name": "Saint Johns United Church of Christ",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822807,
+        "lat": 38.6751825,
+        "lon": -121.7716304,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "21",
+          "gnis:feature_id": "1703197",
+          "name": "Saint Lukes Episcopal Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822809,
+        "lat": 38.6737051,
+        "lon": -121.7780226,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "22",
+          "gnis:feature_id": "1703198",
+          "name": "New Life Community Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358831828,
+        "lat": 38.4471306,
+        "lon": -121.8369074,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "mormon",
+          "ele": "21",
+          "gnis:feature_id": "1799882",
+          "name": "The Church of Jesus Christ of Latter-day Saints",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358831834,
+        "lat": 38.4401864,
+        "lon": -121.8230179,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "baptist",
+          "ele": "19",
+          "gnis:feature_id": "1799884",
+          "name": "Cornerstone Baptist Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358831840,
+        "lat": 38.4526861,
+        "lon": -121.8282961,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "19",
+          "gnis:feature_id": "1799890",
+          "name": "Dixon Neighborhood Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358831842,
+        "lat": 38.4526861,
+        "lon": -121.824407,
+        "tags": {
+          "amenity": "place_of_worship",
+          "ele": "19",
+          "gnis:feature_id": "1799893",
+          "name": "Family Christian Center"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358831879,
+        "lat": 38.4454011,
+        "lon": -121.8209769,
+        "tags": {
+          "addr:city": "Dixon",
+          "addr:housenumber": "105",
+          "addr:postcode": "95620",
+          "addr:state": "CA",
+          "addr:street": "South 2nd Street",
+          "amenity": "place_of_worship",
+          "denomination": "roman_catholic",
+          "diocese": "Sacramento",
+          "ele": "19",
+          "gnis:feature_id": "1799933",
+          "name": "Saint Peter Catholic Church",
+          "phone": "+1 707-678-9424",
+          "religion": "christian",
+          "website": "https://www.stpeterschurchdixon.com"
+        },
+        "type": "node"
+      },
+      {
+        "id": 1192382300,
+        "lat": 38.5510163,
+        "lon": -121.7458088,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "317",
+          "addr:postcode": "95616",
+          "addr:street": "East 8th Street",
+          "amenity": "place_of_worship",
+          "denomination": "lutheran",
+          "name": "Davis Lutheran Church",
+          "phone": "+1-530-756-5052",
+          "religion": "christian",
+          "website": "https://www.davislc.org/"
+        },
+        "type": "node"
+      },
+      {
+        "id": 1192384606,
+        "lat": 38.557807,
+        "lon": -121.6948987,
+        "tags": {
+          "addr:housenumber": "315",
+          "addr:street": "Mace Boulevard",
+          "amenity": "place_of_worship",
+          "denomination": "evangelical",
+          "name": "University Covenant Church",
+          "religion": "christian",
+          "source": "local_knowledge",
+          "website": "https://www.ucov.com/"
+        },
+        "type": "node"
+      },
+      {
+        "id": 4580512394,
+        "lat": 38.5463,
+        "lon": -121.8003822,
+        "tags": {
+          "addr:housenumber": "38141",
+          "addr:postcode": "95616",
+          "addr:street": "Russell Boulevard",
+          "amenity": "place_of_worship",
+          "check_date": "2024-04-26",
+          "denomination": "baptist",
+          "name": "First Baptist Church of Davis, California",
+          "name:en": "First Baptist Church of Davis, California",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 5601074897,
+        "lat": 38.5504802,
+        "lon": -121.7167299,
+        "tags": {
+          "amenity": "place_of_worship",
+          "name": "Gracepoint Davis Church",
+          "religion": "christian",
+          "website": "http://gracepointdavis.org/"
+        },
+        "type": "node"
+      },
+      {
+        "id": 5631031272,
+        "lat": 38.5597881,
+        "lon": -121.7525833,
+        "tags": {
+          "addr:housenumber": "1801",
+          "addr:street": "Oak Ave",
+          "amenity": "place_of_worship",
+          "name": "Christ Church Davis",
+          "phone": "+1-530-746-2146",
+          "religion": "christian",
+          "website": "https://www.christchurchdavis.org/"
+        },
+        "type": "node"
+      },
+      {
+        "id": 6180225134,
+        "lat": 38.663712,
+        "lon": -121.8017162,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "presbyterian",
+          "name": "Woodland Presbyterian Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 6180243167,
+        "lat": 38.6656285,
+        "lon": -121.7751971,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "lutheran",
+          "name": "American Lutheran Church",
+          "religion": "christian"
+        },
+        "type": "node"
+      },
+      {
+        "id": 6180243168,
+        "lat": 38.6801449,
+        "lon": -121.7670635,
+        "tags": {
+          "amenity": "place_of_worship",
+          "religion": "muslim"
+        },
+        "type": "node"
+      },
+      {
+        "id": 7707665388,
+        "lat": 38.5556581,
+        "lon": -121.7478651,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "1275",
+          "addr:postcode": "95616",
+          "addr:state": "CA",
+          "addr:street": "B Street",
+          "amenity": "place_of_worship",
+          "denomination": "roman_catholic",
+          "diocese": "Sacramento",
+          "name": "Saint James Catholic Church",
+          "phone": "+1 530-756-3636",
+          "religion": "christian",
+          "website": "https://www.stjamesdavis.org"
+        },
+        "type": "node"
+      },
+      {
+        "id": 12761025588,
+        "lat": 38.6741845,
+        "lon": -121.7644581,
+        "tags": {
+          "amenity": "place_of_worship",
+          "religion": "islamic"
+        },
+        "type": "node"
+      },
+      {
+        "center": {
+          "lat": 38.5443677,
+          "lon": -121.7469156
+        },
+        "id": 45212573,
+        "tags": {
+          "addr:housenumber": "328",
+          "addr:street": "A Street",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "name": "Sam Len Hillel House",
+          "religion": "jewish",
+          "website": "https://hillelhouse.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5465108,
+          "lon": -121.756333
+        },
+        "id": 254084682,
+        "tags": {
+          "addr:housenumber": "539",
+          "addr:street": "Russell Boulevard",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "name": "Islamic Center of Davis",
+          "religion": "muslim",
+          "source": "local knowledge",
+          "website": "https://www.davismasjid.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5469913,
+          "lon": -121.7441172
+        },
+        "id": 254569247,
+        "tags": {
+          "addr:housenumber": "411",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "catholic",
+          "name": "Newman Catholic Center",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.547058,
+          "lon": -121.7437694
+        },
+        "id": 254569250,
+        "tags": {
+          "addr:housenumber": "413",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "catholic",
+          "name": "Newman House",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5586235,
+          "lon": -121.7590365
+        },
+        "id": 256261740,
+        "tags": {
+          "addr:housenumber": "1715",
+          "addr:street": "Anderson Road",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "name": "Congregation Bet Haverim",
+          "religion": "jewish",
+          "source": "Davis_Wiki",
+          "website": "https://www.bethaverim.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6763104,
+          "lon": -121.7797544
+        },
+        "id": 270510756,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "yes"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6760577,
+          "lon": -121.773568
+        },
+        "id": 270510800,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "seventh_day_adventist",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.679768,
+          "lon": -121.7721799
+        },
+        "id": 270513457,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "denomination": "methodist",
+          "name": "Woodland Methodist Church",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6785713,
+          "lon": -121.7777917
+        },
+        "id": 270513483,
+        "tags": {
+          "addr:city": "Woodland",
+          "addr:housenumber": "301",
+          "addr:postcode": "95695",
+          "addr:state": "CA",
+          "addr:street": "Walnut Street",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "roman_catholic",
+          "diocese": "Sacramento",
+          "ele": "21",
+          "name": "Holy Rosary Catholic Church",
+          "phone": "+1 530-662-2805",
+          "religion": "christian",
+          "website": "https://www.holyrosary.com/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6760166,
+          "lon": -121.7716236
+        },
+        "id": 270513959,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "name": "Church of the Living Word"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5572308,
+          "lon": -121.758176
+        },
+        "id": 303264201,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "1620",
+          "addr:postcode": "95616",
+          "addr:street": "Anderson Road",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "methodist",
+          "name": "Davis United Methodist Church",
+          "phone": "+1-530-756-2170",
+          "religion": "christian",
+          "website": "https://www.davisumc.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5467731,
+          "lon": -121.7711412
+        },
+        "id": 386422937,
+        "tags": {
+          "addr:housenumber": "1701",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "lutheran",
+          "name": "Lutheran Church of the Incarnation",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.550285,
+          "lon": -121.755167
+        },
+        "id": 391848109,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "church",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.662713,
+          "lon": -121.7943291
+        },
+        "id": 394806128,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "denomination": "lutheran",
+          "name": "St. Paul's Lutheran Church and Preschool",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6617441,
+          "lon": -121.7928316
+        },
+        "id": 394808949,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "denomination": "mormon",
+          "name": "The Church of Jesus Christ of Latter-day Saints",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5480914,
+          "lon": -121.7432098
+        },
+        "id": 410980081,
+        "tags": {
+          "addr:housenumber": "510",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "christ_scientist",
+          "name": "First Church of Christ Scientist",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5472058,
+          "lon": -121.7439663
+        },
+        "id": 412588353,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "catholic",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5471641,
+          "lon": -121.7438587
+        },
+        "id": 412588382,
+        "tags": {
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "catholic",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5471645,
+          "lon": -121.7442323
+        },
+        "id": 412588395,
+        "tags": {
+          "addr:housenumber": "514",
+          "amenity": "place_of_worship",
+          "building": "church",
+          "denomination": "catholic",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.675374,
+          "lon": -121.7937014
+        },
+        "id": 479820274,
+        "tags": {
+          "addr:city": "Woodland",
+          "addr:housenumber": "506",
+          "addr:postcode": "95695",
+          "addr:state": "CA",
+          "addr:street": "Cottonwood Street",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "denomination": "baptist",
+          "name": "Calvary Baptist Church",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4459165,
+          "lon": -121.811168
+        },
+        "id": 732809859,
+        "tags": {
+          "addr:housenumber": "955",
+          "amenity": "place_of_worship",
+          "building": "yes"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5466841,
+          "lon": -121.8279705
+        },
+        "id": 1149555188,
+        "tags": {
+          "addr:housenumber": "36681",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "denomination": "jehovahs_witness",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4468238,
+          "lon": -121.8253949
+        },
+        "id": 1290331817,
+        "tags": {
+          "amenity": "place_of_worship",
+          "denomination": "methodist",
+          "ele": "20",
+          "gnis:feature_id": "1799889",
+          "name": "Dixon Methodist Church",
+          "religion": "christian"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5442042,
+          "lon": -121.8021495
+        },
+        "id": 1340896216,
+        "tags": {
+          "addr:housenumber": "27173",
+          "addr:postcode": "95616",
+          "addr:street": "County Road 98",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "email": "gvcc@gracevalley.org",
+          "name": "Grace Valley Christian Center",
+          "name:en": "Grace Valley Christian Center",
+          "source": "microsoft/BuildingFootprints",
+          "website": "https://www.gracevalley.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5452538,
+          "lon": -121.7982851
+        },
+        "id": 1340896518,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "27074",
+          "addr:postcode": "95616",
+          "addr:street": "Patwin Road",
+          "amenity": "place_of_worship",
+          "building": "yes",
+          "name": "Unitarian Universalist Church Of Davis",
+          "phone": "+1-530-753-2581",
+          "religion": "unitarian_universalist",
+          "source": "microsoft/BuildingFootprints",
+          "website": "https://uudavis.org/"
+        },
+        "type": "way"
+      }
+    ],
+    "generator": "Overpass API 0.7.62.10 2d4cfc48",
+    "osm3s": {
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "timestamp_osm_base": "2026-03-03T03:11:50Z"
+    },
+    "version": 0.6
+  },
+  "public_library": {
+    "elements": [
+      {
+        "id": 368169966,
+        "lat": 38.4468529,
+        "lon": -121.8221847,
+        "tags": {
+          "addr:state": "CA",
+          "amenity": "library",
+          "ele": "19",
+          "gnis:feature_id": "1799891",
+          "name": "Dixon Public Library",
+          "source": "USGS Geonames"
+        },
+        "type": "node"
+      },
+      {
+        "id": 10925410913,
+        "lat": 38.6596432,
+        "lon": -121.7404132,
+        "tags": {
+          "amenity": "library"
+        },
+        "type": "node"
+      },
+      {
+        "center": {
+          "lat": 38.5563264,
+          "lon": -121.7510219
+        },
+        "id": 27831653,
+        "tags": {
+          "amenity": "library",
+          "building": "school",
+          "building:levels": "2",
+          "name": "Craig Armstrong Library"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5569359,
+          "lon": -121.747117
+        },
+        "id": 32615084,
+        "tags": {
+          "amenity": "library",
+          "building": "civic",
+          "internet_access": "wlan",
+          "internet_access:fee": "no",
+          "name": "Mary L. Stevens-Davis Branch (Yolo County Library)"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.541483,
+          "lon": -121.7163213
+        },
+        "id": 256929283,
+        "tags": {
+          "amenity": "library",
+          "building": "school",
+          "name": "Marguerite Montgomery Elementary South Davis Satelite Branch (Yolo County Library)",
+          "operator": "Yolo County Library & Davis Joint Unified School District",
+          "source": "Bing"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6792283,
+          "lon": -121.7737659
+        },
+        "id": 270513472,
+        "tags": {
+          "amenity": "library",
+          "building": "yes",
+          "ele": "21",
+          "name": "Woodland Public Library",
+          "operator": "City of Woodland"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4467094,
+          "lon": -121.822231
+        },
+        "id": 1011911982,
+        "tags": {
+          "amenity": "library",
+          "building": "yes"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4468664,
+          "lon": -121.8220529
+        },
+        "id": 1011911983,
+        "tags": {
+          "amenity": "library",
+          "building": "yes"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5397313,
+          "lon": -121.7491019
+        },
+        "id": 18189,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "100",
+          "addr:postcode": "95616",
+          "addr:state": "CA",
+          "addr:street": "West Quad Avenue",
+          "air_conditioning": "yes",
+          "amenity": "library",
+          "books": "adults;antiquarian;academic;yes;religion;comics;comic;children",
+          "building": "yes",
+          "building:levels": "4",
+          "check_date": "2024-08-21",
+          "description": "UC Davis main library. books, resources, study space",
+          "email": "library@ucdavis.edu",
+          "internet_access": "wlan",
+          "name": "Shields Library",
+          "opening_hours": "variable https://library.ucdavis.edu/hours/",
+          "operator": "University Of California-Davis",
+          "operator:type": "university",
+          "phone": "+1 530-752-8792",
+          "ref:isil": "US-cua",
+          "type": "multipolygon",
+          "website": "https://library.ucdavis.edu/location/peter-j-shields-library/",
+          "wikidata": "Q7496190"
+        },
+        "type": "relation"
+      }
+    ],
+    "generator": "Overpass API 0.7.62.10 2d4cfc48",
+    "osm3s": {
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "timestamp_osm_base": "2026-03-03T03:10:43Z"
+    },
+    "version": 0.6
+  },
+  "school": {
+    "elements": [
+      {
+        "id": 358764755,
+        "lat": 38.6729603,
+        "lon": -121.7763527,
+        "tags": {
+          "amenity": "school",
+          "ele": "21",
+          "gnis:feature_id": "222399",
+          "name": "Dingle Elementary School"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358767723,
+        "lat": 38.6749046,
+        "lon": -121.7877419,
+        "tags": {
+          "amenity": "school",
+          "ele": "24",
+          "gnis:feature_id": "225487",
+          "name": "Holy Rosary Academy"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358768230,
+        "lat": 38.4468861,
+        "lon": -121.8358282,
+        "tags": {
+          "addr:city": "Dixon",
+          "addr:housenumber": "200",
+          "addr:postcode": "95620",
+          "addr:state": "CA",
+          "addr:street": "North Lincoln Street",
+          "amenity": "school",
+          "ele": "21",
+          "gnis:feature_id": "226106",
+          "grades": "7-8",
+          "name": "C A Jacobs Intermediate School",
+          "note": "Permanently Closed",
+          "opening_hours": "closed",
+          "religion": "none",
+          "website": "https://caj.dixonusd.org/"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358772058,
+        "lat": 38.556573,
+        "lon": -121.73635,
+        "tags": {
+          "addr:street": "Drexel Drive",
+          "amenity": "school",
+          "ele": "14",
+          "gnis:feature_id": "230015",
+          "name": "Oliver Wendell Holmes Junior High School"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358777452,
+        "lat": 38.4524083,
+        "lon": -121.7860724,
+        "tags": {
+          "amenity": "school",
+          "ele": "16",
+          "gnis:feature_id": "236534",
+          "name": "Tremont School"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358778614,
+        "lat": 38.5271287,
+        "lon": -121.5560677,
+        "tags": {
+          "amenity": "school",
+          "ele": "5",
+          "gnis:feature_id": "237520",
+          "name": "West Sacramento School"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358822717,
+        "lat": 38.6682381,
+        "lon": -121.7755192,
+        "tags": {
+          "amenity": "school",
+          "ele": "20",
+          "gnis:feature_id": "1703142",
+          "name": "Douglass Junior High School"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358831862,
+        "lat": 38.4412975,
+        "lon": -121.8230179,
+        "tags": {
+          "amenity": "school",
+          "ele": "19",
+          "gnis:feature_id": "1799918",
+          "name": "Neighborhood Christian School"
+        },
+        "type": "node"
+      },
+      {
+        "id": 358858678,
+        "lat": 38.5859106,
+        "lon": -121.565979,
+        "tags": {
+          "amenity": "school",
+          "ele": "4",
+          "gnis:feature_id": "2370741",
+          "name": "Wyotech - Sacramento Campus"
+        },
+        "type": "node"
+      },
+      {
+        "id": 524176424,
+        "lat": 38.5473911,
+        "lon": -121.7454808,
+        "tags": {
+          "amenity": "school",
+          "name": "Davis Joint Unified School District (DJUSD)"
+        },
+        "type": "node"
+      },
+      {
+        "id": 524176764,
+        "lat": 38.5471159,
+        "lon": -121.7452748,
+        "tags": {
+          "amenity": "school",
+          "name": "Davis School for Independent Study (DSIS)"
+        },
+        "type": "node"
+      },
+      {
+        "id": 712336680,
+        "lat": 38.5456114,
+        "lon": -121.7976796,
+        "tags": {
+          "amenity": "school",
+          "name": "Redbud Montessori"
+        },
+        "type": "node"
+      },
+      {
+        "id": 720459104,
+        "lat": 38.5546786,
+        "lon": -121.7657412,
+        "tags": {
+          "addr:housenumber": "1207",
+          "addr:street": "Sycamore Lane",
+          "amenity": "school",
+          "name": "Robert E. Willett Elementary School",
+          "source": "Davis_Wiki"
+        },
+        "type": "node"
+      },
+      {
+        "id": 11922780374,
+        "lat": 38.446936,
+        "lon": -121.835836,
+        "tags": {
+          "addr:city": "Dixon",
+          "addr:housenumber": "200",
+          "addr:postcode": "95620",
+          "addr:state": "CA",
+          "addr:street": "North Lincoln Street",
+          "amenity": "school",
+          "grades": "9-12",
+          "name": "Maine Prairie High School",
+          "note": "Former location of CA Jacobs Intermediate School",
+          "religion": "none",
+          "website": "http://mphs.dixonusd.org/"
+        },
+        "type": "node"
+      },
+      {
+        "center": {
+          "lat": 38.5582555,
+          "lon": -121.7499283
+        },
+        "id": 23646951,
+        "tags": {
+          "amenity": "school",
+          "name": "Davis Senior High School",
+          "wikidata": "Q5241966"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5561615,
+          "lon": -121.7380258
+        },
+        "id": 23646969,
+        "tags": {
+          "addr:housenumber": "1220",
+          "addr:street": "Drexel Drive",
+          "amenity": "school",
+          "ele": "14",
+          "gnis:feature_id": "230015",
+          "name": "Holmes Junior High School",
+          "official_name": "Oliver Wendell Holmes Junior High School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5519422,
+          "lon": -121.7774432
+        },
+        "id": 23647470,
+        "tags": {
+          "amenity": "school",
+          "name": "Ralph Waldo Emerson Junior High School",
+          "name:etymology:wikidata": "Q48226"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5587309,
+          "lon": -121.709107
+        },
+        "id": 24429267,
+        "tags": {
+          "amenity": "school",
+          "check_date": "2025-04-16",
+          "name": "Fred T. Korematsu Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.562625,
+          "lon": -121.7013051
+        },
+        "id": 24429342,
+        "tags": {
+          "amenity": "school",
+          "name": "Harper Jr. High School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5522673,
+          "lon": -121.7331772
+        },
+        "id": 25024409,
+        "tags": {
+          "amenity": "school",
+          "name": "Da Vinci Charter Academy",
+          "website": "https://www.davincicharteracademy.net/",
+          "wikidata": "Q6526121"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5512264,
+          "lon": -121.685779
+        },
+        "id": 25155286,
+        "tags": {
+          "addr:housenumber": "5215",
+          "addr:street": "Hamel Street",
+          "amenity": "school",
+          "name": "Pioneer Elementary",
+          "source": "Davis_Wiki"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5544233,
+          "lon": -121.7658633
+        },
+        "id": 25178270,
+        "tags": {
+          "amenity": "school",
+          "name": "Robert E. Willett Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5542851,
+          "lon": -121.7597279
+        },
+        "id": 25178292,
+        "tags": {
+          "addr:housenumber": "1221",
+          "addr:street": "Anderson Road",
+          "amenity": "school",
+          "check_date": "2024-04-26",
+          "name": "Cesar Chavez Elementary School",
+          "wikidata": "Q5065427"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.560677,
+          "lon": -121.7264082
+        },
+        "id": 25203727,
+        "tags": {
+          "amenity": "school",
+          "name": "Birch Lane Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5412994,
+          "lon": -121.7163708
+        },
+        "id": 25207198,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "1441",
+          "addr:postcode": "95618",
+          "addr:state": "CA",
+          "addr:street": "Danbury Street",
+          "amenity": "school",
+          "area": "yes",
+          "name": "Marguerite Montgomery Elementary School",
+          "operator": "Davis Joint Unified School District",
+          "source": "Davis_Wiki"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5489133,
+          "lon": -121.7463092
+        },
+        "id": 25400206,
+        "tags": {
+          "addr:housenumber": "635",
+          "addr:street": "B Street",
+          "amenity": "school",
+          "name": "Martin Luther King Continuation High School",
+          "name:etymology:wikidata": "Q8027"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5406005,
+          "lon": -121.5676001
+        },
+        "id": 32515601,
+        "tags": {
+          "addr:city": "West Sacramento",
+          "addr:housenumber": "3255",
+          "addr:postcode": "95691",
+          "addr:state": "CA",
+          "addr:street": "Half Moon Bay Circle",
+          "amenity": "school",
+          "name": "Bridgeway Island Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4479138,
+          "lon": -121.8341183
+        },
+        "id": 32568046,
+        "tags": {
+          "amenity": "school",
+          "ele": "21",
+          "gnis:feature_id": "237455",
+          "name": "Silveyville Primary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4601868,
+          "lon": -121.8296118
+        },
+        "id": 32568069,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4485009,
+          "lon": -121.8455723
+        },
+        "id": 32575679,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4486143,
+          "lon": -121.8190581
+        },
+        "id": 32575688,
+        "tags": {
+          "amenity": "school",
+          "ele": "18",
+          "gnis:feature_id": "222873",
+          "name": "Linford L Anderson Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5474757,
+          "lon": -121.8412302
+        },
+        "id": 33794967,
+        "tags": {
+          "amenity": "school",
+          "ele": "25",
+          "gnis:feature_id": "223332",
+          "name": "Fairfield Elementary School",
+          "operator": "Davis Joint Unified School District",
+          "website": "https://ffe-djusd-ca.schoolloop.com/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5546408,
+          "lon": -121.7786897
+        },
+        "id": 55462239,
+        "tags": {
+          "amenity": "school",
+          "name": "Patwin Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6422309,
+          "lon": -121.8224647
+        },
+        "id": 145659430,
+        "tags": {
+          "FMMP_modified": "no",
+          "FMMP_reviewed": "no",
+          "acres": "9.02590665113",
+          "addr:county": "Yolo",
+          "amenity": "school",
+          "attribution": "Farmland Mapping and Monitoring Program",
+          "ele": "24",
+          "gnis:feature_id": "1703185",
+          "name": "Plainfield Elementary School",
+          "source": "http://www.consrv.ca.gov/dlrp/fmmp/products/Pages/DownloadGISdata.aspx"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5572115,
+          "lon": -121.7452181
+        },
+        "id": 167646752,
+        "tags": {
+          "amenity": "school",
+          "name": "North Davis Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6615773,
+          "lon": -121.7774917
+        },
+        "id": 227216708,
+        "tags": {
+          "amenity": "school",
+          "ele": "22",
+          "gnis:feature_id": "224160",
+          "name": "Gibson Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6701976,
+          "lon": -121.7945713
+        },
+        "id": 227216711,
+        "tags": {
+          "amenity": "school",
+          "ele": "25",
+          "gnis:feature_id": "1703202",
+          "name": "T L Whitehead Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.663321,
+          "lon": -121.7484945
+        },
+        "id": 227216713,
+        "tags": {
+          "amenity": "school",
+          "ele": "16",
+          "gnis:feature_id": "237948",
+          "name": "Willow Spring Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6590415,
+          "lon": -121.7857056
+        },
+        "id": 227216714,
+        "tags": {
+          "amenity": "school",
+          "ele": "23",
+          "gnis:feature_id": "1703234",
+          "name": "Woodland Christian School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6581412,
+          "lon": -121.7947199
+        },
+        "id": 227216715,
+        "tags": {
+          "amenity": "school",
+          "ele": "25",
+          "gnis:feature_id": "1703245",
+          "name": "Zamora Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6853229,
+          "lon": -121.7732011
+        },
+        "id": 246355854,
+        "tags": {
+          "amenity": "school",
+          "ele": "19",
+          "gnis:feature_id": "1703114",
+          "name": "Beamer Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6740056,
+          "lon": -121.7856761
+        },
+        "id": 246374055,
+        "tags": {
+          "addr:housenumber": "520",
+          "addr:postcode": "95695",
+          "addr:state": "CA",
+          "addr:street": "West Street",
+          "alt_name": "Lee Middle School",
+          "amenity": "school",
+          "name": "Harriet S. Lee Middle School",
+          "wikidata": "Q6514550"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6573492,
+          "lon": -121.7546821
+        },
+        "id": 268198707,
+        "tags": {
+          "amenity": "school",
+          "name": "Woodland Christian School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5402021,
+          "lon": -121.7221555
+        },
+        "id": 331475335,
+        "tags": {
+          "amenity": "school",
+          "operator": "Peregrine School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5488881,
+          "lon": -121.7044294
+        },
+        "id": 391936402,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5708129,
+          "lon": -121.7663096
+        },
+        "id": 397850200,
+        "tags": {
+          "amenity": "school",
+          "name": "Davis Waldorf School",
+          "wikidata": "Q5241987"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6704717,
+          "lon": -121.7394427
+        },
+        "id": 403387687,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.55152,
+          "lon": -121.7152544
+        },
+        "id": 464389884,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4369801,
+          "lon": -121.8154548
+        },
+        "id": 492847219,
+        "tags": {
+          "amenity": "school",
+          "grades": "9-12",
+          "name": "Dixon High School",
+          "religion": "none",
+          "website": "https://www.dixonusd.org/dhs/",
+          "wikidata": "Q39079017"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4465222,
+          "lon": -121.8159797
+        },
+        "id": 625323544,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6433507,
+          "lon": -121.7349752
+        },
+        "id": 686736411,
+        "tags": {
+          "amenity": "school",
+          "name": "Spring Lake Elementary School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6599501,
+          "lon": -121.7400394
+        },
+        "id": 761409135,
+        "tags": {
+          "amenity": "school",
+          "name": "Pioneer High School"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6729582,
+          "lon": -121.7762145
+        },
+        "id": 925603925,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6674026,
+          "lon": -121.776007
+        },
+        "id": 925603930,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6655446,
+          "lon": -121.7539104
+        },
+        "id": 931619005,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.554716,
+          "lon": -121.7483527
+        },
+        "id": 992612851,
+        "tags": {
+          "amenity": "school",
+          "landuse": "religious"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6626955,
+          "lon": -121.7946581
+        },
+        "id": 1069446194,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5472816,
+          "lon": -121.7451182
+        },
+        "id": 1112796318,
+        "tags": {
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5510233,
+          "lon": -121.7763419
+        },
+        "id": 1413583614,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "2121",
+          "addr:postcode": "95616",
+          "addr:state": "CA",
+          "addr:street": "Calaveras Avenue",
+          "amenity": "school",
+          "grades": "7-9",
+          "religion": "none"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5511807,
+          "lon": -121.7765037
+        },
+        "id": 1413583696,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "2121",
+          "addr:postcode": "95616",
+          "addr:state": "CA",
+          "addr:street": "Calaveras Avenue",
+          "amenity": "school"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5517122,
+          "lon": -121.7773188
+        },
+        "id": 5933066,
+        "tags": {
+          "amenity": "school",
+          "building": "yes",
+          "name": "Ralph Waldo Emerson Junior High School",
+          "name:etymology:wikidata": "Q48226",
+          "type": "multipolygon"
+        },
+        "type": "relation"
+      }
+    ],
+    "generator": "Overpass API 0.7.62.10 2d4cfc48",
+    "osm3s": {
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "timestamp_osm_base": "2026-03-03T03:11:50Z"
+    },
+    "version": 0.6
+  },
+  "stem_center": {
+    "elements": [
+      {
+        "id": 368174071,
+        "lat": 38.6624049,
+        "lon": -121.773852,
+        "tags": {
+          "addr:state": "CA",
+          "ele": "22",
+          "gnis:feature_id": "1703158",
+          "name": "The Gibson House",
+          "operator": "Yolo Arts & Yolo County",
+          "source": "USGS Geonames",
+          "tourism": "museum",
+          "website": "https://www.yolocounty.org/living/visitors/gibson-historical-museum"
+        },
+        "type": "node"
+      },
+      {
+        "center": {
+          "lat": 38.5603122,
+          "lon": -121.7452797
+        },
+        "id": 32615067,
+        "tags": {
+          "addr:housenumber": "1919",
+          "addr:street": "F Street",
+          "amenity": "arts_centre",
+          "building": "civic",
+          "name": "Davis Art Center",
+          "source": "Davis_Wiki",
+          "website": "http://davisartcenter.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.544261,
+          "lon": -121.7443819
+        },
+        "id": 40939145,
+        "tags": {
+          "addr:housenumber": "303",
+          "addr:street": "B Street",
+          "building": "yes",
+          "name": "U.S. Bicycling Hall of Fame",
+          "source": "survey",
+          "sport": "cycling",
+          "tourism": "museum",
+          "website": "https://www.usbhof.org/",
+          "wikidata": "Q942599"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.555875,
+          "lon": -121.7094197
+        },
+        "id": 114454691,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "3141",
+          "addr:postcode": "95618",
+          "addr:state": "CA",
+          "addr:street": "5th Street",
+          "building": "yes",
+          "check_date:opening_hours": "2023-05-05",
+          "fee": "yes",
+          "fee:conditional": "no @ (age < 3)",
+          "name": "Explorit Science Center",
+          "opening_hours": "Fr 13:00-16:00; Sa,Su 10:00-14:00",
+          "tourism": "museum",
+          "website": "https://www.explorit.org/"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5180242,
+          "lon": -121.7523414
+        },
+        "id": 255492400,
+        "tags": {
+          "building": "yes",
+          "tourism": "museum"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.546475,
+          "lon": -121.7445784
+        },
+        "id": 396432812,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "445",
+          "addr:postcode": "95616",
+          "addr:state": "CA",
+          "addr:street": "C Street",
+          "building": "yes",
+          "name": "Hattie Weber Museum of Davis",
+          "tourism": "museum"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6751281,
+          "lon": -121.7667161
+        },
+        "id": 454588070,
+        "tags": {
+          "building": "yes",
+          "name": "Woodland Train Museum",
+          "tourism": "museum"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.4453494,
+          "lon": -121.8230853
+        },
+        "id": 1198022859,
+        "tags": {
+          "addr:city": "Dixon",
+          "addr:housenumber": "125",
+          "addr:postcode": "95620",
+          "addr:state": "CA",
+          "addr:street": "West A Street",
+          "building": "yes",
+          "name": "Dixon Historical Society",
+          "tourism": "museum"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6747569,
+          "lon": -121.7323833
+        },
+        "id": 19741,
+        "tags": {
+          "building": "yes",
+          "name": "Heidrick Ag History Museum",
+          "tourism": "museum",
+          "type": "multipolygon"
+        },
+        "type": "relation"
+      }
+    ],
+    "generator": "Overpass API 0.7.62.10 2d4cfc48",
+    "osm3s": {
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "timestamp_osm_base": "2026-03-03T03:11:50Z"
+    },
+    "version": 0.6
+  },
+  "university": {
+    "elements": [
+      {
+        "id": 358822890,
+        "lat": 38.6609549,
+        "lon": -121.7356858,
+        "tags": {
+          "amenity": "college",
+          "ele": "13",
+          "gnis:feature_id": "1703244",
+          "name": "Yuba Community College-Woodland Campus"
+        },
+        "type": "node"
+      },
+      {
+        "id": 1426747132,
+        "lat": 38.5408193,
+        "lon": -121.7722573,
+        "tags": {
+          "amenity": "college",
+          "name": "Sacramento City College"
+        },
+        "type": "node"
+      },
+      {
+        "center": {
+          "lat": 38.5325463,
+          "lon": -121.790628
+        },
+        "id": 44764490,
+        "tags": {
+          "amenity": "university",
+          "name": "UC Davis West Campus"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5670548,
+          "lon": -121.887127
+        },
+        "id": 145659333,
+        "tags": {
+          "FMMP_modified": "no",
+          "FMMP_reviewed": "no",
+          "acres": "25.528681331",
+          "addr:county": "Yolo",
+          "amenity": "university",
+          "attribution": "Farmland Mapping and Monitoring Program",
+          "description": "urban land",
+          "name": "D-Q University",
+          "source": "http://www.consrv.ca.gov/dlrp/fmmp/products/Pages/DownloadGISdata.aspx",
+          "website": "https://d-q-u.org/",
+          "wikidata": "Q5321340"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.6588663,
+          "lon": -121.7335463
+        },
+        "id": 1152788811,
+        "tags": {
+          "amenity": "college",
+          "name": "Woodland Community College"
+        },
+        "type": "way"
+      },
+      {
+        "center": {
+          "lat": 38.5311277,
+          "lon": -121.7720296
+        },
+        "id": 5267472,
+        "tags": {
+          "addr:city": "Davis",
+          "addr:housenumber": "1",
+          "addr:postcode": "95616",
+          "addr:state": "CA",
+          "addr:street": "Shields Avenue",
+          "amenity": "university",
+          "name": "University of California, Davis",
+          "name:de": "Universit\u00e4t von Kalifornien, Davis",
+          "short_name": "UC Davis",
+          "type": "multipolygon",
+          "website": "https://www.ucdavis.edu/",
+          "wikidata": "Q129421",
+          "wikipedia": "en:University of California, Davis"
+        },
+        "type": "relation"
+      }
+    ],
+    "generator": "Overpass API 0.7.62.10 2d4cfc48",
+    "osm3s": {
+      "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+      "timestamp_osm_base": "2026-03-03T03:11:50Z"
+    },
+    "version": 0.6
+  }
+}

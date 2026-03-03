@@ -1,0 +1,100 @@
+{
+  "elements": [
+    {
+      "id": 358822890,
+      "lat": 38.6609549,
+      "lon": -121.7356858,
+      "tags": {
+        "amenity": "college",
+        "ele": "13",
+        "gnis:feature_id": "1703244",
+        "name": "Yuba Community College-Woodland Campus"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1426747132,
+      "lat": 38.5408193,
+      "lon": -121.7722573,
+      "tags": {
+        "amenity": "college",
+        "name": "Sacramento City College"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 38.5325463,
+        "lon": -121.790628
+      },
+      "id": 44764490,
+      "tags": {
+        "amenity": "university",
+        "name": "UC Davis West Campus"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5670548,
+        "lon": -121.887127
+      },
+      "id": 145659333,
+      "tags": {
+        "FMMP_modified": "no",
+        "FMMP_reviewed": "no",
+        "acres": "25.528681331",
+        "addr:county": "Yolo",
+        "amenity": "university",
+        "attribution": "Farmland Mapping and Monitoring Program",
+        "description": "urban land",
+        "name": "D-Q University",
+        "source": "http://www.consrv.ca.gov/dlrp/fmmp/products/Pages/DownloadGISdata.aspx",
+        "website": "https://d-q-u.org/",
+        "wikidata": "Q5321340"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6588663,
+        "lon": -121.7335463
+      },
+      "id": 1152788811,
+      "tags": {
+        "amenity": "college",
+        "name": "Woodland Community College"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5311277,
+        "lon": -121.7720296
+      },
+      "id": 5267472,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "1",
+        "addr:postcode": "95616",
+        "addr:state": "CA",
+        "addr:street": "Shields Avenue",
+        "amenity": "university",
+        "name": "University of California, Davis",
+        "name:de": "Universit\u00e4t von Kalifornien, Davis",
+        "short_name": "UC Davis",
+        "type": "multipolygon",
+        "website": "https://www.ucdavis.edu/",
+        "wikidata": "Q129421",
+        "wikipedia": "en:University of California, Davis"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:11:50Z"
+  },
+  "version": 0.6
+}

@@ -1,0 +1,51 @@
+name,category,display_address,city,state,postcode,lat,lon,distance_miles,osm_url
+U.S. Bicycling Hall of Fame,STEM Center,303 B Street,,,,38.544261,-121.7443819,0.295,https://www.openstreetmap.org/way/40939145
+Newman House,Faith Center,413,,,,38.547058,-121.7437694,0.353,https://www.openstreetmap.org/way/254569250
+,Faith Center,,,,,38.5471641,-121.7438587,0.362,https://www.openstreetmap.org/way/412588382
+Hattie Weber Museum of Davis,STEM Center,"445 C Street, Davis, CA 95616",Davis,CA,95616,38.546475,-121.7445784,0.363,https://www.openstreetmap.org/way/396432812
+Newman Catholic Center,Faith Center,411,,,,38.5469913,-121.7441172,0.364,https://www.openstreetmap.org/way/254569247
+,Faith Center,,,,,38.5472058,-121.7439663,0.368,https://www.openstreetmap.org/way/412588353
+,Faith Center,514,,,,38.5471645,-121.7442323,0.377,https://www.openstreetmap.org/way/412588395
+First Church of Christ Scientist,Faith Center,510,,,,38.5480914,-121.7432098,0.387,https://www.openstreetmap.org/way/410980081
+Davis School for Independent Study (DSIS),School,,,,,38.5471159,-121.7452748,0.419,https://www.openstreetmap.org/node/524176764
+,School,,,,,38.5472816,-121.7451182,0.419,https://www.openstreetmap.org/way/1112796318
+Sam Len Hillel House,Faith Center,328 A Street,,,,38.5443677,-121.7469156,0.431,https://www.openstreetmap.org/way/45212573
+Davis Joint Unified School District (DJUSD),School,,,,,38.5473911,-121.7454808,0.439,https://www.openstreetmap.org/node/524176424
+Martin Luther King Continuation High School,School,635 B Street,,,,38.5489133,-121.7463092,0.541,https://www.openstreetmap.org/way/25400206
+Davis Senior Center,Community Center,646 A Street,,,,38.5488831,-121.7471495,0.574,https://www.openstreetmap.org/way/28310821
+Shields Library,Public Library,"100 West Quad Avenue, Davis, CA 95616",Davis,CA,95616,38.5397313,-121.7491019,0.606,https://www.openstreetmap.org/relation/18189
+Davis Lutheran Church,Faith Center,"317 East 8th Street, Davis, 95616",Davis,,95616,38.5510163,-121.7458088,0.633,https://www.openstreetmap.org/node/1192382300
+International House Davis,Community Center,"10 College Park, Davis, 95616",Davis,,95616,38.5465994,-121.7504837,0.655,https://www.openstreetmap.org/way/305748245
+Da Vinci Charter Academy,School,,,,,38.5522673,-121.7331772,0.68,https://www.openstreetmap.org/way/25024409
+Holmes Junior High School,School,1220 Drexel Drive,,,,38.5561615,-121.7380258,0.873,https://www.openstreetmap.org/way/23646969
+Oliver Wendell Holmes Junior High School,School,Drexel Drive,,,,38.556573,-121.73635,0.911,https://www.openstreetmap.org/node/358772058
+,School,,,,,38.554716,-121.7483527,0.922,https://www.openstreetmap.org/way/992612851
+,School,,,,,38.5402021,-121.7221555,0.94,https://www.openstreetmap.org/way/331475335
+Islamic Center of Davis,Faith Center,539 Russell Boulevard,,,,38.5465108,-121.756333,0.958,https://www.openstreetmap.org/way/254084682
+Saint James Catholic Church,Faith Center,"1275 B Street, Davis, CA 95616",Davis,CA,95616,38.5556581,-121.7478651,0.964,https://www.openstreetmap.org/node/7707665388
+,Faith Center,,,,,38.550285,-121.755167,0.99,https://www.openstreetmap.org/way/391848109
+North Davis Elementary School,School,,,,,38.5572115,-121.7452181,1.002,https://www.openstreetmap.org/way/167646752
+Mary L. Stevens-Davis Branch (Yolo County Library),Public Library,,,,,38.5569359,-121.747117,1.023,https://www.openstreetmap.org/way/32615084
+Veterans Memorial Building,Community Center,,,,,38.5567291,-121.7478353,1.028,https://www.openstreetmap.org/way/34686114
+Craig Armstrong Library,Public Library,,,,,38.5563264,-121.7510219,1.096,https://www.openstreetmap.org/way/27831653
+Davis Senior High School,School,,,,,38.5582555,-121.7499283,1.175,https://www.openstreetmap.org/way/23646951
+Davis Art Center,STEM Center,1919 F Street,,,,38.5603122,-121.7452797,1.207,https://www.openstreetmap.org/way/32615067
+Marguerite Montgomery Elementary School,School,"1441 Danbury Street, Davis, CA 95618",Davis,CA,95618,38.5412994,-121.7163708,1.233,https://www.openstreetmap.org/way/25207198
+Marguerite Montgomery Elementary South Davis Satelite Branch (Yolo County Library),Public Library,,,,,38.541483,-121.7163213,1.234,https://www.openstreetmap.org/way/256929283
+Gracepoint Davis Church,Faith Center,,,,,38.5504802,-121.7167299,1.295,https://www.openstreetmap.org/node/5601074897
+Christ Church Davis,Faith Center,1801 Oak Ave,,,,38.5597881,-121.7525833,1.34,https://www.openstreetmap.org/node/5631031272
+Cesar Chavez Elementary School,School,1221 Anderson Road,,,,38.5542851,-121.7597279,1.343,https://www.openstreetmap.org/way/25178292
+Birch Lane Elementary School,School,,,,,38.560677,-121.7264082,1.365,https://www.openstreetmap.org/way/25203727
+,School,,,,,38.55152,-121.7152544,1.396,https://www.openstreetmap.org/way/464389884
+Davis United Methodist Church,Faith Center,"1620 Anderson Road, Davis, 95616",Davis,,95616,38.5572308,-121.758176,1.402,https://www.openstreetmap.org/way/303264201
+,Community Center,,,,,38.5453882,-121.7656477,1.445,https://www.openstreetmap.org/way/1092546556
+Congregation Bet Haverim,Faith Center,1715 Anderson Road,,,,38.5586235,-121.7590365,1.502,https://www.openstreetmap.org/way/256261740
+Robert E. Willett Elementary School,School,,,,,38.5544233,-121.7658633,1.634,https://www.openstreetmap.org/way/25178270
+Robert E. Willett Elementary School,School,1207 Sycamore Lane,,,,38.5546786,-121.7657412,1.637,https://www.openstreetmap.org/node/720459104
+Lutheran Church of the Incarnation,Faith Center,1701,,,,38.5467731,-121.7711412,1.751,https://www.openstreetmap.org/way/386422937
+Sacramento City College,University,,,,,38.5408193,-121.7722573,1.807,https://www.openstreetmap.org/node/1426747132
+Explorit Science Center,STEM Center,"3141 5th Street, Davis, CA 95618",Davis,CA,95618,38.555875,-121.7094197,1.811,https://www.openstreetmap.org/way/114454691
+,School,,,,,38.5488881,-121.7044294,1.904,https://www.openstreetmap.org/way/391936402
+,STEM Center,,,,,38.5180242,-121.7523414,1.905,https://www.openstreetmap.org/way/255492400
+Fred T. Korematsu Elementary School,School,,,,,38.5587309,-121.709107,1.926,https://www.openstreetmap.org/way/24429267
+"University of California, Davis",University,"1 Shields Avenue, Davis, CA 95616",Davis,CA,95616,38.5311277,-121.7720296,1.981,https://www.openstreetmap.org/relation/5267472

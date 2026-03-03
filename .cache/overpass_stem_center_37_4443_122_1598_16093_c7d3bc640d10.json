@@ -1,0 +1,703 @@
+{
+  "elements": [
+    {
+      "id": 1110068306,
+      "lat": 37.5571645,
+      "lon": -122.0476795,
+      "tags": {
+        "name": "Ardenwood Forge",
+        "tourism": "museum",
+        "website": "http://www.ardenwoodforge.com/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1257029253,
+      "lat": 37.4591142,
+      "lon": -122.1527549,
+      "tags": {
+        "addr:housenumber": "1923",
+        "amenity": "arts_centre",
+        "name": "Captivating Dance Nona"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1306297057,
+      "lat": 37.414105,
+      "lon": -122.1250043,
+      "tags": {
+        "amenity": "arts_centre",
+        "name": "ARTis ANiMA Studio of Fine Arts"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2398606863,
+      "lat": 37.4235725,
+      "lon": -122.0997117,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "940",
+        "addr:street": "Commercial Street",
+        "museum": "art",
+        "name": "The Foster Museum",
+        "start_date": "2016",
+        "tourism": "museum",
+        "wikidata": "Q112078126",
+        "wikipedia": "en:The Foster Museum"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2611183823,
+      "lat": 37.4839822,
+      "lon": -122.1495568,
+      "tags": {
+        "amenity": "arts_centre",
+        "name": "Analog Research Lab"
+      },
+      "type": "node"
+    },
+    {
+      "id": 3812840946,
+      "lat": 37.4114035,
+      "lon": -122.0543534,
+      "tags": {
+        "name": "Moffett Field Model Railroad Club",
+        "tourism": "museum"
+      },
+      "type": "node"
+    },
+    {
+      "id": 3911819111,
+      "lat": 37.4104303,
+      "lon": -122.2618887,
+      "tags": {
+        "name": "Carriage Room Museum",
+        "opening_hours": "Sa 10:00-16:00",
+        "source:opening_hours": "http://parks.smcgov.org/folger-stable-historic-site",
+        "tourism": "museum",
+        "website": "https://parks.smcgov.org/folger-stable-historic-site"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5621056929,
+      "lat": 37.3579964,
+      "lon": -122.0191802,
+      "tags": {
+        "amenity": "arts_centre",
+        "name": "NorCal Music & Arts Center",
+        "website": "https://ncmac.net/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8364028860,
+      "lat": 37.3564687,
+      "lon": -122.0254814,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "570",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "East Remington Drive",
+        "alt_name": "Heritage Park Museum",
+        "fee": "no",
+        "museum": "history",
+        "name": "Sunnyvale Heritage Park Museum",
+        "tourism": "museum",
+        "website": "https://heritageparkmuseum.org/",
+        "wikidata": "Q7640926",
+        "wikipedia": "en:Sunnyvale Heritage Park Museum"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11330327009,
+      "lat": 37.4304474,
+      "lon": -122.2770939,
+      "tags": {
+        "addr:city": "Woodside",
+        "addr:housenumber": "3300",
+        "addr:postcode": "94062",
+        "addr:state": "CA",
+        "addr:street": "Tripp Road",
+        "fee": "no",
+        "museum": "history",
+        "name": "Woodside Store",
+        "opening_hours": "Tu 10:00-16:00, Th 10:00-16:00, Sa-Su 12:00-16:00",
+        "operator": "San Mateo County Historical Association",
+        "phone": "+1 650-851-7615",
+        "tourism": "museum",
+        "website": "https://historysmc.org/woodside-store-historic-site/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11393339671,
+      "lat": 37.4871861,
+      "lon": -122.225776,
+      "tags": {
+        "addr:housenumber": "1990",
+        "addr:street": "Broadway",
+        "amenity": "arts_centre",
+        "check_date": "2023-12-03",
+        "level": "0",
+        "name": "Casa C\u00edrculo Cultural",
+        "website": "https://casacirculocultural.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11412794266,
+      "lat": 37.4437974,
+      "lon": -122.160068,
+      "tags": {
+        "addr:housenumber": "668",
+        "addr:street": "Ramona Street",
+        "amenity": "arts_centre",
+        "check_date": "2023-12-09",
+        "name": "Pacific Art League"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12253144890,
+      "lat": 37.4851272,
+      "lon": -122.2283294,
+      "tags": {
+        "check_date": "2025-10-29",
+        "name": "Domin Hoskins Black History Museum & Learning Center",
+        "opening_hours": "Mo off; Tu-Sa 12:00-18:00; Su 12:00-17:00",
+        "tourism": "museum"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12791012201,
+      "lat": 37.504982,
+      "lon": -122.259091,
+      "tags": {
+        "amenity": "arts_centre",
+        "name": "Laurel Street Arts"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12854674347,
+      "lat": 37.4864945,
+      "lon": -122.2264898,
+      "tags": {
+        "amenity": "arts_centre",
+        "check_date": "2025-05-21",
+        "name": "Center for Creativity",
+        "website": "https://rwccfc.org"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 37.4596315,
+        "lon": -122.1063397
+      },
+      "id": 28745328,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2775",
+        "addr:paloaltoca_id": "3860",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Embarcadero Road",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2023-03-10",
+        "ele": "1",
+        "email": "open.space@cityofpaloalto.org",
+        "fee": "no",
+        "gnis:feature_id": "1828622",
+        "name": "Lucy Evans Baylands Nature Interpretive Center",
+        "name_1": "Baylands Nature Interpretive Center",
+        "opening_hours": "Mo-Fr off; Sa 12:00-15:00; Su 10:00-15:00",
+        "operator": "City of Palo Alto's Open Space, Parks and Golf Administration",
+        "phone": "+1-650-329-2506",
+        "tourism": "museum",
+        "website": "https://www.cityofpaloalto.org/gov/depts/csd/parks/preserves/baylands.asp",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4143116,
+        "lon": -122.0773109
+      },
+      "id": 31012132,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:country": "US",
+        "addr:housenumber": "1401",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "North Shoreline Boulevard",
+        "building": "yes",
+        "building:levels": "2",
+        "elev": "7.3",
+        "fee": "yes",
+        "height": "12.1",
+        "internet_access": "wlan",
+        "name": "Computer History Museum",
+        "opening_hours": "We-Su 10:00-17:00",
+        "payment:american_express": "yes",
+        "phone": "+1-650-810-1010",
+        "tourism": "museum",
+        "website": "https://www.computerhistory.org/",
+        "wikidata": "Q964035"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5187147,
+        "lon": -122.2728279
+      },
+      "id": 98837448,
+      "tags": {
+        "amenity": "arts_centre",
+        "building": "yes",
+        "name": "San Carlos Children's Theatre"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4539433,
+        "lon": -122.1812354
+      },
+      "id": 111834755,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "1090",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Merrill Street",
+        "building": "yes",
+        "building:levels": "1",
+        "description": "This building is the former Southern Pacific baggage building in the historic Menlo Park Rail Station.",
+        "name": "West Bay Model Railroad Association",
+        "source": "bing;local knowledge",
+        "tourism": "museum",
+        "website": "http://wbmrra.ning.com"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5126966,
+        "lon": -122.2528855
+      },
+      "id": 131057214,
+      "tags": {
+        "addr:city": "San Carlos",
+        "addr:housenumber": "601",
+        "addr:postcode": "94070",
+        "addr:street": "Skyway Road",
+        "building": "yes",
+        "check_date": "2025-12-04",
+        "layer": "1",
+        "museum": "aviation",
+        "name": "Hiller Aviation Museum",
+        "tourism": "museum",
+        "website": "https://www.hiller.org/",
+        "wikidata": "Q3313374"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4436084,
+        "lon": -122.1574107
+      },
+      "id": 132666335,
+      "tags": {
+        "addr:housenumber": "Palo Alto History Museum",
+        "building": "yes",
+        "name": "Palo Alto History Museum",
+        "source": "bing",
+        "tourism": "museum",
+        "website": "https://www.paloaltohistorymuseum.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4444825,
+        "lon": -122.157509
+      },
+      "id": 132666336,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "351",
+        "addr:postcode": "94301",
+        "addr:state": "CA",
+        "addr:street": "Homer Avenue",
+        "building": "house",
+        "ele": "20",
+        "fee": "no",
+        "gnis:feature_id": "1669750",
+        "museum": "history",
+        "name": "Museum of American Heritage",
+        "short_name": "MOAH",
+        "source": "USGS Geonames",
+        "tourism": "museum",
+        "website": "https://www.moah.org/",
+        "wikidata": "Q15961609",
+        "wikipedia": "en:Museum of American Heritage"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3808143,
+        "lon": -122.1120019
+      },
+      "id": 163377931,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "51",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "South San Antonio Road",
+        "building": "museum",
+        "description": "Los Altos History Museum",
+        "fee": "no",
+        "gnis:feature_id": "1828550",
+        "museum": "history",
+        "name": "Los Altos History Museum",
+        "operator": "Association of the Los Altos Historical Museum",
+        "operator:type": "private_non_profit",
+        "tourism": "museum",
+        "website": "https://www.losaltoshistory.org/",
+        "wikidata": "Q6681898",
+        "wikipedia": "en:Los Altos History Museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3135649,
+        "lon": -122.187741
+      },
+      "id": 196620070,
+      "tags": {
+        "building": "yes",
+        "building:levels": "1",
+        "museum": "nature",
+        "name": "David C. Daniels Nature Center",
+        "operator": "Midpeninsula Regional Open Space District",
+        "tourism": "museum",
+        "website": "https://www.openspace.org/sites/default/files/ss_dnc_brochure.pdf",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4434622,
+        "lon": -122.1446039
+      },
+      "id": 231246595,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1451",
+        "addr:street": "Middlefield Road",
+        "building": "yes",
+        "fee": "yes",
+        "name": "Palo Alto Junior Museum and Zoo",
+        "opening_hours": "Tu-Sa 10:00-17:00; Su 13:00-16:00",
+        "paloalto_ca:id": "16470",
+        "phone": "+1-650-329-2111",
+        "source": "City of Palo Alto CA 0713",
+        "tourism": "museum",
+        "website": "https://www.cityofpaloalto.org/gov/depts/csd/jmz/default.asp",
+        "wikidata": "Q28222817"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4276208,
+        "lon": -122.1669949
+      },
+      "id": 232805688,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "550",
+        "addr:state": "CA",
+        "addr:street": "Jane Stanford Way",
+        "building": "school",
+        "building:levels": "14",
+        "height": "87",
+        "name": "Hoover Tower",
+        "paloalto_ca:id": "29632",
+        "source": "City of Palo Alto CA 0713",
+        "tourism": "museum",
+        "wikidata": "Q5898829"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4870688,
+        "lon": -122.2296892
+      },
+      "id": 240212008,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2200",
+        "addr:postcode": "94063",
+        "addr:street": "Broadway Street",
+        "building": "civic",
+        "name": "San Mateo County History Museum",
+        "phone": "+1-650-299-0104",
+        "redwood_city_ca:bld_gid": "32744",
+        "source": "City of Redwood City, CA 1013",
+        "tourism": "museum",
+        "website": "https://historysmc.org/",
+        "wikidata": "Q24063771"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.377014,
+        "lon": -122.0241357
+      },
+      "id": 308966954,
+      "tags": {
+        "access": "permissive",
+        "alt_name": "Iron Man Museum",
+        "building": "yes",
+        "fee": "donation",
+        "name": "Joshua Hendy Iron Works Museum",
+        "note": "Open to employees; public tours by appointment only",
+        "operator": "Northrop Grumman",
+        "tourism": "museum",
+        "website": "https://www.ironmanmuseum.com/",
+        "wikidata": "Q6289890"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3640117,
+        "lon": -122.3006137
+      },
+      "id": 370517707,
+      "tags": {
+        "amenity": "arts_centre",
+        "building": "yes",
+        "name": "Artists' Barn"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3645256,
+        "lon": -122.3007787
+      },
+      "id": 370517734,
+      "tags": {
+        "amenity": "arts_centre",
+        "building": "yes",
+        "name": "Studios",
+        "note": "Not visible yet on Bing imagery",
+        "source": "survey"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3809366,
+        "lon": -122.1123139
+      },
+      "id": 379557732,
+      "tags": {
+        "alt_name": "J. Gilbert Smith History House",
+        "building": "house",
+        "fee": "no",
+        "heritage": "4;8",
+        "heritage:operator": "cphi;Los Altos",
+        "heritage:operator:wikidata": "Q16152996;Q864124",
+        "heritage:ref": "692;4",
+        "heritage:since": "1987",
+        "historic": "heritage",
+        "museum": "history",
+        "name": "J. Gilbert Smith House",
+        "name:etymology": "J. Gilbert Smith",
+        "opening_hours": "\"by appointment\"",
+        "operator": "Association of the Los Altos Historical Museum",
+        "operator:type": "private_non_profit",
+        "tourism": "museum",
+        "website": "https://www.losaltoshistory.org/exhibit/j-gilbert-smith-house/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.518056,
+        "lon": -122.2876586
+      },
+      "id": 391681846,
+      "tags": {
+        "amenity": "arts_centre",
+        "building": "yes",
+        "name": "Madison Art Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4735101,
+        "lon": -122.2787031
+      },
+      "id": 392272362,
+      "tags": {
+        "building": "yes",
+        "name": "Bill and Jean Lane Education Center",
+        "tourism": "museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5075442,
+        "lon": -122.2620842
+      },
+      "id": 463817682,
+      "tags": {
+        "building": "yes",
+        "name": "Museum of San Carlos History",
+        "opening_hours": "Sa 13:00-16:00",
+        "tourism": "museum",
+        "website": "https://www.sancarloshistorymuseum.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4337669,
+        "lon": -122.1707829
+      },
+      "id": 493811440,
+      "tags": {
+        "addr:housenumber": "314",
+        "addr:street": "Lomita Drive",
+        "building": "yes",
+        "name": "Anderson Collection at Stanford University",
+        "opening_hours": "We-Mo 11:00-17:00; Th 11:00-20:00",
+        "operator": "Stanford University",
+        "phone": "+1-650-721-6055",
+        "tourism": "museum",
+        "website": "https://anderson.stanford.edu/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3318648,
+        "lon": -122.0983212
+      },
+      "id": 561665111,
+      "tags": {
+        "access": "private",
+        "description": "Reconstructions and cultural exhibits, primarily for organized children's educational outings",
+        "landuse": "meadow",
+        "name": "Ohlone Village",
+        "tourism": "museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4116248,
+        "lon": -122.0543378
+      },
+      "id": 1293125338,
+      "tags": {
+        "addr:city": "Moffett Field",
+        "addr:housenumber": "Building 126",
+        "addr:postcode": "94035-0016",
+        "addr:state": "CA",
+        "email": "moffettmuseum@sbcglobal.net",
+        "name": "Moffett Field Historical Society Museum",
+        "note": "Adults: $10, Youth $3, Kids 12 and under free",
+        "opening_hours": "We-Su 00:10:00-15:00",
+        "phone": "+1-650-964-4024",
+        "tourism": "museum",
+        "website": "https://www.moffettfieldmuseum.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4074275,
+        "lon": -122.111134
+      },
+      "id": 9717339,
+      "tags": {
+        "addr:housenumber": "230",
+        "addr:street": "San Antonio Circle",
+        "amenity": "arts_centre",
+        "building": "yes",
+        "fax": "+1-650-917-6813",
+        "name": "Community School of Music and Arts",
+        "phone": "+1-650-917-6800",
+        "training": "music",
+        "type": "multipolygon",
+        "website": "https://arts4all.org",
+        "wheelchair": "yes"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4330227,
+        "lon": -122.1709108
+      },
+      "id": 12236339,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "328",
+        "addr:postcode": "94305",
+        "addr:state": "CA",
+        "addr:street": "Lomita Drive",
+        "building": "yes",
+        "layer": "1",
+        "museum": "art",
+        "name": "Cantor Arts Center",
+        "name:etymology": "Iris Cantor;B. Gerald Cantor",
+        "name:etymology:wikidata": "Q6070166;Q2897633",
+        "official_name": "Iris & B. Gerald Cantor Center for Visual Arts at Stanford University",
+        "old_name": "Stanford University Museum of Art",
+        "operator": "Stanford University",
+        "operator:type": "university",
+        "operator:wikidata": "Q41506",
+        "paloalto_ca:id": "29436",
+        "source": "City of Palo Alto CA 0713",
+        "tourism": "museum",
+        "type": "multipolygon",
+        "wikidata": "Q1672708",
+        "wikipedia": "en:Cantor Arts Center"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:16:58Z"
+  },
+  "version": 0.6
+}

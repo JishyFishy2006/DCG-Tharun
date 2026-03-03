@@ -1,0 +1,149 @@
+{
+  "elements": [
+    {
+      "id": 368169966,
+      "lat": 38.4468529,
+      "lon": -121.8221847,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "19",
+        "gnis:feature_id": "1799891",
+        "name": "Dixon Public Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 10925410913,
+      "lat": 38.6596432,
+      "lon": -121.7404132,
+      "tags": {
+        "amenity": "library"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 38.5563264,
+        "lon": -121.7510219
+      },
+      "id": 27831653,
+      "tags": {
+        "amenity": "library",
+        "building": "school",
+        "building:levels": "2",
+        "name": "Craig Armstrong Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5569359,
+        "lon": -121.747117
+      },
+      "id": 32615084,
+      "tags": {
+        "amenity": "library",
+        "building": "civic",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Mary L. Stevens-Davis Branch (Yolo County Library)"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.541483,
+        "lon": -121.7163213
+      },
+      "id": 256929283,
+      "tags": {
+        "amenity": "library",
+        "building": "school",
+        "name": "Marguerite Montgomery Elementary South Davis Satelite Branch (Yolo County Library)",
+        "operator": "Yolo County Library & Davis Joint Unified School District",
+        "source": "Bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6792283,
+        "lon": -121.7737659
+      },
+      "id": 270513472,
+      "tags": {
+        "amenity": "library",
+        "building": "yes",
+        "ele": "21",
+        "name": "Woodland Public Library",
+        "operator": "City of Woodland"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4467094,
+        "lon": -121.822231
+      },
+      "id": 1011911982,
+      "tags": {
+        "amenity": "library",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4468664,
+        "lon": -121.8220529
+      },
+      "id": 1011911983,
+      "tags": {
+        "amenity": "library",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5397313,
+        "lon": -121.7491019
+      },
+      "id": 18189,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "100",
+        "addr:postcode": "95616",
+        "addr:state": "CA",
+        "addr:street": "West Quad Avenue",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "books": "adults;antiquarian;academic;yes;religion;comics;comic;children",
+        "building": "yes",
+        "building:levels": "4",
+        "check_date": "2024-08-21",
+        "description": "UC Davis main library. books, resources, study space",
+        "email": "library@ucdavis.edu",
+        "internet_access": "wlan",
+        "name": "Shields Library",
+        "opening_hours": "variable https://library.ucdavis.edu/hours/",
+        "operator": "University Of California-Davis",
+        "operator:type": "university",
+        "phone": "+1 530-752-8792",
+        "ref:isil": "US-cua",
+        "type": "multipolygon",
+        "website": "https://library.ucdavis.edu/location/peter-j-shields-library/",
+        "wikidata": "Q7496190"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:10:43Z"
+  },
+  "version": 0.6
+}

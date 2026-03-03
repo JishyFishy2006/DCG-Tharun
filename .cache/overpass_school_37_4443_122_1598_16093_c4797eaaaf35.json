@@ -1,0 +1,4708 @@
+{
+  "elements": [
+    {
+      "id": 358763366,
+      "lat": 37.5243811,
+      "lon": -122.2827457,
+      "tags": {
+        "amenity": "school",
+        "ele": "32",
+        "gnis:feature_id": "220851",
+        "name": "Central Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358763902,
+      "lat": 37.51696,
+      "lon": -122.2850082,
+      "tags": {
+        "amenity": "school",
+        "ele": "49",
+        "gnis:feature_id": "221377",
+        "name": "Notre Dame de Namur University"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358764512,
+      "lat": 37.4349393,
+      "lon": -122.1171855,
+      "tags": {
+        "amenity": "school",
+        "ele": "2",
+        "gnis:feature_id": "222078",
+        "name": "De Anza School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358765645,
+      "lat": 37.4793822,
+      "lon": -122.2049653,
+      "tags": {
+        "amenity": "school",
+        "ele": "7",
+        "gnis:feature_id": "223318",
+        "name": "Fair Oaks Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358766405,
+      "lat": 37.4621608,
+      "lon": -122.130797,
+      "tags": {
+        "amenity": "school",
+        "ele": "3",
+        "gnis:feature_id": "224051",
+        "name": "Edison Ronald McNair Academy"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358767186,
+      "lat": 37.4471611,
+      "lon": -122.1452418,
+      "tags": {
+        "amenity": "school",
+        "ele": "9",
+        "gnis:feature_id": "224933",
+        "name": "Harker School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358769353,
+      "lat": 37.4877151,
+      "lon": -122.243855,
+      "tags": {
+        "amenity": "school",
+        "ele": "11",
+        "gnis:feature_id": "227134",
+        "name": "Lincoln School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358770020,
+      "lat": 37.5246968,
+      "lon": -122.2750092,
+      "tags": {
+        "amenity": "school",
+        "ele": "6",
+        "gnis:feature_id": "227935",
+        "name": "Nesbit Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358770452,
+      "lat": 37.5496585,
+      "lon": -122.0380175,
+      "tags": {
+        "amenity": "school",
+        "ele": "8",
+        "gnis:feature_id": "228373",
+        "name": "MacGregor Interior School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358770852,
+      "lat": 37.3971625,
+      "lon": -122.0871846,
+      "tags": {
+        "amenity": "school",
+        "ele": "21",
+        "gnis:feature_id": "228821",
+        "name": "Miramonte School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358772222,
+      "lat": 37.4268839,
+      "lon": -122.1232968,
+      "tags": {
+        "amenity": "school",
+        "denomination": "catholic",
+        "ele": "5",
+        "gnis:feature_id": "230153",
+        "name": "Our Lady of the Rosary School",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358773397,
+      "lat": 37.4792907,
+      "lon": -122.2375942,
+      "tags": {
+        "amenity": "school",
+        "ele": "7",
+        "gnis:feature_id": "231402",
+        "name": "Redeemer School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358777340,
+      "lat": 37.5239239,
+      "lon": -122.3039061,
+      "tags": {
+        "amenity": "school",
+        "ele": "59",
+        "gnis:feature_id": "236348",
+        "name": "Alpha Beacon Christian School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358779033,
+      "lat": 37.4626343,
+      "lon": -122.1573861,
+      "tags": {
+        "amenity": "school",
+        "ele": "11",
+        "gnis:feature_id": "237931",
+        "name": "Willow Oaks Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358819511,
+      "lat": 37.549818,
+      "lon": -122.037462,
+      "tags": {
+        "amenity": "school",
+        "ele": "8",
+        "gnis:feature_id": "1692899",
+        "name": "Newark Opportunity School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830778,
+      "lat": 37.5154246,
+      "lon": -122.2864636,
+      "tags": {
+        "amenity": "school",
+        "ele": "32",
+        "gnis:feature_id": "1785960",
+        "name": "Notre Dame High School",
+        "wikidata": "Q7063418"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830867,
+      "lat": 37.5318812,
+      "lon": -122.3049689,
+      "tags": {
+        "amenity": "school",
+        "ele": "22",
+        "gnis:feature_id": "1786001",
+        "name": "Laurel Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831115,
+      "lat": 37.4740757,
+      "lon": -122.2604901,
+      "tags": {
+        "amenity": "school",
+        "ele": "42",
+        "gnis:feature_id": "1786195",
+        "name": "Saint Matthias School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831168,
+      "lat": 37.4716051,
+      "lon": -122.1341305,
+      "tags": {
+        "amenity": "school",
+        "ele": "5",
+        "gnis:feature_id": "1786240",
+        "name": "Narobi College"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831173,
+      "lat": 37.4493695,
+      "lon": -122.1954725,
+      "tags": {
+        "amenity": "school",
+        "ele": "25",
+        "gnis:feature_id": "1786246",
+        "name": "Saint Joseph Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838243,
+      "lat": 37.3874409,
+      "lon": -122.013571,
+      "tags": {
+        "COUNTYFP": "085",
+        "STATEFP": "06",
+        "Tiger:MTFCC": "K2543",
+        "amenity": "school",
+        "ele": "13",
+        "gnis:feature_id": "1828520",
+        "name": "The Kings Academy",
+        "source": "Tiger2009"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838460,
+      "lat": 37.3598763,
+      "lon": -122.1004523,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "625",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Magdalena Avenue",
+        "alt_name": "Los Altos Christian High School;Los Altos Christian School",
+        "amenity": "school",
+        "denomination": "baptist",
+        "ele": "60",
+        "gnis:feature_id": "1828710",
+        "grades": "K-10",
+        "name": "Los Altos Christian Schools",
+        "operator": "Bridges Community Church",
+        "operator:type": "religious",
+        "preschool": "yes",
+        "religion": "christian",
+        "short_name": "LACS",
+        "website": "https://www.lacs.com/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358857649,
+      "lat": 37.4622222,
+      "lon": -122.1308333,
+      "tags": {
+        "amenity": "school",
+        "ele": "3",
+        "gnis:feature_id": "2124484",
+        "name": "East Palo Alto Academy"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358858301,
+      "lat": 37.4081287,
+      "lon": -122.0239534,
+      "tags": {
+        "amenity": "school",
+        "ele": "4",
+        "gnis:feature_id": "2370612",
+        "name": "Cogswell Polytechnical College",
+        "wikidata": "Q5141289"
+      },
+      "type": "node"
+    },
+    {
+      "id": 515627029,
+      "lat": 37.4193018,
+      "lon": -122.3232129,
+      "tags": {
+        "amenity": "school",
+        "name": "Kings Mountain School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 582458281,
+      "lat": 37.3851261,
+      "lon": -122.0620873,
+      "tags": {
+        "amenity": "school",
+        "name": "Western Montessori"
+      },
+      "type": "node"
+    },
+    {
+      "id": 943845219,
+      "lat": 37.395919,
+      "lon": -122.0994592,
+      "tags": {
+        "amenity": "school",
+        "name": "GanTorah Preschool"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1323011584,
+      "lat": 37.3737466,
+      "lon": -122.0527865,
+      "tags": {
+        "amenity": "school",
+        "name": "Tiger martial arts academy"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1388187054,
+      "lat": 37.4141289,
+      "lon": -122.0932908,
+      "tags": {
+        "addr:housenumber": "2105",
+        "addr:street": "Old Middlefield Way",
+        "amenity": "school",
+        "name": "Art School of San Francisco Bay",
+        "school": "art",
+        "website": "https://www.artschoolsfbay.com/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1437820274,
+      "lat": 37.5433258,
+      "lon": -122.246437,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "225",
+        "addr:postcode": "94065",
+        "addr:state": "CA",
+        "addr:street": "Shearwater Parkway",
+        "amenity": "school",
+        "grades": "k-5",
+        "name": "Redwood Shores Elementary",
+        "operator": "Belmont-Redwood Shores School District",
+        "phone": "+1-650-637-4800",
+        "website": "https://redwoodshores.brssd.org/",
+        "wheelchair": "yes",
+        "wikidata": "Q4884443",
+        "wikipedia": "en:Belmont \u2013 Redwood Shores School District"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1477387007,
+      "lat": 37.4263652,
+      "lon": -122.1231251,
+      "tags": {
+        "amenity": "school",
+        "name": "International School of the Peninsula"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1674164740,
+      "lat": 37.4812737,
+      "lon": -122.228814,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "1402",
+        "addr:postcode": "94063",
+        "addr:street": "El Camino Real",
+        "amenity": "school",
+        "check_date": "2025-06-11",
+        "name": "Beauty & Elegance Academy",
+        "redwood_city_ca:addr_id": "16927",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2398606827,
+      "lat": 37.4202223,
+      "lon": -122.1015146,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "800",
+        "addr:street": "San Antonio Avenue",
+        "amenity": "school",
+        "name": "Sequoia Academy",
+        "phone": "+1-650-847-1368",
+        "website": "http://www.sequoiaacademy.com/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2399562236,
+      "lat": 37.4333995,
+      "lon": -122.1290282,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2729",
+        "addr:street": "Middlefield Road",
+        "amenity": "school",
+        "check_date": "2023-12-28",
+        "name": "Young Builders"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2527515416,
+      "lat": 37.3835631,
+      "lon": -122.0077597,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "447",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "De Guigne Drive",
+        "amenity": "school",
+        "name": "Christian Leadership Institute",
+        "name:en": "Christian Leadership Institute",
+        "name:zh": "\u5317\u7f8e\u57fa\u7763\u795e\u5b78\u9662",
+        "religion": "christian",
+        "source": "photograph",
+        "training": "religion",
+        "website": "http://www.cliglobal.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2600782818,
+      "lat": 37.3768007,
+      "lon": -122.0767204,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1350",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "addr:unit": "14B",
+        "amenity": "school",
+        "name": "Early Music Minds",
+        "phone": "+1-650-776-3686",
+        "website": "http://www.earlymusicminds.com/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2609970313,
+      "lat": 37.5240543,
+      "lon": -122.2660449,
+      "tags": {
+        "addr:housenumber": "1301",
+        "addr:street": "Shoreway Road",
+        "amenity": "school",
+        "name": "UC Berkeley Extension"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2619982716,
+      "lat": 37.3994044,
+      "lon": -122.1140423,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2025-12-04",
+        "name": "School for Independant Learning"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2637767685,
+      "lat": 37.4519169,
+      "lon": -122.1801198,
+      "tags": {
+        "addr:floor": "2",
+        "amenity": "school",
+        "name": "Lydian Academy",
+        "source": "photograph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2663431570,
+      "lat": 37.365463,
+      "lon": -122.0151845,
+      "tags": {
+        "amenity": "school",
+        "name": "Boost Up Kids Academy",
+        "source": "photograph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4235060902,
+      "lat": 37.4867684,
+      "lon": -122.210204,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "890",
+        "addr:postcode": "94063",
+        "addr:state": "CA",
+        "addr:street": "Broadway Street",
+        "amenity": "school",
+        "name": "Summit Preparatory Charter High School",
+        "wikidata": "Q7637857"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5768668597,
+      "lat": 37.5031533,
+      "lon": -122.2132553,
+      "tags": {
+        "amenity": "school",
+        "name": "Spinnaker Sailing"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6215059104,
+      "lat": 37.4809895,
+      "lon": -122.1937217,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "903",
+        "addr:postcode": "94063",
+        "addr:state": "CA",
+        "addr:street": "10th Avenue",
+        "amenity": "school",
+        "name": "Taft Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 7450577940,
+      "lat": 37.4147132,
+      "lon": -122.0901545,
+      "tags": {
+        "amenity": "school",
+        "name": "Art School of San Francisco Bay",
+        "school": "art"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8246658022,
+      "lat": 37.4474561,
+      "lon": -122.1178996,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2525",
+        "addr:paloaltoca_id": "8801",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "East Bayshore Road",
+        "amenity": "school",
+        "name": "Hope Technology School",
+        "website": "https://hopetechschool.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8531287691,
+      "lat": 37.3495449,
+      "lon": -122.0425545,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1395",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Hollenbeck Avenue",
+        "alt_name": "Resurrection School",
+        "amenity": "school",
+        "denomination": "roman_catholic",
+        "gnis:feature_id": "1830418",
+        "grades": "TK-8",
+        "name": "Resurrection Catholic School",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:type": "religious",
+        "operator:wikidata": "Q875815",
+        "phone": "+1-408-245-4571",
+        "religion": "christian",
+        "website": "https://rescatholicschool.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8618960370,
+      "lat": 37.3965202,
+      "lon": -122.0839951,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1200",
+        "addr:postcode": "94041",
+        "addr:state": "CA",
+        "addr:street": "Villa Street",
+        "addr:unit": "100",
+        "amenity": "school",
+        "fixme": "Somewhere on this floor",
+        "level": "0",
+        "name": "Khan Lab School",
+        "name:etymology": "Sal Khan",
+        "name:etymology:wikidata": "Q471472",
+        "website": "https://www.khanlabschool.org/",
+        "wikidata": "Q28222656",
+        "wikipedia": "en:Khan Lab School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8953108238,
+      "lat": 37.5164511,
+      "lon": -122.3065188,
+      "tags": {
+        "addr:city": "Belmont",
+        "addr:housenumber": "2525",
+        "addr:postcode": "94002",
+        "addr:state": "CA",
+        "addr:street": "Buena Vista Avenue",
+        "amenity": "school",
+        "grades": "1-5",
+        "name": "Cipriani Elementary School",
+        "website": "https://cipriani.brssd.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 9406465898,
+      "lat": 37.3499745,
+      "lon": -122.0421815,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1395",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Hollenbeck Avenue",
+        "amenity": "school",
+        "denomination": "catholic",
+        "grades": "TK-8",
+        "name": "Resurrection Catholic School",
+        "religion": "christian",
+        "website": "https://rescatholicschool.org"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11517018690,
+      "lat": 37.4608795,
+      "lon": -122.180675,
+      "tags": {
+        "amenity": "school",
+        "description": "This is the site of Menlo Park's first temporary school, occupied in 1874 in the vestry of the Church of Nativity.",
+        "name": "Menlo Park's First Temporary School",
+        "source": "Menlo Park Historical Assn",
+        "start_date": "1874"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12619858313,
+      "lat": 37.3642886,
+      "lon": -122.1050727,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1040",
+        "addr:street": "Border Road",
+        "amenity": "school",
+        "name": "Ventana School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 13247235158,
+      "lat": 37.5179493,
+      "lon": -122.2870423,
+      "tags": {
+        "amenity": "school",
+        "email": "office@compasshigh.org",
+        "grades": "9-12",
+        "name": "Compass High School",
+        "website": "https://www.compasshigh.org"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 37.4026938,
+        "lon": -122.1342171
+      },
+      "id": 23845790,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "780",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "Arastradero Road",
+        "amenity": "school",
+        "fax": "+1 650 493 7801",
+        "grades": "9-12",
+        "internet_access": "wlan",
+        "mascot": "Titans",
+        "name": "Henry M. Gunn High School",
+        "operator": "Palo Alto Unified School District",
+        "operator:wikidata": "Q7128512",
+        "phone": "+1 650-354-8200",
+        "website": "https://gunn.pausd.org/",
+        "wikidata": "Q5618905"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5237522,
+        "lon": -122.3042019
+      },
+      "id": 23906452,
+      "tags": {
+        "amenity": "school",
+        "created_by": "JOSM",
+        "source": "yahoo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5095678,
+        "lon": -122.3220648
+      },
+      "id": 23916350,
+      "tags": {
+        "amenity": "school",
+        "ele": "207",
+        "gnis:feature_id": "1785903",
+        "name": "Fox Elementary School",
+        "source": "yahoo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5114229,
+        "lon": -122.3119245
+      },
+      "id": 23917951,
+      "tags": {
+        "amenity": "school",
+        "ele": "173",
+        "gnis:feature_id": "231197",
+        "name": "Ralston Middle School",
+        "source": "yahoo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4106772,
+        "lon": -122.0856135
+      },
+      "id": 23918877,
+      "tags": {
+        "addr:housenumber": "1701",
+        "addr:street": "Rock Street",
+        "amenity": "school",
+        "education": "school",
+        "gnis:feature_id": "221831",
+        "name": "Crittenden Middle School",
+        "operator": "Whisman School District"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4052776,
+        "lon": -122.08421
+      },
+      "id": 23918926,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1625",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "San Luis Avenue",
+        "amenity": "school",
+        "gnis:feature_id": "236238",
+        "name": "Theuerkauf Elementary School",
+        "note": "It's hard to know what to tag as the boundaries for this school, as its playing fields are apparently shared with Stevenson PACT Elementary School and also form part of a park.",
+        "operator": "Mountain View Whisman School District",
+        "source:addr": "https://theuerkauf.mvwsd.org/",
+        "website": "https://theuerkauf.mvwsd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5053962,
+        "lon": -122.2885887
+      },
+      "id": 23938475,
+      "tags": {
+        "addr:city": "Belmont",
+        "addr:full": "1400 Alameda De Las Pulgas, Belmont, CA 94002-3585",
+        "addr:housenumber": "1400",
+        "addr:postcode": "94002-3585",
+        "addr:state": "CA",
+        "addr:street": "Alameda De Las Pulgas",
+        "amenity": "school",
+        "ele": "67",
+        "gnis:feature_id": "220600",
+        "grades": "9-12",
+        "mascot": "Scots",
+        "name": "Carlmont High School",
+        "religion": "none",
+        "source": "yahoo",
+        "source_ref": "carlmont.seq.org",
+        "website": "https://www.carlmonths.org/",
+        "wikidata": "Q5041435"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5105367,
+        "lon": -122.283629
+      },
+      "id": 24052035,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "ele": "81",
+        "gnis:feature_id": "226270",
+        "name": "Charles Armstrong Elementary School",
+        "source": "Yahoo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5151555,
+        "lon": -122.2867642
+      },
+      "id": 24052046,
+      "tags": {
+        "amenity": "school",
+        "source": "yahoo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5086196,
+        "lon": -122.2864795
+      },
+      "id": 24052067,
+      "tags": {
+        "addr:city": "San Carlos",
+        "addr:full": "750 Dartmouth Ave., San Carlos, CA 94070",
+        "addr:housenumber": "750",
+        "addr:postcode": "94070",
+        "addr:state": "CA",
+        "addr:street": "Dartmouth Ave.",
+        "amenity": "school",
+        "name": "Tierra Linda Middle School",
+        "source": "yahoo",
+        "source_ref": "sancarlos.k12.ca.us"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3356833,
+        "lon": -122.048332
+      },
+      "id": 24429374,
+      "tags": {
+        "addr:city": "Cupertino",
+        "addr:housenumber": "21370",
+        "addr:postcode": "95014-0292",
+        "addr:state": "CA",
+        "addr:street": "Homestead Road",
+        "amenity": "school",
+        "mascot": "Mustangs",
+        "name": "Homestead High School",
+        "website": "https://hhs.fuhsd.org/",
+        "wikidata": "Q5890521"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3475821,
+        "lon": -122.035772
+      },
+      "id": 24429375,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "545",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Cheyenne Drive",
+        "amenity": "school",
+        "ele": "56",
+        "gnis:feature_id": "229558",
+        "name": "Nimitz Elementary School",
+        "official_name": "Chester W Nimitz Elementary School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "website": "https://nimitz.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3540064,
+        "lon": -122.0352763
+      },
+      "id": 24429376,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "575",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "West Fremont Avenue",
+        "amenity": "school",
+        "ele": "49",
+        "gnis:feature_id": "223869",
+        "grades": "9-12",
+        "name": "Fremont High School",
+        "operator": "Fremont Union High School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q4162524",
+        "wikidata": "Q5501590",
+        "wikipedia": "en:Fremont High School (Sunnyvale, California)"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3610142,
+        "lon": -122.0522598
+      },
+      "id": 25207413,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1080",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Mango Avenue",
+        "amenity": "school",
+        "name": "Sunnyvale Middle School",
+        "operator": "Sunnyvale School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7640939",
+        "wikidata": "Q7640931"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3659123,
+        "lon": -122.0566887
+      },
+      "id": 25207425,
+      "tags": {
+        "amenity": "school",
+        "name": "Cherry Chase Elementary School",
+        "operator": "Sunnyvale School District",
+        "wikidata": "Q5092302"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3744904,
+        "lon": -122.0750568
+      },
+      "id": 25207428,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "253",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Martens Avenue",
+        "amenity": "school",
+        "education": "school",
+        "grades": "TK-5",
+        "name": "Amy Imai Elementary School",
+        "operator": "Mountain View Whisman School District",
+        "operator:type": "public",
+        "phone": "+1-650-526-3490",
+        "website": "https://imai.mvwsd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3715298,
+        "lon": -122.1066378
+      },
+      "id": 25207441,
+      "tags": {
+        "amenity": "school",
+        "name": "Covington Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3579484,
+        "lon": -122.0714527
+      },
+      "id": 25355626,
+      "tags": {
+        "amenity": "school",
+        "ele": "59",
+        "gnis:feature_id": "229836",
+        "name": "Oak Avenue Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3590528,
+        "lon": -122.0664435
+      },
+      "id": 25355634,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "3535",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Truman Avenue",
+        "amenity": "school",
+        "grades": "9-12",
+        "mascot": "Spartans",
+        "name": "Mountain View High School",
+        "operator": "Mountain View Los Altos Union High School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q6925316",
+        "website": "https://mvhs.mvla.net/",
+        "wikidata": "Q6925364",
+        "wikipedia": "en:Mountain View High School (Mountain View, California)"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3422387,
+        "lon": -122.0824682
+      },
+      "id": 25401662,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1160",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Saint Joseph Avenue",
+        "amenity": "school",
+        "grades": "TK-5",
+        "name": "Montclaire Elementary School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "phone": "+1-650-967-9388",
+        "website": "https://montclaire.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3831757,
+        "lon": -122.1011745
+      },
+      "id": 25451458,
+      "tags": {
+        "amenity": "school",
+        "ele": "43",
+        "gnis:feature_id": "218161",
+        "name": "Almond Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3868205,
+        "lon": -122.1091104
+      },
+      "id": 25451483,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "201",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Almond Avenue",
+        "amenity": "school",
+        "ele": "42",
+        "gnis:feature_id": "1828451",
+        "grades": "9-12",
+        "mascot": "Eagles",
+        "name": "Los Altos High School",
+        "operator": "Mountain View Los Altos Union High School District",
+        "operator:wikidata": "Q6925316",
+        "website": "https://lahs.mvla.net/",
+        "wikidata": "Q6681897"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3806788,
+        "lon": -122.0481915
+      },
+      "id": 25795490,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1054",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "Carson Drive",
+        "amenity": "school",
+        "name": "Vargas Elementary School",
+        "operator": "Sunnyvale School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7640939"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.393888,
+        "lon": -122.122806
+      },
+      "id": 25819434,
+      "tags": {
+        "amenity": "school",
+        "gnis:feature_id": "232561",
+        "name": "Santa Rita Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4088985,
+        "lon": -122.0990247
+      },
+      "id": 26509167,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "420",
+        "addr:postcode": "94043",
+        "addr:street": "Thompson Avenue",
+        "amenity": "school",
+        "name": "Monta Loma Elementary School",
+        "phone": "+1-650-903-6915",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3719857,
+        "lon": -122.0944636
+      },
+      "id": 28357710,
+      "tags": {
+        "amenity": "school",
+        "name": "Springer Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3638823,
+        "lon": -122.0817081
+      },
+      "id": 28518593,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:country": "US",
+        "addr:housenumber": "1120",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Covington Road",
+        "amenity": "school",
+        "ele": "56",
+        "fax": "+1 650 968 3918",
+        "gnis:feature_id": "219335",
+        "name": "Georgina P. Blach Intermediate School",
+        "phone": "+1 650 934 3800",
+        "website": "https://www.blachschool.org/",
+        "wikidata": "Q4920034",
+        "wikipedia": "en:Blach Intermediate School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4429706,
+        "lon": -122.1431255
+      },
+      "id": 28571092,
+      "tags": {
+        "amenity": "school",
+        "ele": "9",
+        "gnis:feature_id": "225056",
+        "name": "Walter Hays Elementary School",
+        "url": "http://www.hays.pausd.org/",
+        "wikidata": "Q7965102",
+        "wikipedia": "en:Walter Hays School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4358108,
+        "lon": -122.1557688
+      },
+      "id": 28571262,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "50",
+        "addr:postcode": "94301",
+        "addr:state": "CA",
+        "addr:street": "Embarcadero Road",
+        "alt_name": "Palo Alto Senior High School",
+        "amenity": "school",
+        "ele": "16",
+        "gnis:feature_id": "230273",
+        "loc_name": "Paly",
+        "mascot": "Vikings",
+        "name": "Palo Alto High School",
+        "operator": "Palo Alto Unified School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7128512",
+        "website": "http://paly.pausd.org/",
+        "wikidata": "Q7128507",
+        "wikipedia": "en:Palo Alto High School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4386585,
+        "lon": -122.1518899
+      },
+      "id": 28595561,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1310",
+        "addr:postcode": "94301",
+        "addr:state": "CA",
+        "addr:street": "Bryant Street",
+        "amenity": "school",
+        "ele": "13",
+        "gnis:feature_id": "220685",
+        "name": "Castilleja High School",
+        "phone": "+1-650-328-3160",
+        "website": "https://www.castilleja.org/",
+        "wikidata": "Q5049888"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4497348,
+        "lon": -122.1341916
+      },
+      "id": 28657764,
+      "tags": {
+        "amenity": "school",
+        "ele": "5",
+        "gnis:feature_id": "224542",
+        "name": "Duveneck Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3409297,
+        "lon": -122.0625445
+      },
+      "id": 28664563,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1635",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Belleville Way",
+        "amenity": "school",
+        "ele": "77",
+        "gnis:feature_id": "237536",
+        "name": "West Valley Elementary School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "website": "https://westvalley.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.33937,
+        "lon": -122.0581352
+      },
+      "id": 28664567,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1650",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "South Bernardo Avenue",
+        "amenity": "school",
+        "name": "Cupertino Middle School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "website": "https://cms.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4458109,
+        "lon": -122.150583
+      },
+      "id": 28673315,
+      "tags": {
+        "amenity": "school",
+        "ele": "12",
+        "gnis:feature_id": "217981",
+        "name": "Addison Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3811624,
+        "lon": -122.1304601
+      },
+      "id": 28678333,
+      "tags": {
+        "amenity": "school",
+        "ele": "69",
+        "gnis:feature_id": "1828421",
+        "name": "Gardner Bullis Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3613945,
+        "lon": -122.0810229
+      },
+      "id": 28689207,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1175",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Altamead Drive",
+        "amenity": "school",
+        "denomination": "seventh_day_adventist",
+        "ele": "57",
+        "gnis:feature_id": "220611",
+        "name": "Miramonte Christian School",
+        "religion": "christian",
+        "website": "https://www.miramonteschool.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5621381,
+        "lon": -122.0522178
+      },
+      "id": 28779808,
+      "tags": {
+        "amenity": "school",
+        "name": "Forest Park Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4381795,
+        "lon": -122.2125894
+      },
+      "id": 29042599,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "Las Lomitas Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4276331,
+        "lon": -122.2019709
+      },
+      "id": 29042603,
+      "tags": {
+        "amenity": "school",
+        "name": "La Entrada Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4286012,
+        "lon": -122.2038914
+      },
+      "id": 29042607,
+      "tags": {
+        "amenity": "school",
+        "name": "Philips Brooks Private School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4291971,
+        "lon": -122.2024859
+      },
+      "id": 29042612,
+      "tags": {
+        "amenity": "school",
+        "name": "Las Lomitas School District Office"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3624825,
+        "lon": -122.1162638
+      },
+      "id": 29188970,
+      "tags": {
+        "addr:city": "Los Altos Hills",
+        "addr:housenumber": "12816",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "El Monte Road",
+        "alt_name": "Saint Nicholas Catholic School",
+        "amenity": "school",
+        "denomination": "roman_catholic",
+        "ele": "96",
+        "gnis:feature_id": "1828729",
+        "name": "Saint Nicholas School",
+        "religion": "christian",
+        "website": "https://www.stnicholaslah.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.360528,
+        "lon": -122.0926629
+      },
+      "id": 29231826,
+      "tags": {
+        "amenity": "school",
+        "ele": "59",
+        "gnis:feature_id": "227808",
+        "name": "Loyola Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.387701,
+        "lon": -122.1420062
+      },
+      "id": 29444194,
+      "tags": {
+        "addr:city": "Los Altos Hills",
+        "addr:housenumber": "26800",
+        "addr:postcode": "94022-1919",
+        "addr:state": "CA",
+        "addr:street": "West Fremont Road",
+        "alt_name": "Pinewood High School",
+        "amenity": "school",
+        "ele": "58",
+        "gnis:feature_id": "223871",
+        "grades": "7-12",
+        "name": "Pinewood School Upper Campus",
+        "old_name": "Fremont Hills School",
+        "operator": "Creative Center of Los Altos",
+        "operator:type": "private",
+        "operator:wikidata": "Q7195601",
+        "website": "https://www.pinewood.edu/education/grades-7-12"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3850473,
+        "lon": -122.0883338
+      },
+      "id": 31009284,
+      "tags": {
+        "amenity": "school",
+        "ele": "34",
+        "gnis:feature_id": "232192",
+        "name": "Saint Joseph's School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4073357,
+        "lon": -122.1297315
+      },
+      "id": 31068053,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4100",
+        "addr:postcode": "94306-3106",
+        "addr:state": "CA",
+        "addr:street": "Orme Street",
+        "alt_name": "Juana Briones School",
+        "amenity": "school",
+        "ele": "21",
+        "fax": "+1-650-856-3750",
+        "gnis:feature_id": "227494",
+        "grades": "K-5",
+        "name": "Juana Briones Elementary School",
+        "name:etymology": "Juana Briones de Miranda",
+        "name:etymology:wikidata": "Q6301436",
+        "old_name": "Loma Vista School",
+        "operator": "Palo Alto Unified School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7128512",
+        "phone": "+1-650-856-0877",
+        "website": "https://briones.pausd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4766474,
+        "lon": -122.1611497
+      },
+      "id": 34081629,
+      "tags": {
+        "amenity": "school",
+        "name": "Belle Haven Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4842085,
+        "lon": -122.2365185
+      },
+      "id": 34395033,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "1201",
+        "addr:postcode": "94062",
+        "addr:street": "Brewster Avenue",
+        "amenity": "school",
+        "name": "Sequoia High School",
+        "phone": "+1-650-367-9780",
+        "source": "Yahoo",
+        "website": "https://www.sequoiahs.org/",
+        "wikidata": "Q7452544"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4807855,
+        "lon": -122.2362013
+      },
+      "id": 34395519,
+      "tags": {
+        "amenity": "school",
+        "ele": "6",
+        "gnis:feature_id": "228402",
+        "name": "McKinley Intermediate School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4777331,
+        "lon": -122.1384116
+      },
+      "id": 34885914,
+      "tags": {
+        "amenity": "school",
+        "ele": "3",
+        "gnis:feature_id": "221611",
+        "name": "Costano Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.40274,
+        "lon": -122.1278743
+      },
+      "id": 35152767,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4000",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "Terman Drive",
+        "amenity": "school",
+        "name": "Bowman School",
+        "website": "https://bowmanschool.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4598114,
+        "lon": -122.2562561
+      },
+      "id": 35602564,
+      "tags": {
+        "amenity": "school",
+        "ele": "127",
+        "gnis:feature_id": "221236",
+        "name": "Roy Cloud Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4454636,
+        "lon": -122.2313259
+      },
+      "id": 35602652,
+      "tags": {
+        "addr:city": "Woodside",
+        "addr:housenumber": "199",
+        "addr:postcode": "94062",
+        "addr:state": "CA",
+        "addr:street": "Churchill Avenue",
+        "amenity": "school",
+        "education": "school",
+        "ele": "45",
+        "gnis:feature_id": "238167",
+        "mascot": "Wildcats",
+        "name": "Woodside High School",
+        "website": "https://www.woodsidehs.org/",
+        "wikidata": "Q8033335"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4678605,
+        "lon": -122.1276031
+      },
+      "id": 35603107,
+      "tags": {
+        "amenity": "school",
+        "ele": "2",
+        "gnis:feature_id": "2124401",
+        "name": "East Palo Alto Charter School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3865,
+        "lon": -122.0240862
+      },
+      "id": 35603520,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-09-24",
+        "name": "Bishop Elementary",
+        "operator": "Sunnyvale School District"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4639944,
+        "lon": -122.1304706
+      },
+      "id": 35757128,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Eastside Preparatory School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3973398,
+        "lon": -122.0029645
+      },
+      "id": 36574613,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "750",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "Lakechime Drive",
+        "amenity": "school",
+        "name": "Lakewood Elementary School",
+        "operator": "Sunnyvale School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7640939"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3691715,
+        "lon": -122.0239915
+      },
+      "id": 37877710,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "550",
+        "addr:postcode": "94086-6345",
+        "addr:state": "CA",
+        "addr:street": "East Olive Avenue",
+        "amenity": "school",
+        "ele": "32",
+        "gnis:feature_id": "223161",
+        "name": "Ellis Elementary School",
+        "operator": "Sunnyvale School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7640939"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3686685,
+        "lon": -122.0268252
+      },
+      "id": 37877748,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "597",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "Central Avenue",
+        "amenity": "school",
+        "education": "school",
+        "ele": "34",
+        "gnis:feature_id": "232206",
+        "grades": "K-8",
+        "name": "Helios School",
+        "phone": "+1-408-475-1024",
+        "website": "https://www.heliosschool.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3642293,
+        "lon": -122.0185206
+      },
+      "id": 38201628,
+      "tags": {
+        "amenity": "school",
+        "ele": "33",
+        "gnis:feature_id": "219769",
+        "name": "Braly Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3621641,
+        "lon": -122.0083327
+      },
+      "id": 38203186,
+      "tags": {
+        "amenity": "school",
+        "elevation": "30",
+        "name": "Ponderosa Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3964032,
+        "lon": -121.9904299
+      },
+      "id": 38205758,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1110",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "Fairwood Avenue",
+        "amenity": "school",
+        "ele": "7",
+        "name": "Fairwood Explorer Elementary School",
+        "operator": "Sunnyvale School District",
+        "website": "https://www.sesd.org/fairwood"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3313086,
+        "lon": -122.0448093
+      },
+      "id": 38259931,
+      "tags": {
+        "addr:city": "Cupertino",
+        "addr:housenumber": "10500",
+        "addr:postcode": "95014",
+        "addr:state": "CA",
+        "addr:street": "Ann Arbor Avenue",
+        "amenity": "school",
+        "ele": "79",
+        "gnis:feature_id": "224045",
+        "name": "Garden Gate Elementary School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "website": "https://gardengate.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3912696,
+        "lon": -122.0093081
+      },
+      "id": 38605653,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "777",
+        "addr:postcode": "94085-3411",
+        "addr:state": "CA",
+        "addr:street": "San Miguel Avenue",
+        "amenity": "school",
+        "ele": "10",
+        "gnis:feature_id": "232453",
+        "grades": "TK-5",
+        "language:en": "yes",
+        "language:es": "yes",
+        "name": "San Miguel Elementary School",
+        "operator": "Sunnyvale School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7640939",
+        "religion": "none",
+        "website": "https://www.sesd.org/sanmiguel"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3943002,
+        "lon": -122.0615313
+      },
+      "id": 38899500,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "220",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "North Whisman Road",
+        "amenity": "school",
+        "name": "Jose Antonio Vargas Elementary School",
+        "website": "https://vargas.mvwsd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3817491,
+        "lon": -122.0846776
+      },
+      "id": 39008666,
+      "tags": {
+        "amenity": "school",
+        "ele": "36",
+        "gnis:feature_id": "224382",
+        "name": "Isaac Newton Graham Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3863888,
+        "lon": -122.0112938
+      },
+      "id": 39043238,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:full": "562 North Britton Avenue, Sunnyvale , California 94085",
+        "addr:housenumber": "562",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "North Britton Avenue",
+        "alt_name": "The King\u2019s Academy High School",
+        "amenity": "school",
+        "grades": "6-12",
+        "mascot": "Knights",
+        "name": "The King\u2019s Academy",
+        "religion": "christian",
+        "short_name": "TKA",
+        "website": "https://www.tka.org/",
+        "wikidata": "Q19600047",
+        "wikipedia": "en:The King's Academy (California)"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3497302,
+        "lon": -122.0574859
+      },
+      "id": 39203151,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1030",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Astoria Drive",
+        "amenity": "school",
+        "name": "South Peninsula Hebrew Day School",
+        "religion": "jewish",
+        "short_name": "SPHDS",
+        "website": "https://www.sphds.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3939324,
+        "lon": -122.0202161
+      },
+      "id": 39221168,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "739",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "Morse Avenue",
+        "amenity": "school",
+        "check_date": "2026-02-25",
+        "grades": "6-8",
+        "name": "Columbia Middle School",
+        "operator": "Sunnyvale School District",
+        "operator:type": "public",
+        "religion": "none",
+        "website": "https://www.sesd.org/columbia"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5203079,
+        "lon": -122.0026355
+      },
+      "id": 39245355,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "39375",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Cedar Boulevard",
+        "amenity": "school",
+        "ele": "6",
+        "gnis:feature_id": "1692898",
+        "name": "Newark Memorial High School",
+        "operator": "Livermore Valley Joint Unified",
+        "wikidata": "Q13580395",
+        "wikipedia": "en:Newark Memorial High School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3439074,
+        "lon": -122.0272322
+      },
+      "id": 39368190,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "592",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Dunholme Way",
+        "amenity": "school",
+        "elevation": "55",
+        "name": "Stocklmeir School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "website": "https://stocklmeir.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4129293,
+        "lon": -122.1372796
+      },
+      "id": 39456325,
+      "tags": {
+        "amenity": "school",
+        "ele": "16",
+        "gnis:feature_id": "218702",
+        "name": "Barron Park Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3431224,
+        "lon": -122.0953729
+      },
+      "id": 39460426,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "11311",
+        "addr:postcode": "94024",
+        "addr:street": "Mora Drive",
+        "amenity": "school",
+        "name": "Waldorf School of the Peninsula"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4598163,
+        "lon": -122.1482894
+      },
+      "id": 39596940,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "275",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Elliott Drive",
+        "amenity": "school",
+        "education": "school",
+        "ele": "12",
+        "gnis:feature_id": "2124400",
+        "grades": "3-5",
+        "name": "Laurel School Upper Campus",
+        "old_name": "German American International School",
+        "website": "https://laurel.mpcsd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4621075,
+        "lon": -122.1571049
+      },
+      "id": 39596966,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4623025,
+        "lon": -122.1751807
+      },
+      "id": 39598122,
+      "tags": {
+        "amenity": "school",
+        "ele": "16",
+        "gnis:feature_id": "228511",
+        "name": "Menlo-Atherton High School",
+        "wikidata": "Q6817135"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4645009,
+        "lon": -122.1864487
+      },
+      "id": 39599159,
+      "tags": {
+        "amenity": "school",
+        "ele": "14",
+        "gnis:feature_id": "223210",
+        "name": "Encinal Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4670048,
+        "lon": -122.1714637
+      },
+      "id": 39599359,
+      "tags": {
+        "amenity": "school",
+        "ele": "13",
+        "gnis:feature_id": "226949",
+        "name": "Laurel Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4581675,
+        "lon": -122.182518
+      },
+      "id": 39599473,
+      "tags": {
+        "amenity": "school",
+        "ele": "19",
+        "gnis:feature_id": "229424",
+        "name": "Nativity Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.496178,
+        "lon": -122.2656568
+      },
+      "id": 39718063,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2024-07-12",
+        "ele": "30",
+        "gnis:feature_id": "219854",
+        "name": "Brittan Acres Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4727644,
+        "lon": -122.1452101
+      },
+      "id": 39720977,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "2450",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Ralmar Avenue",
+        "amenity": "school",
+        "education": "school",
+        "ele": "5",
+        "gnis:feature_id": "224555;2124483;226438",
+        "grades": "6-8",
+        "name": "Cesar Chavez Ravenswood Middle School",
+        "operator": "Ravenswood City School District",
+        "operator:type": "public",
+        "website": "https://ravenswoodms.ravenswoodschools.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4030848,
+        "lon": -122.1975337
+      },
+      "id": 39723203,
+      "tags": {
+        "amenity": "school",
+        "ele": "91",
+        "gnis:feature_id": "226742",
+        "name": "Woodland Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3476649,
+        "lon": -122.0794015
+      },
+      "id": 39793201,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1840",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "amenity": "school",
+        "gnis:feature_id": "1828730",
+        "name": "Saint Simon Parish School",
+        "operator": "Saint Simon Catholic Parish and School",
+        "website": "http://school.stsimon.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4923235,
+        "lon": -122.2745536
+      },
+      "id": 39969604,
+      "tags": {
+        "amenity": "school",
+        "ele": "140",
+        "gnis:feature_id": "225104",
+        "name": "Heather Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4728151,
+        "lon": -122.2320686
+      },
+      "id": 40047851,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "909",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Roosevelt Avenue",
+        "amenity": "school",
+        "ele": "10",
+        "gnis:feature_id": "225028",
+        "grades": "0-5",
+        "name": "Redwood City Prep",
+        "website": "https://www.rocketshipschools.org/en/schools/redwood-city-prep/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3682462,
+        "lon": -122.2126102
+      },
+      "id": 40187978,
+      "tags": {
+        "amenity": "school",
+        "ele": "203",
+        "gnis:feature_id": "221600",
+        "name": "Corte Madera School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5434202,
+        "lon": -122.0313765
+      },
+      "id": 40259376,
+      "tags": {
+        "amenity": "school",
+        "ele": "9",
+        "gnis:feature_id": "229374",
+        "name": "E L Musick Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.534974,
+        "lon": -122.0529011
+      },
+      "id": 40314893,
+      "tags": {
+        "amenity": "school",
+        "ele": "4",
+        "gnis:feature_id": "227135",
+        "name": "Lincoln Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5680127,
+        "lon": -122.0747296
+      },
+      "id": 40316815,
+      "tags": {
+        "amenity": "school",
+        "name": "Delaine Eastin Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3565845,
+        "lon": -122.0539439
+      },
+      "id": 40442577,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1196",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Lime Drive",
+        "amenity": "school",
+        "brand": "Stratford School",
+        "name": "Stratford School Sunnyvale De Anza Park",
+        "operator:type": "private",
+        "website": "https://www.stratfordschools.com/schools/northern-california/south-bay/sunnyvale-de-anza-park/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3553305,
+        "lon": -122.0424026
+      },
+      "id": 40442845,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1185",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Hollenbeck Avenue",
+        "amenity": "school",
+        "education": "school",
+        "gnis:feature_id": "1830408",
+        "grades": "K-8",
+        "name": "Challenger School - Sunnyvale",
+        "operator": "Challenger School",
+        "operator:type": "private",
+        "phone": "+1-408-245-7170",
+        "website": "https://www.challengerschool.com/campus/california/sunnyvale"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4540791,
+        "lon": -122.2441203
+      },
+      "id": 40579645,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "3150",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Granger Way",
+        "amenity": "school",
+        "education": "school",
+        "ele": "41",
+        "gnis:feature_id": "223828",
+        "name": "Harper Redwood City",
+        "phone": "+1-650-482-2048",
+        "website": "https://www.harperschool.org/cal/contact-redwood-city.html"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4565388,
+        "lon": -122.2341886
+      },
+      "id": 40579767,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2498",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Massachusetts Avenue",
+        "amenity": "school",
+        "ele": "23",
+        "gnis:feature_id": "225183",
+        "grades": "0-5",
+        "name": "Henry Ford Elementary School",
+        "operator": "Redwdood City School District",
+        "operator:type": "public",
+        "website": "https://henryford.rcsdk8.net/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4663337,
+        "lon": -122.2439239
+      },
+      "id": 40579804,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "ele": "20",
+        "gnis:feature_id": "231860",
+        "name": "Roosevelt Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4816019,
+        "lon": -122.2640115
+      },
+      "id": 40579854,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "ele": "40",
+        "gnis:feature_id": "221224",
+        "name": "Clifford Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4494246,
+        "lon": -122.1959304
+      },
+      "id": 40654433,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "ele": "25",
+        "gnis:feature_id": "217949",
+        "name": "Sacred Heart Preparatory",
+        "wikidata": "Q7397252"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4472626,
+        "lon": -122.1901941
+      },
+      "id": 40654582,
+      "tags": {
+        "amenity": "school",
+        "ele": "26",
+        "gnis:feature_id": "232248",
+        "name": "Saint Raymond Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.439908,
+        "lon": -122.1954379
+      },
+      "id": 40654597,
+      "tags": {
+        "amenity": "school",
+        "ele": "30",
+        "gnis:feature_id": "225347",
+        "name": "Hillview Middle School",
+        "wikidata": "Q5764168"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4214422,
+        "lon": -122.1561308
+      },
+      "id": 40655540,
+      "tags": {
+        "amenity": "school",
+        "landuse": "education",
+        "name": "Escondido Elementary School;Bing Nursery School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3781858,
+        "lon": -122.0818278
+      },
+      "id": 40657396,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "525",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Hans Avenue",
+        "alt_name": "Bubb Elementary School",
+        "amenity": "school",
+        "ele": "38",
+        "gnis:feature_id": "219965",
+        "grades": "K-5",
+        "name": "Benjamin Bubb Elementary School",
+        "name:etymology": "Benjamin Bubb",
+        "operator": "Mountain View Whisman School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q6925318",
+        "website": "https://bubb.mvwsd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4815877,
+        "lon": -122.2157441
+      },
+      "id": 40778763,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4911781,
+        "lon": -122.25359
+      },
+      "id": 40779575,
+      "tags": {
+        "amenity": "school",
+        "ele": "14",
+        "gnis:feature_id": "237652",
+        "name": "White Oaks Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5368285,
+        "lon": -122.2904805
+      },
+      "id": 40779669,
+      "tags": {
+        "amenity": "school",
+        "name": "George Hall Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.546168,
+        "lon": -122.273973
+      },
+      "id": 40779696,
+      "tags": {
+        "amenity": "school",
+        "name": "Foster City Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.38068,
+        "lon": -122.2181576
+      },
+      "id": 41656904,
+      "tags": {
+        "amenity": "school",
+        "ele": "147",
+        "gnis:feature_id": "230097",
+        "name": "Ormondale Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5040656,
+        "lon": -122.2750646
+      },
+      "id": 41657145,
+      "tags": {
+        "amenity": "school",
+        "ele": "51",
+        "gnis:feature_id": "218418",
+        "name": "Arundel Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5323093,
+        "lon": -122.3045682
+      },
+      "id": 41657411,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5591089,
+        "lon": -122.2488814
+      },
+      "id": 42897868,
+      "tags": {
+        "amenity": "school",
+        "ele": "2",
+        "gnis:feature_id": "1786128",
+        "name": "Bowditch Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3493279,
+        "lon": -122.0426058
+      },
+      "id": 43870690,
+      "tags": {
+        "amenity": "school",
+        "denomination": "roman_catholic",
+        "landuse": "religious",
+        "name": "Resurrection Church and School",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.343401,
+        "lon": -122.0443211
+      },
+      "id": 43870725,
+      "tags": {
+        "amenity": "school",
+        "ele": "65",
+        "gnis:feature_id": "232816",
+        "name": "Serra School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3947303,
+        "lon": -122.0937081
+      },
+      "id": 44627831,
+      "tags": {
+        "addr:housenumber": "505",
+        "addr:street": "Escuela Avenue",
+        "amenity": "school",
+        "name": "Mariano Castro Elementary School",
+        "operator": "Mountain View Whisman School District",
+        "website": "https://castro.mvwsd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4821529,
+        "lon": -122.1738658
+      },
+      "id": 44695640,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "150",
+        "addr:postcode": "94025",
+        "addr:street": "Jefferson Drive",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "0",
+        "height": "0.0",
+        "internet_access": "yes",
+        "name": "TIDE Academy",
+        "opening_hours": "9:00",
+        "source": "Yahoo",
+        "website": "https://www.tideacademy.org"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5524953,
+        "lon": -122.0423216
+      },
+      "id": 45764012,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "35430",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Blackburn Drive",
+        "amenity": "school",
+        "ele": "7",
+        "gnis:feature_id": "226510",
+        "name": "John F. Kennedy Elementary School",
+        "operator": "Newark Unified"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5493,
+        "lon": -122.0381704
+      },
+      "id": 45764014,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3603904,
+        "lon": -122.063777
+      },
+      "id": 52869076,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1325",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Bryant Avenue",
+        "amenity": "school",
+        "check_date": "2024-04-13",
+        "ele": "55",
+        "gnis:feature_id": "2123282",
+        "grades": "9-12",
+        "name": "Alta Vista High School",
+        "old_name": "Shoreline High School",
+        "operator": "Mountain View Los Altos Union High School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q6925316",
+        "website": "https://avhs.mvla.net/",
+        "wikidata": "Q4736013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3648522,
+        "lon": -122.1025442
+      },
+      "id": 52895234,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "477",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Fremont Avenue",
+        "amenity": "school",
+        "ele": "62",
+        "gnis:feature_id": "1828723",
+        "grades": "K-2",
+        "name": "Pinewood School - Lower Campus",
+        "operator": "Creative Center of Los Altos",
+        "operator:type": "private",
+        "phone": "+1-650-209-3050",
+        "website": "https://pinewood-1260-us-west1-01.preview.finalsitecdn.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.367409,
+        "lon": -122.1057673
+      },
+      "id": 52895237,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "327",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Fremont Avenue",
+        "amenity": "school",
+        "ele": "62",
+        "gnis:feature_id": "1828723",
+        "grades": "3-6",
+        "name": "Pinewood School",
+        "official_name": "Pinewood School - Middle Campus",
+        "operator": "Creative Center of Los Altos",
+        "operator:type": "private",
+        "phone": "+1-650-209-3030",
+        "website": "https://pinewood-1260-us-west1-01.preview.finalsitecdn.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3762526,
+        "lon": -122.2126302
+      },
+      "id": 89934385,
+      "tags": {
+        "amenity": "school",
+        "denomination": "bene",
+        "name": "Woodside Priory School",
+        "wikidata": "Q8033343"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5250508,
+        "lon": -122.2756772
+      },
+      "id": 93553137,
+      "tags": {
+        "amenity": "school",
+        "name": "Mae Nesbit Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5245542,
+        "lon": -122.2830195
+      },
+      "id": 93793968,
+      "tags": {
+        "amenity": "school",
+        "name": "Central Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4250652,
+        "lon": -122.1300074
+      },
+      "id": 96327275,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3024",
+        "addr:postcode": "94306-2335",
+        "addr:state": "CA",
+        "addr:street": "Bryant Street",
+        "alt_name": "El Carmelo School",
+        "amenity": "school",
+        "ele": "8",
+        "gnis:feature_id": "223024",
+        "name": "El Carmelo Elementary School",
+        "operator": "Palo Alto Unified School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7128512",
+        "website": "https://elcarmelo.pausd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4205963,
+        "lon": -122.1179605
+      },
+      "id": 96328669,
+      "tags": {
+        "amenity": "school",
+        "ele": "7",
+        "gnis:feature_id": "237734",
+        "name": "Jane Lathrop Stanford Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5392547,
+        "lon": -122.0413301
+      },
+      "id": 101154249,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "36270",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Cherry Street",
+        "amenity": "school",
+        "ele": "5",
+        "gnis:feature_id": "224383",
+        "grades": "TK-5",
+        "name": "Coyote Hills Elementary School",
+        "religion": "none",
+        "website": "https://coyotehills.newarkunified.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5280677,
+        "lon": -122.0474603
+      },
+      "id": 101154250,
+      "tags": {
+        "amenity": "school",
+        "ele": "4",
+        "gnis:feature_id": "232650",
+        "name": "August Schilling Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5428226,
+        "lon": -122.0403594
+      },
+      "id": 101154252,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "6201",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Lafayette Avenue",
+        "amenity": "school",
+        "ele": "6",
+        "gnis:feature_id": "229509",
+        "name": "Newark Middle School",
+        "website": "https://njhs.newarkunified.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4613707,
+        "lon": -122.1571101
+      },
+      "id": 111082027,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:country": "US",
+        "addr:housenumber": "475",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Pope Street",
+        "amenity": "school",
+        "building": "school",
+        "email": "info@gais.org",
+        "fax": "+1 650 324 9548",
+        "name": "Alto International School",
+        "phone": "+1 650 324 8617",
+        "roof:shape": "gabled",
+        "short_name": "GAIS",
+        "source": "bing",
+        "wikidata": "Q28657181"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4604436,
+        "lon": -122.1592723
+      },
+      "id": 118114238,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Footsteps Preschool",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4355039,
+        "lon": -122.1099385
+      },
+      "id": 124492333,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3400",
+        "addr:paloaltoca_id": "2624",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "West Bayshore Road",
+        "amenity": "school",
+        "building": "school",
+        "building:levels": "1",
+        "education": "school",
+        "email": "frontdesk@girlsms.org",
+        "fax": "+1-650-968-4775",
+        "grades": "6-8",
+        "name": "The Girls' Middle School",
+        "operator": "The Girls' Middle School",
+        "operator:type": "private_non_profit",
+        "phone": "+1-650-968-8338",
+        "religion": "none",
+        "short_name": "GMS",
+        "website": "https://www.girlsms.org/",
+        "wheelchair": "yes",
+        "wikidata": "Q136750176",
+        "wikipedia": "en:The Girls' Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4172799,
+        "lon": -122.0981707
+      },
+      "id": 124494055,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "2462",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "Wyandotte Street",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Palo Alto Preparatory School",
+        "religion": "none",
+        "website": "https://paloaltoprep.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.466216,
+        "lon": -122.1660962
+      },
+      "id": 126836058,
+      "tags": {
+        "addr:housenumber": "920",
+        "amenity": "school",
+        "ele": "13",
+        "gnis:feature_id": "230482",
+        "name": "Peninsula School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4300805,
+        "lon": -122.1921077
+      },
+      "id": 129255856,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "ele": "37",
+        "gnis:feature_id": "229863",
+        "name": "Oak Knoll Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4531044,
+        "lon": -122.1916757
+      },
+      "id": 129478630,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "Menlo School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5105813,
+        "lon": -122.2984498
+      },
+      "id": 130730176,
+      "tags": {
+        "amenity": "school",
+        "ele": "60",
+        "gnis:feature_id": "1785892",
+        "name": "Belmont Oaks Academy"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3999386,
+        "lon": -122.0674408
+      },
+      "id": 143643886,
+      "tags": {
+        "amenity": "school",
+        "ele": "19",
+        "gnis:feature_id": "237628",
+        "name": "German International School of Silicon Valley",
+        "old_name": "Whisman Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.405718,
+        "lon": -122.0966044
+      },
+      "id": 155511929,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "180",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "North Rengstorff Avenue",
+        "amenity": "school",
+        "building": "yes",
+        "grades": "6-12",
+        "name": "Waldorf School of the Peninsula",
+        "website": "https://waldorfpeninsula.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4053787,
+        "lon": -122.0969028
+      },
+      "id": 155511931,
+      "tags": {
+        "amenity": "school",
+        "education": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.423199,
+        "lon": -122.1488063
+      },
+      "id": 160686210,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2300",
+        "addr:postcode": "94306",
+        "addr:street": "Wellesley Street",
+        "amenity": "school",
+        "building": "civic",
+        "email": "ctc@paccc.com",
+        "name": "College Terrace Children's Center",
+        "phone": "+1-650-858-1580",
+        "school": "preschool",
+        "website": "https://paccc.org/centers/preschool_centers/7-college_terrace_childrens_center_ctc"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5351695,
+        "lon": -122.0223314
+      },
+      "id": 201329738,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "37490",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Birch Street",
+        "amenity": "school",
+        "ele": "9",
+        "gnis:feature_id": "228647",
+        "name": "Birch Grove Intermediate Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3878585,
+        "lon": -122.0718577
+      },
+      "id": 206715613,
+      "tags": {
+        "amenity": "school",
+        "gnis:feature_id": "226843",
+        "name": "Edith Landels Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3851149,
+        "lon": -122.0635012
+      },
+      "id": 207348875,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Building Kidz Preschool"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3666267,
+        "lon": -122.0438164
+      },
+      "id": 217510465,
+      "tags": {
+        "amenity": "school",
+        "name": "Cumberland Elementary School",
+        "operator": "Sunnyvale School District"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3759262,
+        "lon": -122.0399438
+      },
+      "id": 220410029,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "820",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "West McKinley Avenue",
+        "amenity": "school",
+        "check_date": "2025-06-23",
+        "name": "Stratford School Washington Park",
+        "operator": "Stratford Schools",
+        "operator:type": "private"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4185522,
+        "lon": -122.1144614
+      },
+      "id": 223481856,
+      "tags": {
+        "amenity": "school",
+        "name": "Hoover Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4148263,
+        "lon": -122.1048927
+      },
+      "id": 226441088,
+      "tags": {
+        "amenity": "school",
+        "name": "Athena Academy;Tosha"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4156079,
+        "lon": -122.1062088
+      },
+      "id": 226441089,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4120",
+        "addr:postcode": "94303-4741",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "school",
+        "ele": "7",
+        "gnis:feature_id": "224582",
+        "name": "Greendell Elementary School",
+        "old_name": "Greendell School",
+        "operator": "Palo Alto Unified School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7128512",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4286783,
+        "lon": -122.1076958
+      },
+      "id": 230517640,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "925",
+        "addr:street": "East Meadow Drive",
+        "amenity": "school",
+        "building": "yes",
+        "ele": "3",
+        "gnis:feature_id": "2370664",
+        "name": "Pacific Graduate School of Psychology",
+        "paloalto_ca:id": "2488",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4392343,
+        "lon": -122.1228118
+      },
+      "id": 230617977,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "950",
+        "addr:postcode": "94303",
+        "addr:street": "Amarillo Avenue",
+        "amenity": "school",
+        "building": "yes",
+        "ele": "2",
+        "gnis:feature_id": "236994",
+        "name": "Ohlone Elementary School",
+        "paloalto_ca:id": "11028",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4308685,
+        "lon": -122.11426
+      },
+      "id": 230617978,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3450",
+        "addr:paloaltoca_id": "9086",
+        "addr:street": "Louis Road",
+        "amenity": "school",
+        "building": "yes",
+        "ele": "3",
+        "gnis:feature_id": "230278",
+        "name": "Palo Verde Elementary School",
+        "paloalto_ca:id": "9306",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4384901,
+        "lon": -122.1346907
+      },
+      "id": 231228174,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "750",
+        "addr:state": "CA",
+        "addr:street": "North California Avenue",
+        "amenity": "school",
+        "building": "yes",
+        "ele": "5",
+        "grades": "6-8",
+        "name": "Frank S. Greene Jr. Middle School",
+        "operator": "Palo Alto Unified School District",
+        "source": "local knowledge",
+        "website": "https://greene.pausd.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4411842,
+        "lon": -122.1317055
+      },
+      "id": 231228697,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "870",
+        "addr:street": "North California Avenue",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Stratford School",
+        "paloalto_ca:id": "10716",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4161465,
+        "lon": -122.1281059
+      },
+      "id": 232153417,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3981",
+        "addr:street": "El Camino Real",
+        "amenity": "school",
+        "name": "Keys School",
+        "paloalto_ca:id": "32125",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://keysschool.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4161335,
+        "lon": -122.1294898
+      },
+      "id": 232375798,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3960",
+        "addr:street": "El Camino Real",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Stanford Driving School",
+        "paloalto_ca:id": "2828",
+        "phone": "+1-650-493-1978",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.421293,
+        "lon": -122.1560987
+      },
+      "id": 232667108,
+      "tags": {
+        "amenity": "school",
+        "building": "school",
+        "ele": "20",
+        "gnis:feature_id": "223245",
+        "name": "Escondido Elementary School",
+        "paloalto_ca:id": "29842",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4807943,
+        "lon": -122.1941906
+      },
+      "id": 239228397,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "917",
+        "addr:street": "10th Avenue",
+        "amenity": "school",
+        "building": "yes",
+        "fixme": "building boundaries changed (new building added)",
+        "gnis:feature_id": "235970",
+        "name": "Taft Elementary School",
+        "redwood_city_ca:addr_id": "1093",
+        "redwood_city_ca:bldg_id": "1586",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4746511,
+        "lon": -122.24087
+      },
+      "id": 240583619,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "555",
+        "addr:postcode": "94062",
+        "addr:state": "CA",
+        "addr:street": "Avenue del Ora",
+        "amenity": "school",
+        "education": "school",
+        "ele": "19",
+        "gnis:feature_id": "226267",
+        "grades": "0-6",
+        "name": "Orion Alternative & Mandarin Immersion School",
+        "operator": "Redwood City School District",
+        "operator:type": "government",
+        "website": "https://www.rcsdk8.net/orion"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4812383,
+        "lon": -122.2387313
+      },
+      "id": 240583625,
+      "tags": {
+        "amenity": "school",
+        "ele": "7",
+        "gnis:feature_id": "229138",
+        "name": "Mount Carmel School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4618395,
+        "lon": -122.2269341
+      },
+      "id": 240583634,
+      "tags": {
+        "amenity": "school",
+        "ele": "16",
+        "gnis:feature_id": "232246",
+        "name": "Saint Pius Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4646762,
+        "lon": -122.1381656
+      },
+      "id": 246251752,
+      "tags": {
+        "amenity": "school",
+        "name": "Green Street"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4674029,
+        "lon": -122.1318585
+      },
+      "id": 247294119,
+      "tags": {
+        "amenity": "school",
+        "name": "East Palo Alto Phoenix Academy"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4616824,
+        "lon": -122.1332705
+      },
+      "id": 247340880,
+      "tags": {
+        "amenity": "school",
+        "ele": "4",
+        "gnis:feature_id": "219796",
+        "name": "Edison Brentwood Academy"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4638012,
+        "lon": -122.1315753
+      },
+      "id": 247341378,
+      "tags": {
+        "amenity": "school",
+        "name": "East Side Preparatory"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4221105,
+        "lon": -122.1172589
+      },
+      "id": 254265980,
+      "tags": {
+        "amenity": "school",
+        "name": "Fairmeadow Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4389869,
+        "lon": -122.1226436
+      },
+      "id": 254268029,
+      "tags": {
+        "amenity": "school",
+        "name": "Ohlone Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4307232,
+        "lon": -122.1141986
+      },
+      "id": 254268031,
+      "tags": {
+        "amenity": "school",
+        "name": "Palo Verde Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3942231,
+        "lon": -122.084706
+      },
+      "id": 257537722,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "ele": "24",
+        "gnis:feature_id": "236781",
+        "name": "Union Academy"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3942577,
+        "lon": -122.0852229
+      },
+      "id": 257537723,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "ele": "24",
+        "gnis:feature_id": "236781",
+        "name": "Union Academy"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3508217,
+        "lon": -122.0424107
+      },
+      "id": 259408154,
+      "tags": {
+        "addr:housenumber": "728",
+        "addr:street": "West Fremont Avenue",
+        "amenity": "school",
+        "name": "The Music School",
+        "phone": "+1 408 739 9248",
+        "website": "https://themusicschool.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4692005,
+        "lon": -122.2027142
+      },
+      "id": 259443496,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "3600",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "school",
+        "grades": "1-8",
+        "name": "Garfield Community School",
+        "source": "bing",
+        "website": "https://garfield.rcsdk8.net/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4715189,
+        "lon": -122.203105
+      },
+      "id": 259443591,
+      "tags": {
+        "addr:housenumber": "3247",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Sequoia Adult School",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4736037,
+        "lon": -122.2041993
+      },
+      "id": 262086523,
+      "tags": {
+        "addr:housenumber": "445",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Everest Public High School",
+        "note": "outline approximate",
+        "source": "photograph"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4133453,
+        "lon": -122.1041618
+      },
+      "id": 281912858,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "450",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "San Antonio Road",
+        "amenity": "school",
+        "name": "Gideon Hausner Jewish Day School",
+        "religion": "jewish"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3278875,
+        "lon": -122.0633318
+      },
+      "id": 284062195,
+      "tags": {
+        "amenity": "school",
+        "grades": "TK;K;1;2;3;4;5",
+        "kindergarten": "yes",
+        "name": "Stevens Creek Elementary School",
+        "operator": "Cupertino Union School District",
+        "operator:type": "public",
+        "religion": "no",
+        "website": "https://stevenscreek.cusdk8.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.403087,
+        "lon": -122.1264595
+      },
+      "id": 297119674,
+      "tags": {
+        "amenity": "school",
+        "ele": "25",
+        "gnis:feature_id": "236123",
+        "name": "Ellen Fletcher Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4248431,
+        "lon": -122.1047317
+      },
+      "id": 300887803,
+      "tags": {
+        "amenity": "school",
+        "name": "Kehillah Jewish High School",
+        "wikidata": "Q6383489"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3688138,
+        "lon": -122.0848041
+      },
+      "id": 305661228,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1885",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Miramonte Avenue",
+        "amenity": "school",
+        "denomination": "roman_catholic",
+        "grades": "9-12",
+        "mascot": "Lancers",
+        "name": "Saint Francis High School",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:type": "religious",
+        "operator:wikidata": "Q875815",
+        "religion": "christian",
+        "website": "https://www.sfhs.com",
+        "wikidata": "Q7401255"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3969121,
+        "lon": -122.1037288
+      },
+      "id": 336859891,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "2246",
+        "addr:postcode": "94040",
+        "addr:street": "West El Camino Real",
+        "amenity": "school",
+        "building": "yes",
+        "check_date": "2024-08-04",
+        "name": "Mountain View-Los Altos Montessori Children's Centerter",
+        "phone": "+1-650-422-1224",
+        "website": "https://www.mvlamontessori.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5421284,
+        "lon": -122.0492843
+      },
+      "id": 349344605,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "6580",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Mirabeau Drive",
+        "amenity": "school",
+        "ele": "5",
+        "gnis:feature_id": "234780",
+        "name": "H. A. Snow Elementary School",
+        "operator": "Newark Unified"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3542889,
+        "lon": -122.0375085
+      },
+      "id": 374985041,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "591",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "West Fremont Avenue",
+        "amenity": "school",
+        "name": "FUHSD Parent Education Campus",
+        "old_name": "Sunnyvale\u2013Cupertino Adult School",
+        "operator": "Fremont Union High School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q4162524",
+        "school": "adult",
+        "website": "https://www.fuhsdadultschool.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3985498,
+        "lon": -122.0750829
+      },
+      "id": 375043988,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "333",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "Moffett Boulevard",
+        "amenity": "school",
+        "building": "school",
+        "name": "Mountain View Los Altos Adult Education",
+        "operator": "Mountain View-Los Altos Union High School District",
+        "website": "https://www.mvla.net/MVLA_Adult_Education/",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3339803,
+        "lon": -122.0828
+      },
+      "id": 377387832,
+      "tags": {
+        "COUNTYFP": "085",
+        "STATEFP": "06",
+        "Tiger:MTFCC": "K3544",
+        "amenity": "school",
+        "building": "school",
+        "denomination": "catholic",
+        "ele": "126",
+        "gnis:feature_id": "228196",
+        "height": "7.9",
+        "name": "Maryknoll Seminary",
+        "religion": "christian",
+        "source": "Tiger2009"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3992827,
+        "lon": -122.1091171
+      },
+      "id": 381344653,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "2478",
+        "addr:state": "CA",
+        "addr:street": "West El Camino Real",
+        "amenity": "school",
+        "building": "yes",
+        "check_date": "2025-03-16",
+        "name": "Keeum Christian Academy",
+        "phone": "+1-650-646-1341",
+        "religion": "christian",
+        "website": "https://keeum.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3993545,
+        "lon": -122.0953136
+      },
+      "id": 382339368,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "260",
+        "addr:postcode": "94040",
+        "addr:street": "Escuela Avenue",
+        "amenity": "school",
+        "building": "school",
+        "building:levels": "1",
+        "name": "Learning Links Preschool Mountain View",
+        "roof:levels": "0",
+        "source": "knowledge"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5004523,
+        "lon": -122.2610652
+      },
+      "id": 385951488,
+      "tags": {
+        "amenity": "school",
+        "ele": "14",
+        "gnis:feature_id": "220850",
+        "name": "Central Middle School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.495951,
+        "lon": -122.267155
+      },
+      "id": 387419170,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "ele": "47",
+        "gnis:feature_id": "232142",
+        "name": "Saint Charles School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3808328,
+        "lon": -122.0506109
+      },
+      "id": 391619283,
+      "tags": {
+        "amenity": "school",
+        "building": "school",
+        "denomination": "roman_catholic",
+        "ele": "33",
+        "gnis:feature_id": "220651",
+        "name": "Saint Cyprian Elementary School",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:type": "religious",
+        "operator:wikidata": "Q875815",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4148594,
+        "lon": -122.1048809
+      },
+      "id": 396788096,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "525",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "San Antonio Avenue",
+        "amenity": "school",
+        "building": "school",
+        "fee": "yes",
+        "name": "Athena Academy",
+        "paloalto_ca:id": "58",
+        "phone": "+1-650-543-4560",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://athenaacademy.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3957881,
+        "lon": -122.1163395
+      },
+      "id": 407348902,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "100",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "West Portola Avenue",
+        "alt_name": "Ardis G Egan Intermediate School",
+        "amenity": "school",
+        "ele": "31",
+        "gnis:feature_id": "232373",
+        "name": "Egan Junior High School",
+        "wikidata": "Q5347680"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5294121,
+        "lon": -122.0162191
+      },
+      "id": 413732395,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "6071",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Smith Avenue",
+        "amenity": "school",
+        "ele": "9",
+        "gnis:feature_id": "220165",
+        "name": "Birch Grove Primary Elementary School",
+        "operator": "Newark Unified School District",
+        "website": "https://bunker-nusd-ca.schoolloop.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4496762,
+        "lon": -122.1448655
+      },
+      "id": 442087370,
+      "tags": {
+        "amenity": "school",
+        "ele": "8",
+        "gnis:feature_id": "232256",
+        "name": "Saint Elizabeth Ann Seton School",
+        "paloalto_ca:id": "22947",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4393736,
+        "lon": -122.1334366
+      },
+      "id": 442088313,
+      "tags": {
+        "amenity": "school",
+        "ele": "5",
+        "gnis:feature_id": "224072",
+        "name": "Mid Peninsula Education Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.414467,
+        "lon": -122.1561912
+      },
+      "id": 468890444,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "1711",
+        "addr:postcode": "94305",
+        "addr:state": "CA",
+        "addr:street": "Stanford Avenue",
+        "amenity": "school",
+        "ele": "43",
+        "gnis:feature_id": "1828454",
+        "name": "Lucille M. Nixon Elementary School",
+        "name:etymology": "Lucille M. Nixon",
+        "name:etymology:wikidata": "Q6697305",
+        "operator": "Palo Alto Unified School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q7128512"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3575279,
+        "lon": -122.0702465
+      },
+      "id": 538594236,
+      "tags": {
+        "alt_name": "MVPNS",
+        "amenity": "school",
+        "barrier": "fence",
+        "ele": "59",
+        "gnis:feature_id": "229836",
+        "name": "Mountain View Parent Nursery School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4902971,
+        "lon": -122.2312012
+      },
+      "id": 564554457,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4594697,
+        "lon": -122.2383377
+      },
+      "id": 595393816,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2521",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Goodwin Avenue",
+        "amenity": "school",
+        "name": "Kennedy Middle School",
+        "operator": "Redwood City School District",
+        "operator:type": "public",
+        "phone": "+1-650-482-2409",
+        "website": "https://kennedy.rcsdk8.net"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5160044,
+        "lon": -122.3065683
+      },
+      "id": 604257632,
+      "tags": {
+        "amenity": "school",
+        "name": "Cipriani Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5152409,
+        "lon": -122.3057285
+      },
+      "id": 604257633,
+      "tags": {
+        "amenity": "school",
+        "name": "Serendipity School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4202413,
+        "lon": -122.3240451
+      },
+      "id": 621639787,
+      "tags": {
+        "amenity": "school",
+        "name": "Kings Mountain Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4011783,
+        "lon": -122.1290822
+      },
+      "id": 672765284,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "693",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "Arastradero Road",
+        "amenity": "school",
+        "name": "Bowman School (West)",
+        "paloalto_ca:id": "21065",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://bowmanschool.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4308371,
+        "lon": -122.127476
+      },
+      "id": 672791255,
+      "tags": {
+        "amenity": "school",
+        "name": "Keys School",
+        "website": "https://keysschool.org"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3834152,
+        "lon": -122.0981161
+      },
+      "id": 751864383,
+      "tags": {
+        "amenity": "school",
+        "ele": "41",
+        "gnis:feature_id": "1828438",
+        "name": "Canterbury Christian School",
+        "school": "private"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4524763,
+        "lon": -122.1251106
+      },
+      "id": 862880691,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "151",
+        "addr:paloaltoca_id": "10753",
+        "addr:postcode": "94303-3221",
+        "addr:state": "CA",
+        "addr:street": "Laura Lane",
+        "amenity": "school",
+        "fax": "+1-650-251-8501",
+        "grades": "PK-8",
+        "language:cmn": "yes",
+        "language:en": "yes",
+        "language:fr": "yes",
+        "language:zh": "yes",
+        "name": "Silicon Valley International School",
+        "old_name": "International School of the Peninsula",
+        "operator:type": "private",
+        "phone": "+1-650-251-8500",
+        "preschool": "yes",
+        "start_date": "1980-07-01",
+        "website": "https://www.siliconvalleyinternational.org/",
+        "wikidata": "Q14682480",
+        "wikipedia": "en:Silicon Valley International School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4204182,
+        "lon": -122.1114688
+      },
+      "id": 924052221,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3880",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "school",
+        "education": "school",
+        "grades": "K-8",
+        "name": "Challenger Middlefield Elementary School",
+        "operator": "Challenger School",
+        "operator:type": "private",
+        "operator:wikidata": "Q106127181",
+        "phone": "+1-650-213-8245",
+        "preschool": "yes",
+        "website": "https://www.challengerschool.com/campus/california/palo-alto/middlefield"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3596347,
+        "lon": -122.100042
+      },
+      "id": 929397169,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "625",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Magdalena Avenue",
+        "amenity": "school",
+        "denomination": "baptist",
+        "name": "Bridges Community Church;Los Altos Christian Schools",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3966868,
+        "lon": -122.0262003
+      },
+      "id": 943834318,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "824",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "San Aleso Avenue",
+        "amenity": "school",
+        "grades": "9-12",
+        "name": "Summit Denali High School",
+        "operator": "Summit Public Schools",
+        "operator:type": "private",
+        "operator:wikidata": "Q7637860",
+        "website": "https://summitps.org/our-schools/summit-denali-sunnyvale/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5434248,
+        "lon": -122.2463418
+      },
+      "id": 943967116,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "225",
+        "addr:postcode": "94065",
+        "addr:state": "CA",
+        "addr:street": "Shearwater Parkway",
+        "amenity": "school",
+        "grades": "k-5",
+        "name": "Redwood Shores Elementary",
+        "operator": "Belmont-Redwood Shores School District",
+        "operator:type": "public",
+        "phone": "+1-650-637-4800",
+        "religion": "none",
+        "website": "https://redwoodshores.brssd.org/",
+        "wikidata": "Q4884443"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5143051,
+        "lon": -122.2924978
+      },
+      "id": 967456938,
+      "tags": {
+        "amenity": "school",
+        "name": "Belmont Community Learning Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3939264,
+        "lon": -122.0852172
+      },
+      "id": 991827568,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "360",
+        "addr:postcode": "94041",
+        "addr:state": "CA",
+        "addr:street": "South Shoreline Boulevard",
+        "amenity": "school",
+        "denomination": "seventh_day_adventist",
+        "grades": "9-12",
+        "name": "Mountain View Academy",
+        "operator": "Seventh-day Adventist Church",
+        "operator:type": "private",
+        "religion": "christian",
+        "website": "https://www.mountainviewacademy.org/",
+        "wikidata": "Q113318877"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4961536,
+        "lon": -122.2673225
+      },
+      "id": 996914238,
+      "tags": {
+        "amenity": "school",
+        "denomination": "catholic",
+        "name": "Saint Charles School",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4792272,
+        "lon": -122.1651248
+      },
+      "id": 1043840675,
+      "tags": {
+        "amenity": "school",
+        "name": "Beechwood School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3957709,
+        "lon": -122.1152135
+      },
+      "id": 1086342599,
+      "tags": {
+        "amenity": "school",
+        "grades": "0-8",
+        "name": "Bullis Charter School",
+        "wikidata": "Q4996950"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3950569,
+        "lon": -122.117011
+      },
+      "id": 1086342600,
+      "tags": {
+        "amenity": "school",
+        "name": "Bullis Charter Middle School Buildings"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4763123,
+        "lon": -122.1512822
+      },
+      "id": 1110667907,
+      "tags": {
+        "addr:housenumber": "1340",
+        "addr:postcode": "94025",
+        "addr:street": "Willow Road",
+        "amenity": "school",
+        "fee": "yes",
+        "grades": "9-12",
+        "isced:level": "2;3",
+        "name": "Mid-Peninsula High School",
+        "operator:type": "private",
+        "website": "https://www.mid-pen.org/",
+        "wikidata": "Q6840782",
+        "wikipedia": "en:Mid-Peninsula High School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3363949,
+        "lon": -122.0604615
+      },
+      "id": 1369766317,
+      "tags": {
+        "addr:housenumber": "10931",
+        "addr:postcode": "95014",
+        "addr:street": "Maxine Avenue",
+        "amenity": "school",
+        "name": "Wonderland Chinese School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4271248,
+        "lon": -122.2585821
+      },
+      "id": 1392415546,
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "ele": "115",
+        "gnis:feature_id": "1786209",
+        "name": "Woodside Elementary School",
+        "religion": "no"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3606404,
+        "lon": -122.0648832
+      },
+      "id": 1422251330,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1305",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Bryant Avenue",
+        "amenity": "school",
+        "building": "school",
+        "check_date": "2025-08-14",
+        "name": "Freestyle Academy",
+        "official_name": "Freestyle Academy of Communication Arts and Technology",
+        "operator": "Mountain View Los Altos Union High School District",
+        "operator:type": "public",
+        "operator:wikidata": "Q6925316",
+        "website": "https://www.freestyleacademy.rocks/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5174525,
+        "lon": -122.2886113
+      },
+      "id": 1443631409,
+      "tags": {
+        "amenity": "school",
+        "ele": "33",
+        "gnis:feature_id": "1785959",
+        "name": "Notre Dame Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5466246,
+        "lon": -122.0531317
+      },
+      "id": 1455371145,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Dumbarton Court",
+        "amenity": "school",
+        "education": "school",
+        "grades": "K-8",
+        "name": "Challenger School - Ardenwood",
+        "operator": "Challenger School",
+        "operator:type": "private",
+        "phone": "+1-510-739-0300",
+        "website": "https://www.challengerschool.com/campus/california/newark/ardenwood"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4582209,
+        "lon": -122.2210463
+      },
+      "id": 1459182549,
+      "tags": {
+        "addr:city": "Atherton",
+        "addr:housenumber": "170",
+        "addr:postcode": "94027",
+        "addr:state": "CA",
+        "addr:street": "Selby Lane",
+        "alt_name": "Selby Lane Elementary School",
+        "amenity": "school",
+        "education": "school",
+        "ele": "17",
+        "gnis:feature_id": "232796",
+        "grades": "TK-5",
+        "name": "Adelante Selby Spanish Immersion School",
+        "operator": "Redwood City School District",
+        "operator:type": "public",
+        "website": "https://adelanteselby.rcsdk8.net/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5380053,
+        "lon": -122.2360021
+      },
+      "id": 1849333,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "801",
+        "addr:postcode": "94065",
+        "addr:state": "CA",
+        "addr:street": "Redwood Shores Parkway",
+        "amenity": "school",
+        "grades": "0-5",
+        "name": "Sandpiper School",
+        "operator": "Belmont-Redwood Shores School District",
+        "operator:type": "public",
+        "type": "multipolygon",
+        "website": "https://sandpiper.brssd.org/"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.5616824,
+        "lon": -122.2612338
+      },
+      "id": 1869427,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "1151",
+        "addr:postcode": "94404",
+        "addr:state": "CA",
+        "addr:street": "Polynesia Drive",
+        "amenity": "school",
+        "ele": "2",
+        "gnis:feature_id": "223723",
+        "grades": "0-5",
+        "name": "Brewer Island Elementary School",
+        "operator": "San Mateo-Foster City School District",
+        "operator:type": "public",
+        "type": "multipolygon",
+        "website": "https://brewer-island.smfcsd.net/"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4817934,
+        "lon": -122.2154393
+      },
+      "id": 3229171,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "701",
+        "addr:street": "Charter Street",
+        "amenity": "school",
+        "building": "yes",
+        "gnis:feature_id": "225556",
+        "name": "Hoover School",
+        "redwood_city_ca:addr_id": "14099",
+        "redwood_city_ca:bldg_id": "33168",
+        "source": "City of Redwood City, CA 1013",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4035247,
+        "lon": -122.0840605
+      },
+      "id": 5649037,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "750B",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "San Pierre Way",
+        "amenity": "school",
+        "name": "Stevenson PACT Elementary School",
+        "note": "It's hard to know what to tag as the boundaries for this school, as its playing fields are apparently shared with Theuerkauf Elementary School and also form part of a park.",
+        "operator": "Mountain View Whisman School District",
+        "source:addr": "http://stevenson.mvwsd.org/",
+        "type": "multipolygon",
+        "website": "http://stevenson.mvwsd.org/"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4901083,
+        "lon": -122.2341837
+      },
+      "id": 9995933,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "815",
+        "addr:postcode": "94063",
+        "addr:state": "CA",
+        "addr:street": "Allerton Street",
+        "amenity": "school",
+        "ele": "4",
+        "gnis:feature_id": "228931",
+        "name": "Orion Alternative Elementary School",
+        "phone": "+1-650-482-2412",
+        "type": "multipolygon",
+        "website": "https://www.rcsdk8.net/orion"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4221548,
+        "lon": -122.156352
+      },
+      "id": 17019955,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "850",
+        "addr:street": "Escondido Road",
+        "amenity": "school",
+        "building": "yes",
+        "ele": "19",
+        "gnis:feature_id": "1669667",
+        "name": "Bing Nursery School",
+        "paloalto_ca:id": "29816",
+        "source": "City of Palo Alto CA 0713",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:16:58Z"
+  },
+  "version": 0.6
+}

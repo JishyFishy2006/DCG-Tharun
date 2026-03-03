@@ -1,0 +1,829 @@
+{
+  "elements": [
+    {
+      "id": 358764755,
+      "lat": 38.6729603,
+      "lon": -121.7763527,
+      "tags": {
+        "amenity": "school",
+        "ele": "21",
+        "gnis:feature_id": "222399",
+        "name": "Dingle Elementary School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358767723,
+      "lat": 38.6749046,
+      "lon": -121.7877419,
+      "tags": {
+        "amenity": "school",
+        "ele": "24",
+        "gnis:feature_id": "225487",
+        "name": "Holy Rosary Academy"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358768230,
+      "lat": 38.4468861,
+      "lon": -121.8358282,
+      "tags": {
+        "addr:city": "Dixon",
+        "addr:housenumber": "200",
+        "addr:postcode": "95620",
+        "addr:state": "CA",
+        "addr:street": "North Lincoln Street",
+        "amenity": "school",
+        "ele": "21",
+        "gnis:feature_id": "226106",
+        "grades": "7-8",
+        "name": "C A Jacobs Intermediate School",
+        "note": "Permanently Closed",
+        "opening_hours": "closed",
+        "religion": "none",
+        "website": "https://caj.dixonusd.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358772058,
+      "lat": 38.556573,
+      "lon": -121.73635,
+      "tags": {
+        "addr:street": "Drexel Drive",
+        "amenity": "school",
+        "ele": "14",
+        "gnis:feature_id": "230015",
+        "name": "Oliver Wendell Holmes Junior High School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358777452,
+      "lat": 38.4524083,
+      "lon": -121.7860724,
+      "tags": {
+        "amenity": "school",
+        "ele": "16",
+        "gnis:feature_id": "236534",
+        "name": "Tremont School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358778614,
+      "lat": 38.5271287,
+      "lon": -121.5560677,
+      "tags": {
+        "amenity": "school",
+        "ele": "5",
+        "gnis:feature_id": "237520",
+        "name": "West Sacramento School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358822717,
+      "lat": 38.6682381,
+      "lon": -121.7755192,
+      "tags": {
+        "amenity": "school",
+        "ele": "20",
+        "gnis:feature_id": "1703142",
+        "name": "Douglass Junior High School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831862,
+      "lat": 38.4412975,
+      "lon": -121.8230179,
+      "tags": {
+        "amenity": "school",
+        "ele": "19",
+        "gnis:feature_id": "1799918",
+        "name": "Neighborhood Christian School"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358858678,
+      "lat": 38.5859106,
+      "lon": -121.565979,
+      "tags": {
+        "amenity": "school",
+        "ele": "4",
+        "gnis:feature_id": "2370741",
+        "name": "Wyotech - Sacramento Campus"
+      },
+      "type": "node"
+    },
+    {
+      "id": 524176424,
+      "lat": 38.5473911,
+      "lon": -121.7454808,
+      "tags": {
+        "amenity": "school",
+        "name": "Davis Joint Unified School District (DJUSD)"
+      },
+      "type": "node"
+    },
+    {
+      "id": 524176764,
+      "lat": 38.5471159,
+      "lon": -121.7452748,
+      "tags": {
+        "amenity": "school",
+        "name": "Davis School for Independent Study (DSIS)"
+      },
+      "type": "node"
+    },
+    {
+      "id": 712336680,
+      "lat": 38.5456114,
+      "lon": -121.7976796,
+      "tags": {
+        "amenity": "school",
+        "name": "Redbud Montessori"
+      },
+      "type": "node"
+    },
+    {
+      "id": 720459104,
+      "lat": 38.5546786,
+      "lon": -121.7657412,
+      "tags": {
+        "addr:housenumber": "1207",
+        "addr:street": "Sycamore Lane",
+        "amenity": "school",
+        "name": "Robert E. Willett Elementary School",
+        "source": "Davis_Wiki"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11922780374,
+      "lat": 38.446936,
+      "lon": -121.835836,
+      "tags": {
+        "addr:city": "Dixon",
+        "addr:housenumber": "200",
+        "addr:postcode": "95620",
+        "addr:state": "CA",
+        "addr:street": "North Lincoln Street",
+        "amenity": "school",
+        "grades": "9-12",
+        "name": "Maine Prairie High School",
+        "note": "Former location of CA Jacobs Intermediate School",
+        "religion": "none",
+        "website": "http://mphs.dixonusd.org/"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 38.5582555,
+        "lon": -121.7499283
+      },
+      "id": 23646951,
+      "tags": {
+        "amenity": "school",
+        "name": "Davis Senior High School",
+        "wikidata": "Q5241966"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5561615,
+        "lon": -121.7380258
+      },
+      "id": 23646969,
+      "tags": {
+        "addr:housenumber": "1220",
+        "addr:street": "Drexel Drive",
+        "amenity": "school",
+        "ele": "14",
+        "gnis:feature_id": "230015",
+        "name": "Holmes Junior High School",
+        "official_name": "Oliver Wendell Holmes Junior High School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5519422,
+        "lon": -121.7774432
+      },
+      "id": 23647470,
+      "tags": {
+        "amenity": "school",
+        "name": "Ralph Waldo Emerson Junior High School",
+        "name:etymology:wikidata": "Q48226"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5587309,
+        "lon": -121.709107
+      },
+      "id": 24429267,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2025-04-16",
+        "name": "Fred T. Korematsu Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.562625,
+        "lon": -121.7013051
+      },
+      "id": 24429342,
+      "tags": {
+        "amenity": "school",
+        "name": "Harper Jr. High School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5522673,
+        "lon": -121.7331772
+      },
+      "id": 25024409,
+      "tags": {
+        "amenity": "school",
+        "name": "Da Vinci Charter Academy",
+        "website": "https://www.davincicharteracademy.net/",
+        "wikidata": "Q6526121"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5512264,
+        "lon": -121.685779
+      },
+      "id": 25155286,
+      "tags": {
+        "addr:housenumber": "5215",
+        "addr:street": "Hamel Street",
+        "amenity": "school",
+        "name": "Pioneer Elementary",
+        "source": "Davis_Wiki"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5544233,
+        "lon": -121.7658633
+      },
+      "id": 25178270,
+      "tags": {
+        "amenity": "school",
+        "name": "Robert E. Willett Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5542851,
+        "lon": -121.7597279
+      },
+      "id": 25178292,
+      "tags": {
+        "addr:housenumber": "1221",
+        "addr:street": "Anderson Road",
+        "amenity": "school",
+        "check_date": "2024-04-26",
+        "name": "Cesar Chavez Elementary School",
+        "wikidata": "Q5065427"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.560677,
+        "lon": -121.7264082
+      },
+      "id": 25203727,
+      "tags": {
+        "amenity": "school",
+        "name": "Birch Lane Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5412994,
+        "lon": -121.7163708
+      },
+      "id": 25207198,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "1441",
+        "addr:postcode": "95618",
+        "addr:state": "CA",
+        "addr:street": "Danbury Street",
+        "amenity": "school",
+        "area": "yes",
+        "name": "Marguerite Montgomery Elementary School",
+        "operator": "Davis Joint Unified School District",
+        "source": "Davis_Wiki"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5489133,
+        "lon": -121.7463092
+      },
+      "id": 25400206,
+      "tags": {
+        "addr:housenumber": "635",
+        "addr:street": "B Street",
+        "amenity": "school",
+        "name": "Martin Luther King Continuation High School",
+        "name:etymology:wikidata": "Q8027"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5406005,
+        "lon": -121.5676001
+      },
+      "id": 32515601,
+      "tags": {
+        "addr:city": "West Sacramento",
+        "addr:housenumber": "3255",
+        "addr:postcode": "95691",
+        "addr:state": "CA",
+        "addr:street": "Half Moon Bay Circle",
+        "amenity": "school",
+        "name": "Bridgeway Island Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4479138,
+        "lon": -121.8341183
+      },
+      "id": 32568046,
+      "tags": {
+        "amenity": "school",
+        "ele": "21",
+        "gnis:feature_id": "237455",
+        "name": "Silveyville Primary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4601868,
+        "lon": -121.8296118
+      },
+      "id": 32568069,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4485009,
+        "lon": -121.8455723
+      },
+      "id": 32575679,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4486143,
+        "lon": -121.8190581
+      },
+      "id": 32575688,
+      "tags": {
+        "amenity": "school",
+        "ele": "18",
+        "gnis:feature_id": "222873",
+        "name": "Linford L Anderson Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5474757,
+        "lon": -121.8412302
+      },
+      "id": 33794967,
+      "tags": {
+        "amenity": "school",
+        "ele": "25",
+        "gnis:feature_id": "223332",
+        "name": "Fairfield Elementary School",
+        "operator": "Davis Joint Unified School District",
+        "website": "https://ffe-djusd-ca.schoolloop.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5546408,
+        "lon": -121.7786897
+      },
+      "id": 55462239,
+      "tags": {
+        "amenity": "school",
+        "name": "Patwin Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6422309,
+        "lon": -121.8224647
+      },
+      "id": 145659430,
+      "tags": {
+        "FMMP_modified": "no",
+        "FMMP_reviewed": "no",
+        "acres": "9.02590665113",
+        "addr:county": "Yolo",
+        "amenity": "school",
+        "attribution": "Farmland Mapping and Monitoring Program",
+        "ele": "24",
+        "gnis:feature_id": "1703185",
+        "name": "Plainfield Elementary School",
+        "source": "http://www.consrv.ca.gov/dlrp/fmmp/products/Pages/DownloadGISdata.aspx"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5572115,
+        "lon": -121.7452181
+      },
+      "id": 167646752,
+      "tags": {
+        "amenity": "school",
+        "name": "North Davis Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6615773,
+        "lon": -121.7774917
+      },
+      "id": 227216708,
+      "tags": {
+        "amenity": "school",
+        "ele": "22",
+        "gnis:feature_id": "224160",
+        "name": "Gibson Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6701976,
+        "lon": -121.7945713
+      },
+      "id": 227216711,
+      "tags": {
+        "amenity": "school",
+        "ele": "25",
+        "gnis:feature_id": "1703202",
+        "name": "T L Whitehead Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.663321,
+        "lon": -121.7484945
+      },
+      "id": 227216713,
+      "tags": {
+        "amenity": "school",
+        "ele": "16",
+        "gnis:feature_id": "237948",
+        "name": "Willow Spring Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6590415,
+        "lon": -121.7857056
+      },
+      "id": 227216714,
+      "tags": {
+        "amenity": "school",
+        "ele": "23",
+        "gnis:feature_id": "1703234",
+        "name": "Woodland Christian School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6581412,
+        "lon": -121.7947199
+      },
+      "id": 227216715,
+      "tags": {
+        "amenity": "school",
+        "ele": "25",
+        "gnis:feature_id": "1703245",
+        "name": "Zamora Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6853229,
+        "lon": -121.7732011
+      },
+      "id": 246355854,
+      "tags": {
+        "amenity": "school",
+        "ele": "19",
+        "gnis:feature_id": "1703114",
+        "name": "Beamer Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6740056,
+        "lon": -121.7856761
+      },
+      "id": 246374055,
+      "tags": {
+        "addr:housenumber": "520",
+        "addr:postcode": "95695",
+        "addr:state": "CA",
+        "addr:street": "West Street",
+        "alt_name": "Lee Middle School",
+        "amenity": "school",
+        "name": "Harriet S. Lee Middle School",
+        "wikidata": "Q6514550"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6573492,
+        "lon": -121.7546821
+      },
+      "id": 268198707,
+      "tags": {
+        "amenity": "school",
+        "name": "Woodland Christian School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5402021,
+        "lon": -121.7221555
+      },
+      "id": 331475335,
+      "tags": {
+        "amenity": "school",
+        "operator": "Peregrine School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5488881,
+        "lon": -121.7044294
+      },
+      "id": 391936402,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5708129,
+        "lon": -121.7663096
+      },
+      "id": 397850200,
+      "tags": {
+        "amenity": "school",
+        "name": "Davis Waldorf School",
+        "wikidata": "Q5241987"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6704717,
+        "lon": -121.7394427
+      },
+      "id": 403387687,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.55152,
+        "lon": -121.7152544
+      },
+      "id": 464389884,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4369801,
+        "lon": -121.8154548
+      },
+      "id": 492847219,
+      "tags": {
+        "amenity": "school",
+        "grades": "9-12",
+        "name": "Dixon High School",
+        "religion": "none",
+        "website": "https://www.dixonusd.org/dhs/",
+        "wikidata": "Q39079017"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4465222,
+        "lon": -121.8159797
+      },
+      "id": 625323544,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6433507,
+        "lon": -121.7349752
+      },
+      "id": 686736411,
+      "tags": {
+        "amenity": "school",
+        "name": "Spring Lake Elementary School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6599501,
+        "lon": -121.7400394
+      },
+      "id": 761409135,
+      "tags": {
+        "amenity": "school",
+        "name": "Pioneer High School"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6729582,
+        "lon": -121.7762145
+      },
+      "id": 925603925,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6674026,
+        "lon": -121.776007
+      },
+      "id": 925603930,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6655446,
+        "lon": -121.7539104
+      },
+      "id": 931619005,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.554716,
+        "lon": -121.7483527
+      },
+      "id": 992612851,
+      "tags": {
+        "amenity": "school",
+        "landuse": "religious"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6626955,
+        "lon": -121.7946581
+      },
+      "id": 1069446194,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5472816,
+        "lon": -121.7451182
+      },
+      "id": 1112796318,
+      "tags": {
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5510233,
+        "lon": -121.7763419
+      },
+      "id": 1413583614,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "2121",
+        "addr:postcode": "95616",
+        "addr:state": "CA",
+        "addr:street": "Calaveras Avenue",
+        "amenity": "school",
+        "grades": "7-9",
+        "religion": "none"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5511807,
+        "lon": -121.7765037
+      },
+      "id": 1413583696,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "2121",
+        "addr:postcode": "95616",
+        "addr:state": "CA",
+        "addr:street": "Calaveras Avenue",
+        "amenity": "school"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5517122,
+        "lon": -121.7773188
+      },
+      "id": 5933066,
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "name": "Ralph Waldo Emerson Junior High School",
+        "name:etymology:wikidata": "Q48226",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:11:50Z"
+  },
+  "version": 0.6
+}

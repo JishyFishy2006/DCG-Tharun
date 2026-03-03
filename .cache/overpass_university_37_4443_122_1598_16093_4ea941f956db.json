@@ -1,0 +1,479 @@
+{
+  "elements": [
+    {
+      "id": 447936332,
+      "lat": 37.3864731,
+      "lon": -121.9967957,
+      "tags": {
+        "addr:housenumber": "595",
+        "amenity": "college",
+        "name": "Herguan University",
+        "name:en": "Herguan University",
+        "name:zh": "\u6838\u95dc\u5927\u5b78",
+        "short_name": "HGU",
+        "wikidata": "Q5738412",
+        "wikipedia": "en:Herguan University"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1262500201,
+      "lat": 37.4582762,
+      "lon": -122.1739822,
+      "tags": {
+        "amenity": "university",
+        "name": "Stanford School Of Medicine"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1998283898,
+      "lat": 37.3864725,
+      "lon": -121.9971137,
+      "tags": {
+        "amenity": "university",
+        "name": "Medical Center \u2013 University of East-West Medicine"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2527515400,
+      "lat": 37.3834617,
+      "lon": -122.0077037,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "441",
+        "addr:street": "De Guigne Drive",
+        "amenity": "university",
+        "name": "Nine Star University of Health Sciences",
+        "source": "photograph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6920764824,
+      "lat": 37.4291823,
+      "lon": -122.1655078,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "366",
+        "addr:postcode": "94305-6015",
+        "addr:state": "CA",
+        "addr:street": "Galvez Street",
+        "amenity": "college",
+        "name": "Stanford Institute for Economic Policy Research",
+        "short_name": "SIEPR",
+        "website": "https://siepr.stanford.edu/",
+        "wikidata": "Q7598752",
+        "wikipedia": "en:Stanford Institute for Economic Policy Research"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8496018980,
+      "lat": 37.3835664,
+      "lon": -122.0081502,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "848",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "Stewart Drive",
+        "addr:unit": "200",
+        "amenity": "college",
+        "name": "Sacred Logos Resource Center",
+        "name:en": "Sacred Logos Resource Center",
+        "name:zh": "\u7c21\u7a31\u8056\u8a00\u4e2d\u5fc3",
+        "religion": "christian",
+        "short_name": "SAGOS",
+        "training": "religion"
+      },
+      "type": "node"
+    },
+    {
+      "id": 10948223634,
+      "lat": 37.4862543,
+      "lon": -122.2393059,
+      "tags": {
+        "addr:housenumber": "2946",
+        "addr:street": "Broadway",
+        "amenity": "college",
+        "check_date": "2023-06-02",
+        "name": "Alder Graduate School of Education"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11286395069,
+      "lat": 37.4860773,
+      "lon": -122.227942,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "801",
+        "addr:postcode": "94063",
+        "addr:state": "CA",
+        "addr:street": "Jefferson Avenue",
+        "amenity": "college",
+        "name": "CZI Community Space"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12064311221,
+      "lat": 37.4441105,
+      "lon": -122.1636705,
+      "tags": {
+        "addr:housenumber": "135",
+        "addr:street": "University Avenue",
+        "amenity": "university",
+        "check_date": "2024-07-19",
+        "level": "1",
+        "name": "Wade Institute of Technology"
+      },
+      "type": "node"
+    },
+    {
+      "id": 13598644496,
+      "lat": 37.5363695,
+      "lon": -122.0614748,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "8000",
+        "addr:postcode": "94560",
+        "addr:state": "CA",
+        "addr:street": "Jarvis Avenue",
+        "addr:unit": "220",
+        "amenity": "college",
+        "education": "college",
+        "name": "DeVry University",
+        "operator": "DeVry University",
+        "operator:type": "private"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 37.3613271,
+        "lon": -122.1283567
+      },
+      "id": 29120897,
+      "tags": {
+        "addr:city": "Los Altos Hills",
+        "addr:housenumber": "12345",
+        "addr:postcode": "94022-4504",
+        "addr:state": "CA",
+        "addr:street": "El Monte Road",
+        "amenity": "college",
+        "education": "college",
+        "ele": "112",
+        "gnis:feature_id": "223654",
+        "name": "Foothill College",
+        "operator": "Foothill\u2013DeAnza Community College District",
+        "operator:type": "public",
+        "operator:wikidata": "Q5466473",
+        "phone": "+1-650-949-7777",
+        "website": "https://foothill.edu/",
+        "wikidata": "Q5466480",
+        "wikipedia": "en:Foothill College"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4311928,
+        "lon": -122.169052
+      },
+      "id": 29268613,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "450",
+        "addr:postcode": "94305",
+        "addr:state": "CA",
+        "addr:street": "Jane Stanford Way",
+        "amenity": "university",
+        "education": "university",
+        "ele": "22",
+        "gnis:feature_id": "235365",
+        "name": "Stanford University",
+        "name:am": "\u1235\u1273\u1295\u134e\u122d\u12f5 \u12e9\u1292\u1268\u122d\u1235\u1272",
+        "name:ar": "\u062c\u0627\u0645\u0639\u0629 \u0633\u062a\u0627\u0646\u0641\u0648\u0631\u062f",
+        "name:be": "\u0421\u0442\u044d\u043d\u0444\u0430\u0440\u0434\u0441\u043a\u0456 \u045e\u043d\u0456\u0432\u0435\u0440\u0441\u0456\u0442\u044d\u0442",
+        "name:bg": "\u0421\u0442\u0430\u043d\u0444\u043e\u0440\u0434\u0441\u043a\u0438 \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442",
+        "name:bn": "\u09b8\u09cd\u099f\u09cd\u09af\u09be\u09a8\u09ab\u09cb\u09b0\u09cd\u09a1 \u09ac\u09bf\u09b6\u09cd\u09ac\u09ac\u09bf\u09a6\u09cd\u09af\u09be\u09b2\u09af\u09bc",
+        "name:bs": "Univerzitet Stanford",
+        "name:ca": "Universitat de Stanford",
+        "name:cs": "Stanfordova Univerzita",
+        "name:de": "Universit\u00e4t Stanford",
+        "name:el": "\u03a0\u03b1\u03bd\u03b5\u03c0\u03b9\u03c3\u03c4\u03ae\u03bc\u03b9\u03bf \u03a3\u03c4\u03ac\u03bd\u03c6\u03bf\u03c1\u03bd\u03c4",
+        "name:en": "Stanford University",
+        "name:es": "Universidad Stanford",
+        "name:et": "Stanfordi \u00dclikool",
+        "name:eu": "Stanford Unibertsitatea",
+        "name:fa": "\u062f\u0627\u0646\u0634\u06af\u0627\u0647 \u0627\u0633\u062a\u0646\u0641\u0648\u0631\u062f",
+        "name:fi": "Stanfordin Yliopisto",
+        "name:fr": "Universit\u00e9 Stanford",
+        "name:gu": "\u0ab8\u0acd\u0a9f\u0ac7\u0aa8\u0aab\u0acb\u0ab0\u0acd\u0aa1 \u0aaf\u0ac1\u0aa8\u0abf\u0ab5\u0ab0\u0acd\u0ab8\u0abf\u0a9f\u0ac0",
+        "name:he": "\u05d0\u05d5\u05e0\u05d9\u05d1\u05e8\u05e1\u05d9\u05d8\u05ea \u05e1\u05d8\u05e0\u05e4\u05d5\u05e8\u05d3",
+        "name:hi": "\u0938\u094d\u091f\u0948\u0928\u092b\u094b\u0930\u094d\u0921 \u0935\u093f\u0936\u094d\u0935\u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f",
+        "name:hr": "Sveu\u010dili\u0161te Stanford",
+        "name:hu": "Stanford Egyetem",
+        "name:hy": "\u054d\u0569\u0565\u0576\u0586\u0578\u0580\u0564\u056b \u0570\u0561\u0574\u0561\u056c\u057d\u0561\u0580\u0561\u0576",
+        "name:id": "Universitas Stanford",
+        "name:is": "Stanford-h\u00e1sk\u00f3li",
+        "name:it": "Universit\u00e0 di Stanford",
+        "name:ja": "\u30b9\u30bf\u30f3\u30d5\u30a9\u30fc\u30c9\u5927\u5b66",
+        "name:ka": "\u10e1\u10e2\u10d4\u10dc\u10e4\u10dd\u10e0\u10d3\u10d8\u10e1 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10d8",
+        "name:kk": "\u0421\u0442\u044d\u043d\u0444\u043e\u0440\u0434 \u0423\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0456",
+        "name:kn": "\u0cb8\u0ccd\u0c9f\u0ccd\u0caf\u0cbe\u0ca8\u0ccd\u200c\u0cab\u0ccb\u0cb0\u0ccd\u0ca1\u0ccd \u0cb5\u0cbf\u0cb6\u0ccd\u0cb5\u0cb5\u0cbf\u0ca6\u0ccd\u0caf\u0cbe\u0ca8\u0cbf\u0cb2\u0caf",
+        "name:ko": "\uc2a4\ud0e0\ud37c\ub4dc \ub300\ud559\uad50",
+        "name:ku": "Zan\u00eengeha Stanford",
+        "name:la": "Universitas Stanfordiensis",
+        "name:lt": "Stanfordo Universitetas",
+        "name:lv": "Stenforda Universit\u0101te",
+        "name:mr": "\u0938\u094d\u091f\u0945\u0928\u092b\u0930\u094d\u0921 \u0935\u093f\u0926\u094d\u092f\u093e\u092a\u0940\u0920",
+        "name:my": "\u1005\u1010\u1014\u103a\u1038\u1016\u102d\u102f\u1037\u1012\u103a \u1010\u1000\u1039\u1000\u101e\u102d\u102f\u101c\u103a",
+        "name:nl": "Stanford-universiteit",
+        "name:pl": "Uniwersytet Stanforda",
+        "name:pt": "Universidade Stanford",
+        "name:ro": "Universitatea Stanford",
+        "name:ru": "\u0421\u0442\u044d\u043d\u0444\u043e\u0440\u0434\u0441\u043a\u0438\u0439 \u0423\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442",
+        "name:sl": "Univerza Stanford",
+        "name:sr": "Univerzitet Stanford",
+        "name:ta": "\u0b87\u0b9a\u0bc1\u0b9f\u0bcd\u0b9f\u0bbe\u0ba9\u0bcd\u0baa\u0bcb\u0bb0\u0bcd\u0b9f\u0bc1 \u0baa\u0bb2\u0bcd\u0b95\u0bb2\u0bc8\u0b95\u0bcd\u0b95\u0bb4\u0b95\u0bae\u0bcd",
+        "name:te": "\u0c38\u0c4d\u0c1f\u0c3e\u0c28\u0c4d\u0c2b\u0c4b\u0c30\u0c4d\u0c21\u0c4d \u0c35\u0c3f\u0c36\u0c4d\u0c35\u0c35\u0c3f\u0c26\u0c4d\u0c2f\u0c3e\u0c32\u0c2f\u0c02",
+        "name:th": "\u0e21\u0e2b\u0e32\u0e27\u0e34\u0e17\u0e22\u0e32\u0e25\u0e31\u0e22\u0e2a\u0e41\u0e15\u0e19\u0e1f\u0e2d\u0e23\u0e4c\u0e14",
+        "name:tr": "Stanford \u00dcniversitesi",
+        "name:tt": "Stenford Universitet\u0131",
+        "name:ug": "\u0633\u062a\u0627\u0646\u0641\u0648\u0631\u062f \u0626\u06c7\u0646\u0649\u06cb\u06d0\u0631\u0633\u062a\u06d0\u062a\u0649",
+        "name:uk": "\u0421\u0442\u0435\u043d\u0444\u043e\u0440\u0434\u0441\u044c\u043a\u0438\u0439 \u0423\u043d\u0456\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442",
+        "name:ur": "\u062c\u0627\u0645\u0639\u06c1 \u0633\u0679\u0646\u0641\u0648\u0631\u0688",
+        "name:uz": "Stanford Universiteti",
+        "name:vi": "\u0110\u1ea1i h\u1ecdc Stanford",
+        "name:yue": "\u53f2\u4e39\u798f\u5927\u5b78",
+        "name:zh": "\u65af\u5766\u798f\u5927\u5b66",
+        "official_name": "Leland Stanford Junior University",
+        "official_name:en": "Leland Stanford Junior University",
+        "wikidata": "Q41506",
+        "wikipedia": "en:Stanford University"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4477402,
+        "lon": -122.2651868
+      },
+      "id": 39969102,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "4200",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Farm Hill Boulevard",
+        "amenity": "college",
+        "education": "college",
+        "ele": "221",
+        "gnis:feature_id": "220524",
+        "internet_access": "yes",
+        "name": "Ca\u00f1ada College",
+        "wikidata": "Q5055561"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5171561,
+        "lon": -122.0052183
+      },
+      "id": 40301572,
+      "tags": {
+        "amenity": "college",
+        "name": "Ohlone College - Newark Campus"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4568499,
+        "lon": -122.1937334
+      },
+      "id": 40654264,
+      "tags": {
+        "amenity": "university",
+        "ele": "21",
+        "gnis:feature_id": "228510",
+        "name": "Menlo College"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4588048,
+        "lon": -122.1679965
+      },
+      "id": 43762648,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "320",
+        "addr:postcode": "94025",
+        "addr:street": "Middlefield Road",
+        "amenity": "university",
+        "denomination": "roman_catholic",
+        "gnis:feature_id": "232240",
+        "name": "Saint Patrick's Seminary & University",
+        "phone": "+1-650-325-5621",
+        "religion": "christian",
+        "website": "https://www.stpatricksseminary.org/",
+        "wikidata": "Q7401991"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5170037,
+        "lon": -122.2854516
+      },
+      "id": 43762855,
+      "tags": {
+        "ALAND": "283365",
+        "AREAID": "110413860123",
+        "AWATER": "0",
+        "COUNTYFP": "081",
+        "MTFCC": "K2543",
+        "STATEFP": "06",
+        "Tiger:MTFCC": "K2543",
+        "amenity": "university",
+        "name": "College of Notre Dame",
+        "source": "Tiger2009",
+        "website": "https://www.ndnu.edu",
+        "wikidata": "Q7063485"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4276378,
+        "lon": -122.1663799
+      },
+      "id": 48162314,
+      "tags": {
+        "amenity": "college",
+        "ele": "24",
+        "gnis:feature_id": "1669720",
+        "name": "Hoover Institution on War, Revolution and Peace",
+        "operator": "Stanford University",
+        "wikidata": "Q1147088",
+        "wikipedia": "en:Hoover Institution"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4280824,
+        "lon": -122.1622203
+      },
+      "id": 222239208,
+      "tags": {
+        "alt_name": "Stanford GSB;Stanford Graduate School of Business",
+        "amenity": "college",
+        "name": "Knight Management Center",
+        "website": "https://www.gsb.stanford.edu/",
+        "wikidata": "Q1413558",
+        "wikipedia": "en:Stanford Graduate School of Business"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4101845,
+        "lon": -122.059647
+      },
+      "id": 301398300,
+      "tags": {
+        "alt_name": "Carnegie Mellon Silicon Valley",
+        "amenity": "university",
+        "name": "Carnegie Mellon University Silicon Valley",
+        "operator": "Carnegie Mellon University",
+        "website": "https://sv.cmu.edu/index.html",
+        "wikidata": "Q5043958",
+        "wikipedia": "en:Carnegie Mellon Silicon Valley"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4047663,
+        "lon": -122.0287918
+      },
+      "id": 495278769,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1070",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "Innovation Way",
+        "amenity": "college",
+        "building": "yes",
+        "building:levels": "3",
+        "internet_access": "yes",
+        "name": "Foothill College Sunnyvale Center",
+        "operator": "Foothill-De Anza Community College District",
+        "phone": "+1-408-745-8000",
+        "website": "https://www.foothill.edu/sunnyvale/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.382856,
+        "lon": -122.1871055
+      },
+      "id": 924681544,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1791",
+        "addr:postcode": "94304",
+        "addr:state": "CA",
+        "addr:street": "Arastradero Road",
+        "alt_name": "Allen Calvin Campus",
+        "amenity": "university",
+        "name": "Palo Alto University",
+        "old_name": "American Institutes for Research",
+        "operator": "Palo Alto University",
+        "operator:type": "private",
+        "short_name": "PAU",
+        "wikidata": "Q2587890",
+        "wikipedia": "en:Palo Alto University"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4303853,
+        "lon": -122.1087001
+      },
+      "id": 926154519,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1069",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "East Meadow Circle",
+        "amenity": "university",
+        "ele": "3",
+        "gnis:feature_id": "2370703",
+        "name": "Sofia University",
+        "old_name": "Institute of Transpersonal Psychology",
+        "website": "https://www.sofia.edu/",
+        "wikidata": "Q6040956"
+      },
+      "type": "way"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:16:58Z"
+  },
+  "version": 0.6
+}

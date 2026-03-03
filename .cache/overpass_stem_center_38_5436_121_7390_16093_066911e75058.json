@@ -1,0 +1,160 @@
+{
+  "elements": [
+    {
+      "id": 368174071,
+      "lat": 38.6624049,
+      "lon": -121.773852,
+      "tags": {
+        "addr:state": "CA",
+        "ele": "22",
+        "gnis:feature_id": "1703158",
+        "name": "The Gibson House",
+        "operator": "Yolo Arts & Yolo County",
+        "source": "USGS Geonames",
+        "tourism": "museum",
+        "website": "https://www.yolocounty.org/living/visitors/gibson-historical-museum"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 38.5603122,
+        "lon": -121.7452797
+      },
+      "id": 32615067,
+      "tags": {
+        "addr:housenumber": "1919",
+        "addr:street": "F Street",
+        "amenity": "arts_centre",
+        "building": "civic",
+        "name": "Davis Art Center",
+        "source": "Davis_Wiki",
+        "website": "http://davisartcenter.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.544261,
+        "lon": -121.7443819
+      },
+      "id": 40939145,
+      "tags": {
+        "addr:housenumber": "303",
+        "addr:street": "B Street",
+        "building": "yes",
+        "name": "U.S. Bicycling Hall of Fame",
+        "source": "survey",
+        "sport": "cycling",
+        "tourism": "museum",
+        "website": "https://www.usbhof.org/",
+        "wikidata": "Q942599"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.555875,
+        "lon": -121.7094197
+      },
+      "id": 114454691,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "3141",
+        "addr:postcode": "95618",
+        "addr:state": "CA",
+        "addr:street": "5th Street",
+        "building": "yes",
+        "check_date:opening_hours": "2023-05-05",
+        "fee": "yes",
+        "fee:conditional": "no @ (age < 3)",
+        "name": "Explorit Science Center",
+        "opening_hours": "Fr 13:00-16:00; Sa,Su 10:00-14:00",
+        "tourism": "museum",
+        "website": "https://www.explorit.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.5180242,
+        "lon": -121.7523414
+      },
+      "id": 255492400,
+      "tags": {
+        "building": "yes",
+        "tourism": "museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.546475,
+        "lon": -121.7445784
+      },
+      "id": 396432812,
+      "tags": {
+        "addr:city": "Davis",
+        "addr:housenumber": "445",
+        "addr:postcode": "95616",
+        "addr:state": "CA",
+        "addr:street": "C Street",
+        "building": "yes",
+        "name": "Hattie Weber Museum of Davis",
+        "tourism": "museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6751281,
+        "lon": -121.7667161
+      },
+      "id": 454588070,
+      "tags": {
+        "building": "yes",
+        "name": "Woodland Train Museum",
+        "tourism": "museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.4453494,
+        "lon": -121.8230853
+      },
+      "id": 1198022859,
+      "tags": {
+        "addr:city": "Dixon",
+        "addr:housenumber": "125",
+        "addr:postcode": "95620",
+        "addr:state": "CA",
+        "addr:street": "West A Street",
+        "building": "yes",
+        "name": "Dixon Historical Society",
+        "tourism": "museum"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 38.6747569,
+        "lon": -121.7323833
+      },
+      "id": 19741,
+      "tags": {
+        "building": "yes",
+        "name": "Heidrick Ag History Museum",
+        "tourism": "museum",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:11:50Z"
+  },
+  "version": 0.6
+}

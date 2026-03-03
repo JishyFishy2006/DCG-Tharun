@@ -1,0 +1,4700 @@
+{
+  "elements": [
+    {
+      "id": 266651403,
+      "lat": 37.4051796,
+      "lon": -122.0145573,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "450",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "Persian Drive",
+        "amenity": "place_of_worship",
+        "check_date": "2024-05-19",
+        "email": "hindutempleofsunnyvale@gmail.com",
+        "name": "Sunnyvale Hindu Temple & Community Center",
+        "opening_hours": "Mo-Sa 08:00-21:00",
+        "phone": "+1 408-734-4554",
+        "religion": "hindu",
+        "website": "http://www.sunnyvale-hindutemple.org/",
+        "website:official": "http://www.sunnyvale-hindutemple.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 350649318,
+      "lat": 37.4745018,
+      "lon": -122.2606623,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "name": "Saint Matthias Catholic Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358779266,
+      "lat": 37.3757736,
+      "lon": -122.2124659,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "169",
+        "gnis:feature_id": "238168",
+        "name": "Woodside Priory",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358816516,
+      "lat": 37.3822303,
+      "lon": -122.2305283,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "episcopal",
+        "ele": "136",
+        "gnis:feature_id": "1669640",
+        "name": "Christ Episcopal Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358816524,
+      "lat": 37.4593449,
+      "lon": -122.1757042,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "christ_scientist",
+        "ele": "17",
+        "gnis:feature_id": "1669644",
+        "name": "First Church of Christ, Scientist",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358816537,
+      "lat": 37.3838289,
+      "lon": -122.2338554,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "135",
+        "gnis:feature_id": "1669653",
+        "name": "Our Lady of the Wayside Roman Catholic Church",
+        "religion": "christian",
+        "wikidata": "Q7111051"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358816557,
+      "lat": 37.3836716,
+      "lon": -122.2349187,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "presbyterian",
+        "ele": "138",
+        "gnis:feature_id": "1669659",
+        "name": "Valley United Presbyterian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830691,
+      "lat": 37.5058541,
+      "lon": -122.286176,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "69",
+        "gnis:feature_id": "1785893",
+        "name": "Berean Bible Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830697,
+      "lat": 37.505718,
+      "lon": -122.2861404,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "methodist",
+        "ele": "69",
+        "gnis:feature_id": "1785901",
+        "name": "Fale Hufanga Tongan United Methodist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830887,
+      "lat": 37.5452137,
+      "lon": -122.2724676,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "episcopal",
+        "ele": "2",
+        "gnis:feature_id": "1786013",
+        "name": "Saint Ambrose Episcopal Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830916,
+      "lat": 37.5300656,
+      "lon": -122.3065585,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "mormon",
+        "ele": "38",
+        "gnis:feature_id": "1786033",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830959,
+      "lat": 37.5313257,
+      "lon": -122.3033022,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "methodist",
+        "ele": "22",
+        "gnis:feature_id": "1786057",
+        "name": "Hillsdale Methodist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358830960,
+      "lat": 37.5605637,
+      "lon": -122.264772,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "1130",
+        "addr:street": "Balclutha Drive",
+        "amenity": "place_of_worship",
+        "ele": "2",
+        "gnis:feature_id": "1786059",
+        "name": "Island United Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831021,
+      "lat": 37.5032703,
+      "lon": -122.2591333,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "11",
+        "gnis:feature_id": "1786104",
+        "name": "First Baptist Church of San Carlos",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831039,
+      "lat": 37.5609085,
+      "lon": -122.2487792,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "2",
+        "gnis:feature_id": "1786125",
+        "name": "Bayside Community Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831096,
+      "lat": 37.4974372,
+      "lon": -122.2605221,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "episcopal",
+        "ele": "17",
+        "gnis:feature_id": "1786177",
+        "name": "Episcopal Church of the Epiphany",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831102,
+      "lat": 37.3974399,
+      "lon": -122.1930208,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "86",
+        "gnis:feature_id": "1786185",
+        "name": "Ladera Community United Church of Christ",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831112,
+      "lat": 37.4952151,
+      "lon": -122.266078,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "31",
+        "gnis:feature_id": "1786194",
+        "name": "Saint Charles Catholic Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831144,
+      "lat": 37.4729938,
+      "lon": -122.1607977,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "7",
+        "gnis:feature_id": "1786218",
+        "name": "Christ Temple Apostolic Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831171,
+      "lat": 37.4696602,
+      "lon": -122.2013542,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "3500",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "12",
+        "gnis:feature_id": "1786244",
+        "name": "Saint Anthonys Catholic Church",
+        "religion": "christian",
+        "website": "https://stanthonyofpaduamp.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358831199,
+      "lat": 37.4791043,
+      "lon": -122.237466,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "lutheran",
+        "ele": "7",
+        "gnis:feature_id": "1786284",
+        "name": "Redeemer Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838152,
+      "lat": 37.4288282,
+      "lon": -122.1480196,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "12",
+        "gnis:feature_id": "1828445",
+        "name": "Free Will Baptist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838192,
+      "lat": 37.3760521,
+      "lon": -122.0480166,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "37",
+        "gnis:feature_id": "1828497",
+        "name": "First Baptist Church of Sunnyvale",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838269,
+      "lat": 37.4176431,
+      "lon": -122.0901441,
+      "tags": {
+        "addr:housenumber": "920",
+        "addr:street": "Sierra Vista Avenue",
+        "amenity": "place_of_worship",
+        "check_date": "2025-05-08",
+        "name": "Chinese Church In Christ",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838292,
+      "lat": 37.3904961,
+      "lon": -122.0860734,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "28",
+        "gnis:feature_id": "1828553",
+        "name": "Mountain View Chinese Christian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838329,
+      "lat": 37.3854962,
+      "lon": -122.077462,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "32",
+        "gnis:feature_id": "1828574",
+        "name": "Valley Bible Fellowship Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838699,
+      "lat": 37.3666077,
+      "lon": -122.0871844,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "53",
+        "gnis:feature_id": "1830404",
+        "name": "First Baptist Church of Mountain View",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838799,
+      "lat": 37.3738128,
+      "lon": -122.0481384,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "39",
+        "gnis:feature_id": "1830486",
+        "name": "Crosswalk Church",
+        "old_name": "Community Christian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838804,
+      "lat": 37.3700209,
+      "lon": -122.057532,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1210",
+        "addr:street": "Brookfield Avenue",
+        "amenity": "place_of_worship",
+        "denomination": "presbyterian",
+        "ele": "48",
+        "gnis:feature_id": "1830490",
+        "name": "First Orthodox Presbyterian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838844,
+      "lat": 37.3524205,
+      "lon": -122.0393128,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "nazarene",
+        "ele": "53",
+        "gnis:feature_id": "1830525",
+        "name": "Church of the Nazarene",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358838883,
+      "lat": 37.3528296,
+      "lon": -122.027147,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "methodist",
+        "ele": "47",
+        "gnis:feature_id": "1830555",
+        "name": "Trinity United Methodist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358854948,
+      "lat": 37.5383333,
+      "lon": -122.0291667,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "8",
+        "gnis:feature_id": "2087388",
+        "name": "Church of Christ",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358854952,
+      "lat": 37.5310129,
+      "lon": -122.0143977,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "9",
+        "gnis:feature_id": "2087389",
+        "name": "Emmanuel Mission Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358854955,
+      "lat": 37.5358333,
+      "lon": -122.0347222,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "7",
+        "gnis:feature_id": "2087390",
+        "name": "First Baptist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358854958,
+      "lat": 37.5483333,
+      "lon": -122.0438889,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "presbyterian",
+        "ele": "7",
+        "gnis:feature_id": "2087391",
+        "name": "First Presbyterian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358854961,
+      "lat": 37.5511366,
+      "lon": -122.0391799,
+      "tags": {
+        "addr:city": "Newark",
+        "addr:housenumber": "35660",
+        "addr:postcode": "94560",
+        "addr:street": "Cedar Boulevard",
+        "amenity": "place_of_worship",
+        "denomination": "lutheran",
+        "ele": "8",
+        "gnis:feature_id": "2087392",
+        "name": "Holy Redeemer Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358854964,
+      "lat": 37.5397222,
+      "lon": -122.0280556,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "9",
+        "gnis:feature_id": "2087393",
+        "name": "Saint Edward's Catholic Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855400,
+      "lat": 37.4661111,
+      "lon": -122.1419444,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "5",
+        "gnis:feature_id": "2087618",
+        "name": "Community Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855412,
+      "lat": 37.4713889,
+      "lon": -122.2283333,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "10",
+        "gnis:feature_id": "2087622",
+        "name": "Calvary Baptist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855417,
+      "lat": 37.4761111,
+      "lon": -122.2288889,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "8",
+        "gnis:feature_id": "2087624",
+        "name": "Christ Gospel Church of Redwood City",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855433,
+      "lat": 37.4763889,
+      "lon": -122.2363889,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "jehovahs_witness",
+        "ele": "9",
+        "gnis:feature_id": "2087629",
+        "name": "Kingdom Hall of Jehovahs Witnesses",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855440,
+      "lat": 37.4736111,
+      "lon": -122.2208333,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "baptist",
+        "ele": "8",
+        "gnis:feature_id": "2087631",
+        "name": "Mount Zion Baptist Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855451,
+      "lat": 37.4755556,
+      "lon": -122.2358333,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "7",
+        "gnis:feature_id": "2087634",
+        "name": "Redwood Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855462,
+      "lat": 37.4733333,
+      "lon": -122.2041667,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "10",
+        "gnis:feature_id": "2087638",
+        "name": "Tabernacle of Praise",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358855465,
+      "lat": 37.4572222,
+      "lon": -122.2411111,
+      "tags": {
+        "amenity": "place_of_worship",
+        "ele": "26",
+        "gnis:feature_id": "2087639",
+        "name": "Temple Beth Jacob",
+        "religion": "jewish"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358857284,
+      "lat": 37.4011111,
+      "lon": -122.1013889,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "zen",
+        "ele": "19",
+        "gnis:feature_id": "2107743",
+        "name": "Zen Meditation Center",
+        "religion": "buddhist"
+      },
+      "type": "node"
+    },
+    {
+      "id": 358857370,
+      "lat": 37.3602778,
+      "lon": -122.098333,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "655",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Magdalena Avenue",
+        "amenity": "place_of_worship",
+        "denomination": "united_methodist",
+        "ele": "60",
+        "gnis:feature_id": "2107770",
+        "name": "Los Altos United Methodist Church",
+        "official_name": "United Methodist Church of Los Altos",
+        "religion": "christian",
+        "service_times": "Su 8:30,10:00",
+        "short_name": "LAUMC",
+        "website": "https://laumc.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 441770129,
+      "lat": 37.4541926,
+      "lon": -122.2609024,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Shinnyo-En California Buddhist Temple",
+        "religion": "buddhist"
+      },
+      "type": "node"
+    },
+    {
+      "id": 568282463,
+      "lat": 37.5245301,
+      "lon": -122.3049608,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Hope Evangelical Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 617408661,
+      "lat": 37.428877,
+      "lon": -122.2584527,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "congregational",
+        "name": "Woodside Village Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1313239263,
+      "lat": 37.5177834,
+      "lon": -122.2746393,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "anglican",
+        "name": "Good Shepherd Episcopal Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1350903685,
+      "lat": 37.4870508,
+      "lon": -122.2203666,
+      "tags": {
+        "addr:housenumber": "1662",
+        "amenity": "place_of_worship",
+        "check_date": "2025-05-21",
+        "name": "Centro Christiano Sion",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1797692556,
+      "lat": 37.4053344,
+      "lon": -122.0964118,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:country": "US",
+        "addr:housenumber": "160",
+        "addr:postcode": "94043",
+        "addr:street": "North Rengstorff Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "name": "Saint Athanasius Catholic Church",
+        "note": "Mass Schedule Sunday: - 8:30; 10:30; 12:00; 1:30 (Spanish); 5:30 Saturday: - Vigil Mass 5:30; 7:30 (Spanish) Monday - Friday: - 6:45; 9:00 a.m. Saturday: - 9:00 Holy Days: - 6:45am; 9:00am; 5:30pm; 7:00pm (Spanish)",
+        "phone": "+1-650-961-8600",
+        "religion": "christian",
+        "website": "http://www.saintathanasius.com/",
+        "wikidata": "Q7400992"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2615238436,
+      "lat": 37.3591858,
+      "lon": -122.0589893,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1112",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "South Bernardo Avenue",
+        "amenity": "place_of_worship",
+        "name": "Unitarian Universalist Fellowship of Sunnyvale",
+        "religion": "unitarian_universalist",
+        "website": "https://uufs.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 2650152874,
+      "lat": 37.4870582,
+      "lon": -122.220258,
+      "tags": {
+        "addr:housenumber": "1662",
+        "amenity": "place_of_worship",
+        "check_date": "2025-05-21",
+        "name": "Vision Mundial Ministries",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 3742150237,
+      "lat": 37.3763883,
+      "lon": -122.2982323,
+      "tags": {
+        "amenity": "place_of_worship",
+        "amenity_1": "artwork",
+        "artist_name": "Bruce Johnson",
+        "name": "Tori",
+        "religion": "shinto",
+        "start_date": "1983"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5125093465,
+      "lat": 37.3570075,
+      "lon": -122.0601826,
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5150854578,
+      "lat": 37.4096064,
+      "lon": -121.9906328,
+      "tags": {
+        "addr:housenumber": "1285",
+        "addr:street": "Hammerwood Avenue",
+        "amenity": "place_of_worship",
+        "name": "Taha Services",
+        "religion": "muslim",
+        "website": "https://www.tahausa.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 6920713362,
+      "lat": 37.4251561,
+      "lon": -122.170322,
+      "tags": {
+        "amenity": "place_of_worship",
+        "level": "2",
+        "name": "Center for Inter-Religious Community, Learning and Experiences",
+        "operator": "Stanford Office for Religious & Spiritual Life",
+        "operator:wikidata": "Q114365205",
+        "religion": "multifaith",
+        "short_name": "CIRCLE"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8176911100,
+      "lat": 37.4483648,
+      "lon": -122.1185971,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2479",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "East Bayshore Road",
+        "addr:unit": "170",
+        "amenity": "place_of_worship",
+        "denomination": "protestant",
+        "level": "0",
+        "name": "Bay Area Christian Church",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8197273301,
+      "lat": 37.3610433,
+      "lon": -122.0765996,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "221",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Bryant Avenue",
+        "amenity": "place_of_worship",
+        "check_date": "2024-04-13",
+        "denomination": "christ_scientist",
+        "name": "First Church of Christ Scientist",
+        "religion": "christian"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8495928777,
+      "lat": 37.3511369,
+      "lon": -122.0771079,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "southern_baptist",
+        "language:zh": "main",
+        "name": "\u6a02\u9053\u57fa\u7763\u6d78\u4fe1\u6703;Logos Baptist Church",
+        "name:en": "Logos Baptist Church",
+        "name:zh": "\u6a02\u9053\u57fa\u7763\u6d78\u4fe1\u6703",
+        "religion": "christian",
+        "website": "https://www.logosbc.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8577832469,
+      "lat": 37.419355,
+      "lon": -122.1126336,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "505",
+        "addr:street": "Charleston Road",
+        "amenity": "place_of_worship",
+        "name": "Unitarian Universalist Church of Palo Alto",
+        "paloalto_ca:id": "1527",
+        "phone": "+1-650-494-0541",
+        "religion": "unitarian_universalist",
+        "service_times": "Su 09:30,11:00",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://www.uucpa.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11777325909,
+      "lat": 37.4889284,
+      "lon": -122.2281011,
+      "tags": {
+        "addr:housenumber": "599",
+        "addr:street": "Jefferson Avenue",
+        "amenity": "place_of_worship",
+        "check_date": "2024-03-26",
+        "name": "Peninsula Hope Church"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12248764287,
+      "lat": 37.5282662,
+      "lon": -122.0343807,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Living Hope",
+        "phone": "+1-510-791-1065",
+        "website": "http://www.livingthehope.com"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12651122701,
+      "lat": 37.3908337,
+      "lon": -122.0736826,
+      "tags": {
+        "addr:housenumber": "361",
+        "addr:postcode": "94041",
+        "addr:street": "Villa Street",
+        "amenity": "place_of_worship",
+        "name": "Peninsula Muslim Association",
+        "opening_hours": "Fr 13:30-14:00",
+        "website": "https://pmawebsite.org/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 12651728901,
+      "lat": 37.4278108,
+      "lon": -122.1452797,
+      "tags": {
+        "addr:housenumber": "366",
+        "addr:street": "Cambridge Avenue",
+        "amenity": "place_of_worship",
+        "name": "Iman Community Association",
+        "website": "http://imanca.org"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 37.4079462,
+        "lon": -122.0802511
+      },
+      "id": 23746099,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1250",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "West Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "name": "New Community Baptist Church",
+        "phone": "+1-650-210-0000",
+        "religion": "christian",
+        "roof:shape": "flat",
+        "website": "https://www.saenurifamily.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5131236,
+        "lon": -122.2956845
+      },
+      "id": 23912326,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "orthodox",
+        "name": "Greek Orthodox Church",
+        "phone": "+1-650-591-4447",
+        "religion": "christian",
+        "source": "yahoo",
+        "website": "https://www.goholycross.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3661575,
+        "lon": -122.0881157
+      },
+      "id": 28596318,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "2050",
+        "addr:postcode": "94041",
+        "addr:state": "CA",
+        "addr:street": "Miramonte Avenue",
+        "amenity": "place_of_worship",
+        "name": "The Highway Community Church - MV",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3705855,
+        "lon": -122.0876565
+      },
+      "id": 28688871,
+      "tags": {
+        "addr:housenumber": "1818",
+        "addr:street": "Miramonte Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "44",
+        "gnis:feature_id": "1830400",
+        "name": "Church of Christ",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3718669,
+        "lon": -122.1088589
+      },
+      "id": 29276323,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "611",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "South El Monte Avenue",
+        "amenity": "place_of_worship",
+        "denomination": "roman_catholic",
+        "name": "Saint William Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3881439,
+        "lon": -122.081509
+      },
+      "id": 30615835,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "ele": "29",
+        "gnis:feature_id": "1828641",
+        "name": "Saint Joseph Roman Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4217848,
+        "lon": -122.2077667
+      },
+      "id": 30755297,
+      "tags": {
+        "addr:housenumber": "2650",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "episcopal",
+        "name": "Saint Bedes Episcopal Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3309019,
+        "lon": -122.0699092
+      },
+      "id": 31071250,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Foothill Christian Center",
+        "religion": "christian",
+        "source": "survey"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4658662,
+        "lon": -122.132744
+      },
+      "id": 35757092,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "1001",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Beech Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "email": "hello@hopehorizonepa.org",
+        "name": "Hope Horizon East Palo Alto",
+        "old_name": "Bayshore Christian Ministries",
+        "phone": "+1-650-327-1139",
+        "religion": "christian",
+        "website": "https://www.hopehorizonepa.org"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.466076,
+        "lon": -122.1495135
+      },
+      "id": 35772160,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "Church of God in Christ",
+        "name": "St. Samuel Church of God in Christ",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4022033,
+        "lon": -122.0771984
+      },
+      "id": 39535335,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Mountain View Buddhist Temple",
+        "religion": "buddhist",
+        "website": "https://www.mvbuddhisttemple.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3727812,
+        "lon": -122.0785664
+      },
+      "id": 40719799,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "2094",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "amenity": "place_of_worship",
+        "denomination": "episcopal",
+        "ele": "44",
+        "gnis:feature_id": "1830420",
+        "landuse": "religious",
+        "name": "Saint Timothy Episcopal Church",
+        "religion": "christian",
+        "website": "https://www.sttims.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4489862,
+        "lon": -122.1874187
+      },
+      "id": 42371204,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "950",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Santa Cruz Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "ele": "24",
+        "gnis:feature_id": "1669652",
+        "layer": "1",
+        "name": "Menlo Park Presbyterian Church",
+        "religion": "christian",
+        "source": "bing",
+        "wikidata": "Q6817155"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5520006,
+        "lon": -122.2516251
+      },
+      "id": 42916752,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "ele": "2",
+        "gnis:feature_id": "1786155",
+        "name": "Saint Lukes Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5226739,
+        "lon": -122.2745003
+      },
+      "id": 93677010,
+      "tags": {
+        "addr:city": "Belmont",
+        "addr:housenumber": "621",
+        "addr:postcode": "94002",
+        "addr:state": "CA",
+        "addr:street": "Masonic Way",
+        "amenity": "place_of_worship",
+        "building": "mosque",
+        "name": "Yaseen Foundation",
+        "religion": "muslim",
+        "source": "Bing;local_knowledge",
+        "website": "https://yaseen.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5291856,
+        "lon": -122.2774811
+      },
+      "id": 105056143,
+      "tags": {
+        "addr:housenumber": "325",
+        "addr:street": "Marine View Avenue",
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "name": "St. Mark's Catholic Church",
+        "religion": "christian",
+        "website": "https://www.saintmarkbelmont.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4560062,
+        "lon": -122.1793338
+      },
+      "id": 114158249,
+      "tags": {
+        "addr:housenumber": "330",
+        "addr:street": "Ravenswood Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "episcopal",
+        "ele": "20",
+        "gnis:feature_id": "1786228",
+        "name": "Holy Trinity Episcopal Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4607493,
+        "lon": -122.1803285
+      },
+      "id": 114158255,
+      "tags": {
+        "addr:housenumber": "210",
+        "addr:postcode": "94025",
+        "addr:street": "Oak Grove Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "description": "This Gothic Revival style church was known as St. Bridget's Chapel until th late 1880s. In 1878 it was moved to this location from the corner of Middlefield Rd and Ringwood Ave.The Rose Window above the altar was installed in 1900.",
+        "ele": "18",
+        "gnis:feature_id": "1669641",
+        "name": "Church of the Nativity",
+        "religion": "christian",
+        "source": "bing",
+        "start_date": "1872",
+        "website": "https://www.nativitymenlo.org",
+        "wikidata": "Q5118003"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4733021,
+        "lon": -122.1617939
+      },
+      "id": 123539750,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "7",
+        "gnis:feature_id": "1786233",
+        "name": "Macedonia Baptist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4704054,
+        "lon": -122.1568075
+      },
+      "id": 123539767,
+      "tags": {
+        "addr:housenumber": "845",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "7",
+        "gnis:feature_id": "1786250",
+        "name": "Starlight Missionary Baptist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4736662,
+        "lon": -122.1624757
+      },
+      "id": 123539771,
+      "tags": {
+        "addr:housenumber": "531",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "methodist",
+        "ele": "6",
+        "gnis:feature_id": "1786238",
+        "name": "Menlo Park Christian Methodist Episcopal Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.476382,
+        "lon": -122.1596865
+      },
+      "id": 123673824,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "4",
+        "gnis:feature_id": "1786225",
+        "name": "Greater Friendship Baptist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.479486,
+        "lon": -122.1575665
+      },
+      "id": 123673876,
+      "tags": {
+        "addr:housenumber": "605",
+        "addr:street": "Hamilton Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Mt Olive A.O.H. Church of God",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4700153,
+        "lon": -122.1506494
+      },
+      "id": 123770948,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "6",
+        "gnis:feature_id": "2087620",
+        "name": "Saint John Baptist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4793957,
+        "lon": -122.1582873
+      },
+      "id": 124127596,
+      "tags": {
+        "addr:housenumber": "567",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "3",
+        "gnis:feature_id": "1786239",
+        "name": "Menlo Park Community Church of God in Christ",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4785034,
+        "lon": -122.1609384
+      },
+      "id": 124146320,
+      "tags": {
+        "addr:housenumber": "1410",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4198334,
+        "lon": -122.0981197
+      },
+      "id": 124472670,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Abundant Life Christian Fellowship",
+        "religion": "christian",
+        "website": "https://www.alcf.net/home-1/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4770247,
+        "lon": -122.1812531
+      },
+      "id": 124879701,
+      "tags": {
+        "addr:housenumber": "908",
+        "addr:street": "Bay Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "The Home of Christ Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4436239,
+        "lon": -122.1835123
+      },
+      "id": 129255852,
+      "tags": {
+        "addr:housenumber": "1100",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "25",
+        "gnis:feature_id": "1669643",
+        "name": "New Community Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4468254,
+        "lon": -122.1892127
+      },
+      "id": 129255857,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "ele": "25",
+        "gnis:feature_id": "1786247",
+        "name": "Saint Raymonds Roman Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4450648,
+        "lon": -122.1566309
+      },
+      "id": 130848654,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "ele": "15",
+        "gnis:feature_id": "1669776",
+        "name": "Saint Thomas Aquinas Catholic Church",
+        "religion": "christian",
+        "source": "bing",
+        "wikidata": "Q7591910"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.448514,
+        "lon": -122.1504767
+      },
+      "id": 130848657,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "786",
+        "addr:street": "Channing Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "seventh_day_adventist",
+        "ele": "11",
+        "gnis:feature_id": "1828429",
+        "name": "Seventh Day Adventist Church",
+        "paloalto_ca:id": "22920",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4451452,
+        "lon": -122.1469525
+      },
+      "id": 130848661,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "ele": "9",
+        "gnis:feature_id": "1669800",
+        "name": "Trinity Lutheran Church",
+        "paloalto_ca:id": "16315",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4492065,
+        "lon": -122.1568029
+      },
+      "id": 131995317,
+      "tags": {
+        "addr:housenumber": "625",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "methodist",
+        "ele": "14",
+        "gnis:feature_id": "1669704",
+        "name": "First United Methodist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4446966,
+        "lon": -122.163932
+      },
+      "id": 132527992,
+      "tags": {
+        "addr:housenumber": "429",
+        "addr:street": "High Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "jehovahs_witness",
+        "name": "Jehovah's Witnesses",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3591599,
+        "lon": -122.0551075
+      },
+      "id": 134470691,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1050",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "West Remington Drive",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "protestant",
+        "disused:denomination": "church_of_christ",
+        "disused:website": "http://sunnyvalecoc.org/",
+        "ele": "57",
+        "gnis:feature_id": "1830485",
+        "name": "Bay Area Christian Church",
+        "old_name": "Sunnyvale Church of Christ",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.428565,
+        "lon": -122.1270964
+      },
+      "id": 134624945,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3045",
+        "addr:street": "Cowper Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "christ_scientist",
+        "name": "First Church of Christ Scientist",
+        "paloalto_ca:id": "4780",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5517354,
+        "lon": -122.2641006
+      },
+      "id": 138191064,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "mormon",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5517284,
+        "lon": -122.2631406
+      },
+      "id": 138191075,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Central Peninsula Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3729945,
+        "lon": -122.1528811
+      },
+      "id": 151298877,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "chapel",
+        "denomination": "roman_catholic",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.38087,
+        "lon": -122.1149151
+      },
+      "id": 151964727,
+      "tags": {
+        "addr:housenumber": "60",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Christian Science Reading Room",
+        "religion": "christian",
+        "source": "photograph"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4279808,
+        "lon": -122.205831
+      },
+      "id": 166739225,
+      "tags": {
+        "addr:housenumber": "2250",
+        "amenity": "place_of_worship",
+        "denomination": "catholic",
+        "ele": "53",
+        "gnis:feature_id": "1786245",
+        "name": "Saint Denis Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3809457,
+        "lon": -121.9988474
+      },
+      "id": 188361672,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1145",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "East Arques Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "disused:phone": "+1-408-749-9333",
+        "name": "Echo.Church",
+        "official_name": "Echo.Church Sunnyvale",
+        "old_name": "\uc0b0\ud638\uc138 \uc81c\uc77c \uad50\ud68c;First Korean Christian Church",
+        "old_name:en": "First Korean Christian Church",
+        "old_name:ko": "\uc0b0\ud638\uc138 \uc81c\uc77c \uad50\ud68c",
+        "old_official_name:en": "First Korean Christian Church of San Jose",
+        "operator": "Echo.Church",
+        "religion": "christian",
+        "website": "https://echo.church/sunnyvale/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3805749,
+        "lon": -122.0143456
+      },
+      "id": 205709832,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "740",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "East Arques Avenue",
+        "alt_name": "Iranian Church of Sunnyvale;Iranian Christian Church Sunnyvale Campus",
+        "amenity": "place_of_worship",
+        "building": "commercial",
+        "name": "Iranian Christian Church",
+        "religion": "christian",
+        "short_name": "ICC",
+        "website": "https://iranian.church/sunnyvale-campus/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3887424,
+        "lon": -122.0314396
+      },
+      "id": 206121435,
+      "tags": {
+        "addr:housenumber": "477",
+        "addr:street": "North Mathilda Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Trinity Church",
+        "phone": "+1-408-739-6659",
+        "religion": "christian",
+        "service_times": "Su 10:00",
+        "website": "https://www.svtrinity.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3880876,
+        "lon": -122.0674997
+      },
+      "id": 206130778,
+      "tags": {
+        "addr:housenumber": "120",
+        "addr:street": "Pioneer Way",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "building:levels": "1",
+        "denomination": "jehovahs_witness",
+        "name": "Kingdom Hall of Jehovah's Witnesses",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3862891,
+        "lon": -122.066188
+      },
+      "id": 206130787,
+      "tags": {
+        "addr:housenumber": "175",
+        "addr:street": "East Dana Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Mountain View Chinese Christian Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.396823,
+        "lon": -122.0936942
+      },
+      "id": 207144672,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Iglesia ni Cristo",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3854551,
+        "lon": -122.0625626
+      },
+      "id": 207348874,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3800729,
+        "lon": -122.0294276
+      },
+      "id": 220774689,
+      "tags": {
+        "addr:housenumber": "161",
+        "addr:street": "North Murphy Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "orthodox",
+        "ele": "26",
+        "gnis:feature_id": "1828510",
+        "name": "Saint Herman of Alaska Orthodox Church",
+        "religion": "christian",
+        "source": "bing",
+        "source:addr": "survey"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.371927,
+        "lon": -122.0566594
+      },
+      "id": 225140928,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "650",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "South Bernardo Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Amitasha Buddhist Society of USA",
+        "religion": "buddhist"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3773877,
+        "lon": -122.0429606
+      },
+      "id": 226144972,
+      "tags": {
+        "addr:housenumber": "231",
+        "addr:street": "Sunset Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "check_date": "2023-09-27",
+        "denomination": "episcopal",
+        "ele": "34",
+        "gnis:feature_id": "1828512",
+        "name": "Saint Thomas Episcopal Church",
+        "religion": "christian",
+        "source": "bing",
+        "source:addr": "survey",
+        "website": "https://www.stthomas-svale.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3526338,
+        "lon": -122.0396171
+      },
+      "id": 229315210,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "seventh_day_adventist",
+        "ele": "53",
+        "gnis:feature_id": "1830549",
+        "name": "Seventh Day Adventist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3662934,
+        "lon": -122.1096183
+      },
+      "id": 230037621,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "858",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "University Avenue",
+        "alt_name": "Union Presbyterian Church",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "presbyterian",
+        "ele": "73",
+        "gnis:feature_id": "2107769",
+        "name": "Los Altos Union Presbyterian Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3640646,
+        "lon": -122.1047785
+      },
+      "id": 230283640,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "episcopal",
+        "ele": "69",
+        "gnis:feature_id": "2107766",
+        "name": "Christ Episcopal Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4272019,
+        "lon": -122.1186783
+      },
+      "id": 230719030,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3373",
+        "addr:paloaltoca_id": "11623",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "church_of_christ",
+        "ele": "4",
+        "gnis:feature_id": "2107748",
+        "name": "Palo Alto Church of Christ",
+        "paloalto_ca:id": "1781",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4214997,
+        "lon": -122.1102758
+      },
+      "id": 230719411,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3865",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "mormon",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "official_name": "Palo Alto Baylands Ward",
+        "paloalto_ca:id": "1529",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.383288,
+        "lon": -122.0156635
+      },
+      "id": 231112098,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "pentecostal",
+        "ele": "17",
+        "gnis:feature_id": "1828517",
+        "name": "Sunnyvale New Life Center Pentecostal Church of God",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4443742,
+        "lon": -122.1331252
+      },
+      "id": 231228175,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1985",
+        "addr:street": "Louis Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "united_church_of_christ",
+        "ele": "5",
+        "gnis:feature_id": "1828443",
+        "name": "First Congregational Church",
+        "paloalto_ca:id": "14110",
+        "phone": "+1-650-856-6662",
+        "religion": "christian",
+        "service_times": "Su 10:00",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://www.fccpa.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4490701,
+        "lon": -122.1451624
+      },
+      "id": 231273196,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1095",
+        "addr:street": "Channing Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "ele": "9",
+        "gnis:feature_id": "1828428",
+        "name": "Saint Albert the Great Roman Catholic Church",
+        "paloalto_ca:id": "22948",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4121695,
+        "lon": -122.1133825
+      },
+      "id": 231482249,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4111",
+        "addr:street": "Alma Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "methodist",
+        "name": "Saint Andrew\u2019s United Methodist Church",
+        "paloalto_ca:id": "25542",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713",
+        "website": "http://standrewsumcpaloalto.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4112235,
+        "lon": -122.1118825
+      },
+      "id": 231482317,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4161",
+        "addr:street": "Alma Street",
+        "amenity": "place_of_worship",
+        "building": "synagogue",
+        "name": "Congregation Etz Chayim;\u05e7\u05d4\u05d9\u05dc\u05ea \u05e2\u05e5 \u05d7\u05d9\u05d9\u05dd",
+        "name:en": "Congregation Etz Chayim",
+        "name:he": "\u05e7\u05d4\u05d9\u05dc\u05ea \u05e2\u05e5 \u05d7\u05d9\u05d9\u05dd",
+        "paloalto_ca:id": "25551",
+        "religion": "jewish",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4204613,
+        "lon": -122.1022798
+      },
+      "id": 231482475,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "801",
+        "addr:postcode": "94303",
+        "addr:street": "San Antonio Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Central Chinese Christian Church",
+        "paloalto_ca:id": "28420",
+        "phone": "+1-650-320-9595",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713",
+        "website": "http://www.ccccpa.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.40986,
+        "lon": -122.109873
+      },
+      "id": 231482901,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4243",
+        "addr:street": "Alma Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "jehovahs_witness",
+        "gnis:feature_id": "2107747",
+        "name": "Kingdom Hall of Jehovah\u2019s Witnesses",
+        "paloalto_ca:id": "25411",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.426533,
+        "lon": -122.123569
+      },
+      "id": 231506859,
+      "tags": {
+        "addr:1:housenumber": "3233",
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3221",
+        "addr:street": "Cowper Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "name": "Our Lady of the Rosary",
+        "paloalto_ca:id": "4671",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4310979,
+        "lon": -122.1270772
+      },
+      "id": 231610693,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2890",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "ele": "5",
+        "gnis:feature_id": "2107745",
+        "name": "First Christian Church",
+        "paloalto_ca:id": "9945",
+        "phone": "+1-650-327-4188",
+        "religion": "christian",
+        "service_times": "Su 10:30",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://www.pafcc.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4266365,
+        "lon": -122.1272665
+      },
+      "id": 231610694,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3149",
+        "addr:street": "Waverley Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "ele": "7",
+        "gnis:feature_id": "2107746",
+        "name": "Grace Lutheran Church",
+        "paloalto_ca:id": "4497",
+        "religion": "christian",
+        "service_times": "Su 08:30,10:45",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://gracepa.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.431726,
+        "lon": -122.1299185
+      },
+      "id": 231611948,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "600",
+        "addr:street": "Colorado Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "episcopal",
+        "ele": "5",
+        "gnis:feature_id": "2107750",
+        "name": "Saint Marks Episcopal Church",
+        "paloalto_ca:id": "9801",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3757291,
+        "lon": -122.0280456
+      },
+      "id": 231749350,
+      "tags": {
+        "addr:housenumber": "305",
+        "addr:street": "East Washington Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "assemblies_of_god",
+        "ele": "30",
+        "gnis:feature_id": "1828498",
+        "name": "First Samoan Assembly of God Church",
+        "religion": "christian",
+        "source": "bing",
+        "source:addr": "survey"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4471389,
+        "lon": -122.1538182
+      },
+      "id": 231813695,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "600",
+        "addr:street": "Homer Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "ele": "14",
+        "gnis:feature_id": "1669702",
+        "name": "First Lutheran Church",
+        "paloalto_ca:id": "22318",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4327998,
+        "lon": -122.1399783
+      },
+      "id": 231853076,
+      "tags": {
+        "addr:1:housenumber": "311",
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "305",
+        "addr:street": "North California Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "ele": "8",
+        "image": "https://lh3.googleusercontent.com/p/AF1QipP7yeN9omETZNvBF7R0cbxOqel91Ff_xd1gF5Q=s1360-w1360-h1020-rw",
+        "name": "Grace Presbyterian Church",
+        "paloalto_ca:id": "12314",
+        "religion": "christian",
+        "service_times": "Su 08:30,10:30,16:00",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://gracepres.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4267534,
+        "lon": -122.1475639
+      },
+      "id": 232276152,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2171",
+        "addr:street": "El Camino Real",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "check_date": "2023-12-30",
+        "ele": "12",
+        "gnis:feature_id": "1669662",
+        "name": "Ananda Church of Self-Realization",
+        "paloalto_ca:id": "7632",
+        "religion": "yogic",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4254124,
+        "lon": -122.1421129
+      },
+      "id": 232276819,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "398",
+        "addr:street": "Sheridan Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "10",
+        "gnis:feature_id": "1669725",
+        "name": "Jerusalem Baptist Church",
+        "paloalto_ca:id": "6096",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4264168,
+        "lon": -122.1466674
+      },
+      "id": 232276847,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "463",
+        "addr:street": "College Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "check_date": "2023-12-30",
+        "denomination": "methodist",
+        "ele": "12",
+        "gnis:feature_id": "1669807",
+        "name": "Wesley United Methodist Church",
+        "paloalto_ca:id": "7849",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3939464,
+        "lon": -122.1323573
+      },
+      "id": 232376397,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4243",
+        "addr:street": "Manuela Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "methodist",
+        "name": "Aldersgate Methodist Church",
+        "paloalto_ca:id": "21441",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4015289,
+        "lon": -122.1290098
+      },
+      "id": 232376958,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "687",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "Arastradero Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Palo Alto Christian Reformed Church",
+        "paloalto_ca:id": "21141",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://www.pacrc.org"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3926582,
+        "lon": -122.1454039
+      },
+      "id": 232377990,
+      "tags": {
+        "addr:city": "Los Altos Hills",
+        "addr:housenumber": "26790",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Arastradero Road",
+        "alt_name": "Temple Beth Am",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "44",
+        "gnis:feature_id": "1828431",
+        "name": "Congregation Beth Am",
+        "paloalto_ca:id": "26247",
+        "religion": "jewish",
+        "source": "City of Palo Alto CA 0713",
+        "wikidata": "Q5160600"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4242385,
+        "lon": -122.1518355
+      },
+      "id": 232668059,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "865",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "Stanford Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "latter_day_saints",
+        "ele": "15",
+        "gnis:feature_id": "1669680",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "official_name": "The Church of Jesus Christ of Latter-day Saints \u2013 Menlo Park California Stake",
+        "operator": "Menlo Park California Stake",
+        "paloalto_ca:id": "7390",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.418672,
+        "lon": -122.156096
+      },
+      "id": 232668063,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1611",
+        "addr:street": "Stanford Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "ele": "23",
+        "gnis:feature_id": "1669802",
+        "name": "University Lutheran Church",
+        "paloalto_ca:id": "8243",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.483659,
+        "lon": -122.2254863
+      },
+      "id": 240211427,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "1204",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "4",
+        "gnis:feature_id": "2087623",
+        "name": "Central Bay Community Baptist Church",
+        "redwood_city_ca:addr_id": "16748",
+        "redwood_city_ca:bld_gid": "32958",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4821062,
+        "lon": -122.224554
+      },
+      "id": 240211536,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "320",
+        "addr:street": "Heller Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "redwood_city_ca:addr_id": "16880",
+        "redwood_city_ca:bld_gid": "8972",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4838344,
+        "lon": -122.2242962
+      },
+      "id": 240212003,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "1307",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "4",
+        "gnis:feature_id": "2087633",
+        "name": "Peninsula Christian Center",
+        "redwood_city_ca:addr_id": "20243",
+        "redwood_city_ca:bld_gid": "7833",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4857812,
+        "lon": -122.2383246
+      },
+      "id": 240422770,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2915",
+        "addr:street": "Broadway",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "methodist",
+        "ele": "7",
+        "gnis:feature_id": "2087626",
+        "name": "First United Methodist Church",
+        "redwood_city_ca:addr_id": "1141",
+        "redwood_city_ca:bld_gid": "31742",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4810831,
+        "lon": -122.2329055
+      },
+      "id": 240425246,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "525",
+        "addr:street": "Clinton Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "email": "sf@happy-science.org",
+        "name": "Happy Science Redwood City",
+        "phone": "+1 650 363 2777",
+        "redwood_city_ca:addr_id": "9388",
+        "redwood_city_ca:bld_gid": "12563",
+        "religion": "happy_science",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4765637,
+        "lon": -122.2363682
+      },
+      "id": 240425731,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "631",
+        "addr:street": "Iris Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "jehovahs_witness",
+        "redwood_city_ca:addr_id": "18547",
+        "redwood_city_ca:bld_gid": "16294",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4629427,
+        "lon": -122.2503355
+      },
+      "id": 240427366,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "3560",
+        "addr:street": "Farm Hill Boulevard",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "65",
+        "gnis:feature_id": "1786276",
+        "layer": "1",
+        "name": "Peninsula Covenant Church",
+        "redwood_city_ca:addr_id": "11441",
+        "redwood_city_ca:bld_gid": "24686",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013",
+        "website": "https://wearepcc.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4789042,
+        "lon": -122.2598021
+      },
+      "id": 240427371,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "1475",
+        "addr:postcode": "94062",
+        "addr:street": "Edgewood Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "mormon",
+        "ele": "35",
+        "gnis:feature_id": "1786167",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "phone": "+1-650-367-1820",
+        "redwood_city_ca:bld_gid": "12782",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4653495,
+        "lon": -122.2423532
+      },
+      "id": 240427501,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2225",
+        "addr:street": "Euclid Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "27",
+        "gnis:feature_id": "2087625",
+        "name": "Grace Bible Church",
+        "redwood_city_ca:addr_id": "7448",
+        "redwood_city_ca:bld_gid": "21709",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4808898,
+        "lon": -122.2380741
+      },
+      "id": 240427511,
+      "tags": {
+        "addr:city": "Redwood City",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "ele": "7",
+        "gnis:feature_id": "2087632",
+        "name": "Our Lady of Mount Carmel Church",
+        "redwood_city_ca:bld_gid": "11452",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4642098,
+        "lon": -122.2422909
+      },
+      "id": 240427562,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2323",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Euclid Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Redwood Baptist Church",
+        "redwood_city_ca:addr_id": "823",
+        "redwood_city_ca:bld_gid": "25729",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013",
+        "website": "https://www.weareredwood.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4609201,
+        "lon": -122.2269885
+      },
+      "id": 240583620,
+      "tags": {
+        "addr:city": "Redwood City",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "ele": "16",
+        "gnis:feature_id": "2087630",
+        "name": "Lutheran Church of the Messiah",
+        "redwood_city_ca:bld_gid": "28854",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4614814,
+        "lon": -122.2275679
+      },
+      "id": 240583633,
+      "tags": {
+        "addr:city": "Redwood City",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "ele": "16",
+        "gnis:feature_id": "2087636",
+        "name": "Saint Pius Catholic Church",
+        "redwood_city_ca:bld_gid": "28845",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.449545,
+        "lon": -122.2319964
+      },
+      "id": 240583645,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2000",
+        "addr:street": "Woodside Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "methodist",
+        "ele": "31",
+        "gnis:feature_id": "2087640",
+        "name": "Woodside Road Methodist Church",
+        "redwood_city_ca:addr_id": "5468",
+        "redwood_city_ca:bld_gid": "31284",
+        "religion": "christian",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3590228,
+        "lon": -122.0589611
+      },
+      "id": 255827299,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1112",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "South Bernardo Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "united_church_of_christ",
+        "ele": "58",
+        "gnis:feature_id": "1830528",
+        "name": "Congregational Church of Sunnyvale",
+        "religion": "christian",
+        "source": "bing;survey",
+        "website": "https://uccsunnyvale.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3743559,
+        "lon": -122.0862005
+      },
+      "id": 256334003,
+      "tags": {
+        "addr:housenumber": "1667",
+        "addr:street": "Miramonte Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "ele": "43",
+        "gnis:feature_id": "1830405",
+        "name": "First Presbyterian Church of Mountain View",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3888097,
+        "lon": -122.0955483
+      },
+      "id": 257509177,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1075",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "North El Monte Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "name": "Saint Paul Lutheran Church",
+        "official_name": "Saint Paul Evangelical Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3884346,
+        "lon": -122.0952076
+      },
+      "id": 257510781,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "ele": "33",
+        "gnis:feature_id": "1828565",
+        "name": "Saint Pauls Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3892014,
+        "lon": -122.0787325
+      },
+      "id": 257622442,
+      "tags": {
+        "addr:housenumber": "596",
+        "addr:state": "CA",
+        "addr:street": "Mercy Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "scientist",
+        "ele": "28",
+        "gnis:feature_id": "1828627",
+        "name": "Peninsula Church in Christ",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.39825,
+        "lon": -122.0928526
+      },
+      "id": 257683936,
+      "tags": {
+        "FIXME": "It's unclear whether The Rock church still meets here, or if it's now purely a youth centre.",
+        "addr:housenumber": "263",
+        "addr:street": "Escuela Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:levels": "1",
+        "denomination": "pentecostal",
+        "ele": "22",
+        "gnis:feature_id": "1828572",
+        "name": "The Rock United Pentecostal Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3486583,
+        "lon": -122.0420664
+      },
+      "id": 259408149,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "725",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Cascade Drive",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "roman_catholic",
+        "ele": "55",
+        "gnis:feature_id": "1830526",
+        "name": "Church of the Resurrection",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:wikidata": "Q875815",
+        "religion": "christian",
+        "website": "https://www.resurrection-church.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3515865,
+        "lon": -122.0426018
+      },
+      "id": 259408153,
+      "tags": {
+        "addr:housenumber": "728",
+        "addr:street": "West Fremont Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "name": "Sunnyvale Presbyterian Church",
+        "religion": "christian",
+        "website": "https://www.svpc.us/index.php"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3507592,
+        "lon": -122.0482282
+      },
+      "id": 259443257,
+      "tags": {
+        "addr:housenumber": "1350",
+        "addr:street": "Warner Avenue",
+        "amenity": "place_of_worship",
+        "building": "house",
+        "name": "Fountain of Joy Church",
+        "phone": "+1 408 774 0700",
+        "religion": "christian",
+        "source": "bing;survey",
+        "website": "http://www.fojpc.org"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4735784,
+        "lon": -122.2061701
+      },
+      "id": 259443478,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "10",
+        "gnis:feature_id": "2087628",
+        "name": "Inglesia Ni Cristo",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4351838,
+        "lon": -122.1203021
+      },
+      "id": 260071538,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3070",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Louis Road",
+        "alt_name": "Chabad Palo Alto",
+        "amenity": "place_of_worship",
+        "building": "no",
+        "check_date": "2025-11-26",
+        "name": "Chabad Center",
+        "name:en": "Chabad Center",
+        "name:he": "\u05d1\u05d9\u05ea \u05d7\u05d1\"\u05d3",
+        "official_name": "Chabad of Greater South Bay",
+        "operator": "Chabad of Greater South Bay",
+        "religion": "jewish",
+        "source": "http://www.chabadpaloalto.com/",
+        "strapline": "A Jewish Educational Institute"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3452705,
+        "lon": -122.0556361
+      },
+      "id": 263499502,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1025",
+        "addr:postcode": "94087",
+        "addr:street": "The Dalles Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "lutheran",
+        "ele": "68",
+        "gnis:feature_id": "1830504",
+        "name": "Saint Luke Lutheran Church",
+        "phone": "+1 408 736 9216",
+        "religion": "christian",
+        "website": "http://www.st-luke-church.org/index.php"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3947875,
+        "lon": -122.0956178
+      },
+      "id": 264858644,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "586",
+        "addr:postcode": "30188",
+        "addr:street": "Escuela Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Iglesia de Dios Maranatha",
+        "phone": "94040",
+        "religion": "christian",
+        "website": "http://www.iglesiadediosmaranatha.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4715914,
+        "lon": -122.1439259
+      },
+      "id": 272889759,
+      "tags": {
+        "addr:housenumber": "1425",
+        "addr:street": "Bay Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "ele": "7",
+        "gnis:feature_id": "2087619",
+        "name": "Saint Francis of Assisi Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3471878,
+        "lon": -122.0786457
+      },
+      "id": 282741483,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1860",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "catholic",
+        "ele": "71",
+        "gnis:feature_id": "2107771",
+        "name": "Saint Simon Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3837983,
+        "lon": -122.0268956
+      },
+      "id": 293130334,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "125",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "East Arques Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "ele": "21",
+        "gnis:feature_id": "1828511",
+        "name": "Saint Mark Lutheran Church",
+        "official_name": "Saint Mark Lutheran Church of Sunnyvale",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3918835,
+        "lon": -122.0003412
+      },
+      "id": 300339336,
+      "tags": {
+        "addr:housenumber": "1028",
+        "addr:street": "East Ahwanee Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "9",
+        "gnis:feature_id": "1828514;1835350",
+        "name": "Samoa Congregational Christian Church of Sunnyvale",
+        "religion": "christian",
+        "source": "photograph"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3967039,
+        "lon": -122.0498291
+      },
+      "id": 301707054,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "815",
+        "addr:street": "Maude Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:levels": "1",
+        "name": "Mountain View Korean Seventh-Day Adventist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5408629,
+        "lon": -122.2722313
+      },
+      "id": 302407904,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "ele": "2",
+        "gnis:feature_id": "1786010",
+        "name": "Peninsula Sinai Congregation",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5451354,
+        "lon": -122.2724389
+      },
+      "id": 302408059,
+      "tags": {
+        "amenity": "place_of_worship"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4722617,
+        "lon": -122.1520301
+      },
+      "id": 304769176,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "Church of God in Christ",
+        "name": "Calvary Temple",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4722912,
+        "lon": -122.1510201
+      },
+      "id": 304771353,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "church_of_christ",
+        "name": "Church of Christ",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4707223,
+        "lon": -122.1543598
+      },
+      "id": 304771356,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "assemblies_of_god",
+        "name": "Tongan Christian Assembly of God",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4702348,
+        "lon": -122.1526287
+      },
+      "id": 304771359,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "name": "Unity Baptist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4689109,
+        "lon": -122.1366491
+      },
+      "id": 304930383,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "835",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Runnymede Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "baptist",
+        "name": "Faith Baptist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4698863,
+        "lon": -122.1362258
+      },
+      "id": 304930732,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "840",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Weeks Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "baptist",
+        "name": "Open Bible Baptist Church",
+        "phone": "+1-650-323-0463",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4611447,
+        "lon": -122.1297876
+      },
+      "id": 304931089,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "2004",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Pulgas Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "Church of the Living God CWFF",
+        "name": "Church of the Living God Temple #266",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4607186,
+        "lon": -122.1297748
+      },
+      "id": 304931201,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "1108",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "O'Connor Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "church_of_god_in_christ",
+        "name": "Open Door Church of God in Christ",
+        "phone": "+1-650-325-5581",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.460273,
+        "lon": -122.1303475
+      },
+      "id": 304931272,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "1981",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Pulgas Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "baptist",
+        "name": "Mount Olive Missionary Baptist Church",
+        "phone": "+1-650-325-3097",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4631123,
+        "lon": -122.1374401
+      },
+      "id": 304931337,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "763",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Donohoe Street",
+        "amenity": "place_of_worship",
+        "building": "temple",
+        "name": "Ch\u00f9a Gi\u00e1c Minh",
+        "phone": "+1-650-325-7353",
+        "religion": "buddhist",
+        "source": "Bing",
+        "website": "https://giacminhtemple.wordpress.com"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.462682,
+        "lon": -122.1383042
+      },
+      "id": 304931339,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "721",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Donohoe Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Asemblea Apostolica Del F\u00e9 en Cristo Jesus",
+        "religion": "christian",
+        "website": "https://epachurch.com"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3872274,
+        "lon": -122.0134804
+      },
+      "id": 308144289,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "575",
+        "addr:postcode": "94085",
+        "addr:state": "CA",
+        "addr:street": "North Britton Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "assemblies_of_god",
+        "name": "\uc21c\ubcf5\uc74c\uc0b0\ud638\uc138\uad50\ud68c",
+        "name:en": "Full Gospel Assembly of God Church",
+        "name:ko": "\uc21c\ubcf5\uc74c\uc0b0\ud638\uc138\uad50\ud68c",
+        "official_name:en": "Full Gospel Korean Assemblies of God",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3868969,
+        "lon": -122.020212
+      },
+      "id": 309425067,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "commercial",
+        "building:levels": "2",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3971701,
+        "lon": -122.0154265
+      },
+      "id": 317572819,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "name": "Holy Korean Martyrs Catholic Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3973954,
+        "lon": -122.0168981
+      },
+      "id": 317572821,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "521",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "East Weddell Drive",
+        "amenity": "place_of_worship",
+        "building": "commercial",
+        "denomination": "assemblies_of_god",
+        "name": "Sunnyvale International Church",
+        "official_name": "Sunnyvale International Church of the Assemblies of God",
+        "old_name": "New Hope International",
+        "religion": "christian",
+        "website": "http://www.sunnyvaleic.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3972497,
+        "lon": -122.0161246
+      },
+      "id": 317572824,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "531",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "East Weddell Drive",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "First Morning Light Chinese Christian Church",
+        "phone": "+1-408-745-0101",
+        "religion": "christian",
+        "website": "http://www.fmlccc.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3353743,
+        "lon": -122.0420721
+      },
+      "id": 377379101,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:levels": "2",
+        "height": "8.5",
+        "name": "Worship Center",
+        "religion": "christian",
+        "service_times": "9:00, 10:45"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3532609,
+        "lon": -122.1052835
+      },
+      "id": 380788417,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "380",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Magdalena Avenue",
+        "alt_name": "Orthodox Church of the Redeemer",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "antiochian_orthodox",
+        "denomination:wikidata": "Q323301",
+        "name": "Antiochian Orthodox Church of the Redeemer",
+        "religion": "christian",
+        "website": "https://www.orthodoxredeemer.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3944021,
+        "lon": -122.1114435
+      },
+      "id": 380878304,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "190",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Jordan Avenue",
+        "alt_name": "Jordan Building",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "latter-day_saints",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "official_name": "The Church of Jesus Christ of Latter-day Saints \u2013 Jordan Building",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3742545,
+        "lon": -122.1166638
+      },
+      "id": 380881408,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "473",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Lincoln Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Saint Nicholas Church",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:wikidata": "Q875815",
+        "phone": "+1-650-948-2158",
+        "religion": "christian",
+        "website": "https://stnicholasandstwilliam.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3951443,
+        "lon": -122.0978631
+      },
+      "id": 381069930,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:country": "US",
+        "addr:housenumber": "1965",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Latham Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "hare_krishna",
+        "name": "ISKCON of Silicon Valley",
+        "religion": "hindu",
+        "source": "local knowledge; bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3571278,
+        "lon": -122.0695877
+      },
+      "id": 381120940,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:levels": "1",
+        "denomination": "evangelical_covenant",
+        "name": "Foothill Covenant Church",
+        "religion": "christian",
+        "website": "https://foothillcov.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3595478,
+        "lon": -122.0997099
+      },
+      "id": 381291269,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "625",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Magdalena Avenue",
+        "alt_name": "Los Altos Christian Church",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "baptist",
+        "name": "Bridges Community Church",
+        "official_name": "First Baptist Church of Los Altos",
+        "religion": "christian",
+        "website": "https://www.connectbcc.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.349437,
+        "lon": -122.086293
+      },
+      "id": 381300848,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "340",
+        "addr:postcode": "94040",
+        "addr:state": "CA",
+        "addr:street": "Lundy Lane",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "building:type": "Buddist Temple",
+        "name": "The Patel Temple",
+        "religion": "buddhist"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3511368,
+        "lon": -122.0774137
+      },
+      "id": 381510239,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1347",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Richardson Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "southern_baptist",
+        "ele": "66",
+        "gnis:feature_id": "2107767",
+        "name": "Foothill Baptist Church",
+        "official_name": "Foothill Baptist Church of Los Altos",
+        "religion": "christian",
+        "short_name": "FBCLA",
+        "website": "https://foothill-baptist.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3746003,
+        "lon": -122.1077381
+      },
+      "id": 381589894,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "460",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "South El Monte Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "ele": "60",
+        "gnis:feature_id": "2107768",
+        "name": "Los Altos Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3590594,
+        "lon": -122.0785098
+      },
+      "id": 382264289,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1300",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "latter-day_saints",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3756179,
+        "lon": -122.1178193
+      },
+      "id": 382340425,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "401",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "University Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "christ_scientist",
+        "email": "info@christiansciencelosaltos.org",
+        "name": "First Church of Christ, Scientist, Los Altos",
+        "phone": "+1-650-948-3602",
+        "religion": "christian",
+        "website": "https://christiansciencelosaltos.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4785551,
+        "lon": -122.2043865
+      },
+      "id": 382534832,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "jehovahs_witness",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4524832,
+        "lon": -122.1866414
+      },
+      "id": 384087283,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "1220",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Crane Street",
+        "amenity": "place_of_worship",
+        "architect": "Joseph Coleman Hart",
+        "building": "yes",
+        "building:levels": "1",
+        "denomination": "orthodox",
+        "description": "This chapel, formerly located on Pine Street, where it served as the Holy Trinity Episcopal Church and later the church of the Stanford family. In 1957 it was gifted to the Russian Orthodox group and moved to this site.",
+        "ele": "24",
+        "email": "priest@tserkov.org",
+        "gnis:feature_id": "1786243",
+        "name": "Nativity of the Holy Virgin Orthodox Church",
+        "phone": "+1-413-433-1399",
+        "religion": "christian",
+        "service_times": "Su 10:00",
+        "source": "Menlo Park Historical Assn",
+        "start_date": "1886",
+        "website": "https://www.tserkov.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3493651,
+        "lon": -122.0773405
+      },
+      "id": 384942116,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "evangelical_lutheran",
+        "name": "Immanuel Lutheran Church",
+        "religion": "christian",
+        "website": "https://www.ilclosaltos.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3678257,
+        "lon": -122.0245475
+      },
+      "id": 385958685,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:country": "US",
+        "addr:full": "535 Old San Francisco Road",
+        "addr:housenumber": "535",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "Old San Francisco Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "united_methodist",
+        "ele": "33",
+        "gnis:feature_id": "1830534",
+        "name": "First United Methodist Church",
+        "official_name": "First United Methodist Church of Sunnyvale",
+        "religion": "christian",
+        "website": "https://www.sunnyvaleumc.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5073337,
+        "lon": -122.2679075
+      },
+      "id": 385967394,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "ele": "36",
+        "gnis:feature_id": "1785996",
+        "name": "Holy Trinity Lutheran Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4906732,
+        "lon": -122.2656554
+      },
+      "id": 386458667,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "name": "Trinity Presbyterian Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5608958,
+        "lon": -122.2486794
+      },
+      "id": 387159788,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Bayside Community Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4129413,
+        "lon": -122.0904368
+      },
+      "id": 389266246,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1972",
+        "addr:postcode": "94043",
+        "addr:street": "Rock Street",
+        "amenity": "place_of_worship",
+        "denomination": "zen",
+        "name": "Kannon Do Zen Meditation Center",
+        "phone": "+1-650-903-1935",
+        "religion": "buddhist",
+        "website": "https://www.kannondo.org/",
+        "wikipedia": "en:Kannon Do Zen Meditation Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4038829,
+        "lon": -122.0130094
+      },
+      "id": 390108834,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "425",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "West Tasman Drive",
+        "amenity": "place_of_worship",
+        "building": "commercial",
+        "denomination": "presbyterian",
+        "name": "\ub300\uc131 \uc7a5\ub85c \uad50\ud68c;Daesung Presbyterian Church",
+        "name:en": "Daesung Presbyterian Church",
+        "name:ko": "\ub300\uc131 \uc7a5\ub85c \uad50\ud68c",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.39523,
+        "lon": -122.0055057
+      },
+      "id": 391583796,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "709",
+        "addr:postcode": "94089",
+        "addr:state": "CA",
+        "addr:street": "Lakewood Drive",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "baptist",
+        "name": "Silicon Valley Reformed Baptist Church",
+        "religion": "christian",
+        "website": "https://svrbc.org"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3421546,
+        "lon": -122.0318226
+      },
+      "id": 391606605,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1575",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Albatross Drive",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "christ_scientist",
+        "name": "First Church of Christ, Scientist",
+        "religion": "christian",
+        "website": "https://www.christiansciencesunnyvale.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5166616,
+        "lon": -122.2956139
+      },
+      "id": 391626644,
+      "tags": {
+        "addr:city": "Belmont",
+        "addr:country": "US",
+        "addr:housenumber": "751",
+        "addr:postcode": "94002",
+        "addr:state": "CA",
+        "addr:street": "Alameda de las Pulgas",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Congregational Church of Belmont",
+        "phone": "+1-650-593-4547",
+        "religion": "christian",
+        "website": "https://www.ccbelmont.org/",
+        "wheelchair": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3701958,
+        "lon": -122.0583802
+      },
+      "id": 391633476,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "1228",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "Brookfield Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "baptist",
+        "ele": "48",
+        "gnis:feature_id": "1830508",
+        "name": "Unity Missionary Baptist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5181855,
+        "lon": -122.2850948
+      },
+      "id": 391681815,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5120935,
+        "lon": -122.3168031
+      },
+      "id": 392019348,
+      "tags": {
+        "addr:city": "Belmont",
+        "addr:country": "US",
+        "addr:housenumber": "2710",
+        "addr:postcode": "94002",
+        "addr:state": "CA",
+        "addr:street": "Ralston Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "protestant",
+        "name": "Fellowship Bible Church",
+        "phone": "+1-650-591-1322",
+        "religion": "christian",
+        "service_times": "Su 08:15-09:45,11:00-12:30",
+        "website": "https://www.fbc-belmont.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4066414,
+        "lon": -122.0910115
+      },
+      "id": 392348133,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "seventh_day_adventist",
+        "ele": "13",
+        "gnis:feature_id": "1828556",
+        "name": "Mountain View Spanish Seventh Day Adventist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3952636,
+        "lon": -121.9892445
+      },
+      "id": 392412218,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "methodist",
+        "name": "Valley Faith United Methodist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3679449,
+        "lon": -122.0254183
+      },
+      "id": 395848491,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "593",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "Central Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Saint Martin Catholic Community",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:wikidata": "Q875815",
+        "religion": "christian",
+        "website": "https://smsdsj.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4628092,
+        "lon": -122.1474477
+      },
+      "id": 396036275,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "ele": "9",
+        "gnis:feature_id": "2087621",
+        "name": "Saint Mark's Missionary Baptist Church",
+        "religion": "christian",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4247034,
+        "lon": -122.1147548
+      },
+      "id": 396799286,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "701",
+        "addr:postcode": "94303",
+        "addr:street": "East Meadow Drive",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Cornerstone Community Church",
+        "paloalto_ca:id": "1892",
+        "phone": "+1-650-701-7012",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713",
+        "website": "https://www.cccpaloalto.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4260238,
+        "lon": -122.116821
+      },
+      "id": 396799289,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3505",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "baptist",
+        "name": "Peninsula Bible Church",
+        "paloalto_ca:id": "1696",
+        "religion": "christian",
+        "short_name": "PBC",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.425238,
+        "lon": -122.1158605
+      },
+      "id": 396800155,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3549",
+        "addr:postcode": "94306",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "african_methodist_episcopal_zion",
+        "name": "University African Methodist Episcopal Zion Church",
+        "paloalto_ca:id": "1889",
+        "phone": "+1-650-272-6742",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713",
+        "website": "http://www.universityamez.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4052086,
+        "lon": -122.0955395
+      },
+      "id": 397898985,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "195",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "North Rengstorff Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "seventh_day_adventist",
+        "gnis:feature_id": "1828554",
+        "name": "Mountain View Japanese Seventh Day Adventist Church",
+        "religion": "christian",
+        "website": "https://www.mvjsda.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4015657,
+        "lon": -122.0912118
+      },
+      "id": 404849955,
+      "tags": {
+        "addr:housenumber": "1904",
+        "addr:street": "Silverwood Avenue",
+        "amenity": "place_of_worship",
+        "denomination": "seventh_day_adventist",
+        "name": "South Bay Chinese Seventh-day Adventist Church",
+        "phone": "+1-650-940-1062",
+        "religion": "christian",
+        "source:phone": "http://www.sbcsda.com/",
+        "website": "http://www.sbcsda.com/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.407393,
+        "lon": -122.0888307
+      },
+      "id": 415691722,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "1912",
+        "addr:postcode": "94043",
+        "addr:state": "CA",
+        "addr:street": "San Luis Avenue",
+        "amenity": "place_of_worship",
+        "ele": "12",
+        "gnis:feature_id": "1828540",
+        "name": "New Life Pentecostal Church of God",
+        "religion": "christian",
+        "website": "http://www.newlifepcg.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4248685,
+        "lon": -122.1150729
+      },
+      "id": 435769100,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3585",
+        "addr:street": "Middlefield Road",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "nondenominational",
+        "name": "The Father's House",
+        "paloalto_ca:id": "1860",
+        "religion": "christian",
+        "source": "City of Palo Alto CA 0713"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3654344,
+        "lon": -122.1352989
+      },
+      "id": 469845141,
+      "tags": {
+        "addr:city": "Los Altos Hills",
+        "addr:housenumber": "26140",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Duval Way",
+        "amenity": "place_of_worship",
+        "building": "school",
+        "denomination": "anglican",
+        "name": "St Lukes Chapel in the Hills",
+        "phone": "+1-650-941-6524",
+        "religion": "christian",
+        "website": "https://stlukeschapel.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4303709,
+        "lon": -122.0993786
+      },
+      "id": 555568639,
+      "tags": {
+        "addr:housenumber": "1101",
+        "addr:street": "San Antonio Road",
+        "amenity": "place_of_worship",
+        "name": "Lord's Grace Christian Church",
+        "phone": "+1-650-623-0917",
+        "religion": "christian",
+        "service_times": "Su 09:30,11:00",
+        "website": "https://www.lordsgrace.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3899304,
+        "lon": -122.0803842
+      },
+      "id": 690946430,
+      "tags": {
+        "addr:housenumber": "748",
+        "addr:street": "Mercy Street",
+        "amenity": "place_of_worship",
+        "denomination": "united_methodist",
+        "landuse": "religious",
+        "name": "Trinity United Methodist Church",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4101571,
+        "lon": -122.0760428
+      },
+      "id": 727177340,
+      "tags": {
+        "addr:housenumber": "1080",
+        "addr:street": "Linda Vista Avenue",
+        "amenity": "place_of_worship",
+        "name": "Church of Scientology of Silicon Valley",
+        "religion": "scientologist",
+        "website": "https://www.scientology-siliconvalley.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3807037,
+        "lon": -122.0500239
+      },
+      "id": 737328396,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:full": "195 Leota Avenue, Sunnyvale, CA, USA",
+        "addr:housenumber": "195",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "Leota Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Saint Cyprian Church",
+        "operator": "Diocese of San Jos\u00e9",
+        "operator:wikidata": "Q875815",
+        "phone": "+1-408-739-8506",
+        "religion": "christian",
+        "website": "https://www.saintcyprian.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.426925,
+        "lon": -122.1705147
+      },
+      "id": 836474103,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building:part": "church",
+        "ele": "22",
+        "gnis:feature_id": "1669746",
+        "loc_name": "MemChu",
+        "name": "Memorial Church",
+        "wikidata": "Q1547699",
+        "wikipedia": "en:Stanford Memorial Church"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3964714,
+        "lon": -122.1327922
+      },
+      "id": 878965275,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "4175",
+        "addr:postcode": "94306",
+        "addr:state": "CA",
+        "addr:street": "Manuela Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Congregation Kol Emeth",
+        "religion": "jewish"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5325515,
+        "lon": -122.0337926
+      },
+      "id": 1150716153,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "jehovahs_witness",
+        "religion": "christian"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4588986,
+        "lon": -122.1798988
+      },
+      "id": 1721566,
+      "tags": {
+        "addr:housenumber": "215",
+        "addr:street": "Oak Grove Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "description": "Mrs DE O'Keefe conveyed 12.25 acres of land along Oak Grove to the Dominican religious order on May 26 1927.",
+        "ele": "19",
+        "gnis:feature_id": "1786221",
+        "name": "Corpus Christi Monastery",
+        "religion": "christian",
+        "start_date": "1927",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4468651,
+        "lon": -122.1592249
+      },
+      "id": 1772769,
+      "tags": {
+        "addr:housenumber": "425",
+        "addr:street": "Hamilton Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "episcopal",
+        "ele": "16",
+        "gnis:feature_id": "1669661",
+        "name": "All Saints Episcopal Church",
+        "religion": "christian",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.423262,
+        "lon": -122.115121
+      },
+      "id": 3106958,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "670",
+        "addr:postcode": "94306",
+        "addr:street": "East Meadow Drive",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "gnis:feature_id": "2107744",
+        "name": "Covenant Presbyterian Church",
+        "paloalto_ca:id": "1896",
+        "phone": "+1-650-494-1760",
+        "religion": "christian",
+        "type": "multipolygon",
+        "website": "https://www.covenantpresbyterian.net/"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4430143,
+        "lon": -122.1514647
+      },
+      "id": 3111014,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1140",
+        "addr:street": "Cowper Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "presbyterian",
+        "ele": "12",
+        "gnis:feature_id": "1669703",
+        "name": "First Presbyterian Church",
+        "paloalto_ca:id": "15951",
+        "religion": "christian",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4854151,
+        "lon": -122.2389678
+      },
+      "id": 3243461,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "178",
+        "addr:street": "Clinton Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "episcopal",
+        "gnis:feature_id": "2087635",
+        "name": "Saint Peter's Episcopal Church",
+        "redwood_city_ca:addr_id": "5669",
+        "redwood_city_ca:bldg_id": "32688",
+        "religion": "christian",
+        "source": "Redwood City, CA 1013",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.3528809,
+        "lon": -122.0443535
+      },
+      "id": 3387103,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "771",
+        "addr:postcode": "94087",
+        "addr:state": "CA",
+        "addr:street": "West Fremont Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "latter-day_saints",
+        "ele": "54",
+        "gnis:feature_id": "1830521",
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "religion": "christian",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.3801029,
+        "lon": -122.095261
+      },
+      "id": 4020503,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Seventh Day Adventist",
+        "religion": "christian",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4646152,
+        "lon": -122.1329533
+      },
+      "id": 4117621,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "994",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Beech Street",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "seventh_day_adventist",
+        "email": "admin@epasda.org",
+        "name": "East Palo Alto Seventh Day Adventist Church",
+        "phone": "+1-650-322-5008",
+        "religion": "christian",
+        "type": "multipolygon",
+        "website": "https://epasda.org"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.3746707,
+        "lon": -122.1169755
+      },
+      "id": 5687624,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "461",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "Orange Avenue",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "united_church_of_christ",
+        "email": "info@foothills-church.org",
+        "name": "Foothills Congregational Church",
+        "phone": "+1-650-282-7718",
+        "religion": "christian",
+        "type": "multipolygon",
+        "website": "https://www.foothills-church.org/"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.442814,
+        "lon": -122.1490297
+      },
+      "id": 10011906,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "541",
+        "addr:postcode": "94301",
+        "addr:state": "CA",
+        "addr:street": "Melville Avenue",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "anglican",
+        "name": "Saint Ann",
+        "religion": "christian",
+        "source": "http://saintannchapel.org/about-us/we-are-an-apostolic-church/",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    },
+    {
+      "center": {
+        "lat": 37.4330852,
+        "lon": -122.1999153
+      },
+      "id": 10383457,
+      "tags": {
+        "addr:housenumber": "1095",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "ele": "36",
+        "gnis:feature_id": "1786216",
+        "name": "Bethany Lutheran Church",
+        "religion": "christian",
+        "type": "multipolygon"
+      },
+      "type": "relation"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:16:58Z"
+  },
+  "version": 0.6
+}

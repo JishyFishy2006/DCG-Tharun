@@ -1,0 +1,1105 @@
+{
+  "elements": [
+    {
+      "id": 368169016,
+      "lat": 37.5345784,
+      "lon": -122.030384,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "disused": "yes",
+        "ele": "8",
+        "gnis:feature_id": "1692895",
+        "name": "Newark Branch Alameda County Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368169991,
+      "lat": 37.4723381,
+      "lon": -122.1398877,
+      "tags": {
+        "addr:city": "East Palo Alto",
+        "addr:housenumber": "2415",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "University Avenue",
+        "amenity": "library",
+        "ele": "7",
+        "email": "eastpaloalto@smcl.org",
+        "gnis:feature_id": "1786222",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "East Palo Alto Library",
+        "level": "1",
+        "name": "East Palo Alto Library",
+        "opening_hours": "Mo-Th 10:00-20:00; Fr-Su 10:00-17:00",
+        "operator": "County of San Mateo",
+        "phone": "+1 833-937-7625",
+        "source": "USGS Geonames",
+        "website": "https://smcl.org/locations/1E/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368169993,
+      "lat": 37.4291056,
+      "lon": -122.2580225,
+      "tags": {
+        "addr:housenumber": "3140",
+        "addr:state": "CA",
+        "addr:street": "Woodside Road",
+        "amenity": "library",
+        "ele": "118",
+        "gnis:feature_id": "1786207",
+        "internet_access": "wlan",
+        "name": "Woodside Branch San Mateo County Library",
+        "opening_hours": "Mo-Th 11:00-19:00; Fr,Sa 11:00-17:00",
+        "phone": "+1-650-851-0147",
+        "source": "USGS Geonames",
+        "website": "https://smcl.org/locations/1W/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368169996,
+      "lat": 37.3819277,
+      "lon": -122.2298959,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "138",
+        "gnis:feature_id": "1786280",
+        "name": "Portola Valley Branch San Mateo County Library",
+        "source": "USGS Geonames",
+        "wikidata": "Q66363003"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170001,
+      "lat": 37.4593024,
+      "lon": -122.1681293,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "16",
+        "gnis:feature_id": "1786234",
+        "name": "McKeon Memorial Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170012,
+      "lat": 37.4664994,
+      "lon": -122.2431104,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2140",
+        "addr:postcode": "94061",
+        "addr:state": "CA",
+        "addr:street": "Euclid Avenue",
+        "amenity": "library",
+        "ele": "18",
+        "gnis:feature_id": "1786294",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Schaberg Branch Redwood City Public Library",
+        "opening_hours": "Mo-Th 10:00-19:00; Sa 10:00-17:00; PH off",
+        "phone": "+1-650-780-7010",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170021,
+      "lat": 37.5036158,
+      "lon": -122.2623329,
+      "tags": {
+        "addr:city": "San Carlos",
+        "addr:housenumber": "610",
+        "addr:postcode": "94070",
+        "addr:street": "Elm Street",
+        "amenity": "library",
+        "ele": "15",
+        "gnis:feature_id": "1785969",
+        "name": "San Carlos Branch San Mateo County Library",
+        "opening_hours": "Mo-Th 10:00-20:00; Fr-Su 10:00-17:00",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170032,
+      "lat": 37.5088328,
+      "lon": -122.2931762,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "changing_table": "yes",
+        "changing_table:count": "1",
+        "changing_table:location": "female_toilet",
+        "ele": "52",
+        "gnis:feature_id": "1785891",
+        "name": "Belmont Branch San Mateo County Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170147,
+      "lat": 37.3775957,
+      "lon": -122.043276,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "34",
+        "gnis:feature_id": "1828513",
+        "internet_access": "wlan",
+        "name": "Saint Thomas Episcopal Church Library",
+        "opening_hours": "Tu-Fr 10:00-13:00,14:00-15:00; Su 12:00-13:00",
+        "operator": "Saint Thomas Episcopal Church",
+        "operator:type": "religious",
+        "source": "USGS Geonames",
+        "website": "https://www.stthomas-svale.org/library-episcopal-resource-center/"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170150,
+      "lat": 37.4296617,
+      "lon": -122.106352,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "3",
+        "gnis:feature_id": "1828637",
+        "name": "Pacific Graduate School of Psychological Research Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170458,
+      "lat": 37.4446393,
+      "lon": -122.1336143,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "5",
+        "gnis:feature_id": "1828444",
+        "name": "First Congregational Church Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 368170459,
+      "lat": 37.4493832,
+      "lon": -122.1605199,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "ele": "16",
+        "gnis:feature_id": "1828440",
+        "name": "Center for Continuing Study of California Economy Library",
+        "source": "USGS Geonames"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1260283177,
+      "lat": 37.4568845,
+      "lon": -122.1704637,
+      "tags": {
+        "amenity": "library",
+        "name": "USGS Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 1781829281,
+      "lat": 37.4327332,
+      "lon": -122.1755,
+      "tags": {
+        "amenity": "library",
+        "name": "Lane Medical Library",
+        "source": "personal visit"
+      },
+      "type": "node"
+    },
+    {
+      "id": 3445812317,
+      "lat": 37.4264351,
+      "lon": -122.1726434,
+      "tags": {
+        "amenity": "library",
+        "name": "Branner Earth Sciences Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4608063472,
+      "lat": 37.3949448,
+      "lon": -122.0187511,
+      "tags": {
+        "amenity": "library",
+        "name": "Columbia Neighborhood center library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4732910085,
+      "lat": 37.430686,
+      "lon": -122.1714235,
+      "tags": {
+        "amenity": "library",
+        "name": "Robin Li and Melissa Ma Science Library",
+        "opening_hours:url": "https://library.stanford.edu/science/using-library/hours-and-location"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4768549821,
+      "lat": 37.4268641,
+      "lon": -122.167779,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "557",
+        "addr:postcode": "94305",
+        "addr:state": "CA",
+        "addr:street": "Escondido Mall",
+        "amenity": "library",
+        "level": "3",
+        "name": "David Rumsey Map Center",
+        "operator": "Stanford University",
+        "operator:wikidata": "Q41506",
+        "phone": "+1-650-498-8698",
+        "website": "https://library.stanford.edu/libraries/david-rumsey-map-center",
+        "wikidata": "Q124416474"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4846515988,
+      "lat": 37.4241944,
+      "lon": -122.1676434,
+      "tags": {
+        "amenity": "library",
+        "name": "Robert Crown Law Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4892917223,
+      "lat": 37.426415,
+      "lon": -122.1725183,
+      "tags": {
+        "amenity": "library",
+        "name": "Stanford Geospatial Center",
+        "operator": "Stanford Libraries"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5206903613,
+      "lat": 37.4279242,
+      "lon": -122.1712335,
+      "tags": {
+        "amenity": "library",
+        "name": "Tanner Philosophy Library",
+        "website": "http://library.stanford.edu/libraries/philosophy/about"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5555953384,
+      "lat": 37.4283546,
+      "lon": -122.1693194,
+      "tags": {
+        "amenity": "library",
+        "name": "Mendenhall Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 5975640248,
+      "lat": 37.3724771,
+      "lon": -122.1068041,
+      "tags": {
+        "amenity": "library",
+        "name": "Covington School Library",
+        "operator": "Los Altos School District"
+      },
+      "type": "node"
+    },
+    {
+      "id": 7439173023,
+      "lat": 37.4264593,
+      "lon": -122.1727583,
+      "tags": {
+        "amenity": "library",
+        "name": "Stanford Map Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8281625768,
+      "lat": 37.4144545,
+      "lon": -122.0580656,
+      "tags": {
+        "amenity": "library",
+        "name": "NASA Harold P. Klein Life Sciences Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8281625769,
+      "lat": 37.4135981,
+      "lon": -122.0622493,
+      "tags": {
+        "amenity": "library",
+        "name": "NASA Technical Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 8468035647,
+      "lat": 37.5597555,
+      "lon": -122.2485274,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "1450",
+        "addr:postcode": "94404",
+        "addr:state": "CA",
+        "addr:street": "Tarpon Street",
+        "amenity": "library",
+        "internet_access": "yes",
+        "name": "Bowditch Middle School Library"
+      },
+      "type": "node"
+    },
+    {
+      "id": 9200317087,
+      "lat": 37.4264666,
+      "lon": -122.172572,
+      "tags": {
+        "amenity": "library",
+        "name": "Stanford Geospatial Center"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11880554552,
+      "lat": 37.4489374,
+      "lon": -122.2656222,
+      "tags": {
+        "amenity": "library",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Ca\u00f1ada College Library",
+        "operator": "Ca\u00f1ada College"
+      },
+      "type": "node"
+    },
+    {
+      "id": 13064887849,
+      "lat": 37.34235,
+      "lon": -122.0816963,
+      "tags": {
+        "access": "private",
+        "amenity": "library",
+        "operator": "Montclaire Elementary School",
+        "operator:type": "public"
+      },
+      "type": "node"
+    },
+    {
+      "center": {
+        "lat": 37.359641,
+        "lon": -122.0677069
+      },
+      "id": 28615785,
+      "tags": {
+        "access": "private",
+        "amenity": "library",
+        "building": "school",
+        "layer": "1",
+        "name": "Mountain View High School Library",
+        "operator": "Mountain View High School",
+        "operator:type": "public",
+        "operator:wikidata": "Q6925364"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3808742,
+        "lon": -122.113313
+      },
+      "id": 28671905,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "13",
+        "addr:postcode": "94022",
+        "addr:state": "CA",
+        "addr:street": "South San Antonio Road",
+        "amenity": "library",
+        "building": "yes",
+        "email": "los_altos_manager@sccl.org",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Los Altos Library",
+        "opening_hours": "Mo-Th 10:00-21:00; Fr-Su 10:00-19:00",
+        "operator": "Santa Clara County Library District",
+        "operator:type": "public",
+        "operator:wikidata": "Q181372",
+        "phone": "+1-650-948-7683",
+        "website": "https://www.sccl.org/Locations/Los-Altos",
+        "wikidata": "Q6681900"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3618646,
+        "lon": -122.1293519
+      },
+      "id": 30913329,
+      "tags": {
+        "alt_name": "Building 3500",
+        "amenity": "library",
+        "building": "college",
+        "name": "Hubert H. Semans Library",
+        "name:etymology": "Hubert H. Semans",
+        "operator": "Foothill College",
+        "operator:type": "public",
+        "operator:wikidata": "Q5466480",
+        "ref": "3500",
+        "website": "https://foothill.edu/library/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4540707,
+        "lon": -122.1796881
+      },
+      "id": 35602842,
+      "tags": {
+        "addr:housenumber": "800",
+        "addr:state": "CA",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "21",
+        "gnis:feature_id": "1669647",
+        "name": "Menlo Park Central Library",
+        "source": "USGS Geonames"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.353152,
+        "lon": -122.0341186
+      },
+      "id": 45758783,
+      "tags": {
+        "access": "private",
+        "amenity": "library",
+        "building": "school",
+        "name": "Fremont High School Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3719467,
+        "lon": -122.0390244
+      },
+      "id": 47286717,
+      "tags": {
+        "addr:city": "Sunnyvale",
+        "addr:housenumber": "665",
+        "addr:postcode": "94086",
+        "addr:state": "CA",
+        "addr:street": "West Olive Avenue",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "building": "yes",
+        "check_date:opening_hours": "2025-05-03",
+        "contact:facebook": "sunnyvalelibrary",
+        "contact:instagram": "sunnyvalelibrary",
+        "contact:twitter": "sunnyvalelib",
+        "gnis:feature_id": "1830451",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Sunnyvale Public Library",
+        "opening_hours": "Mo-Th 10:00-21:00; Fr,Sa 10:00-18:00; Su 13:00-18:00",
+        "operator": "City of Sunnyvale",
+        "operator:type": "public",
+        "phone": "+1 408 7307300",
+        "start_date": "1914",
+        "website": "https://www.library.sunnyvale.ca.gov/",
+        "wheelchair": "yes",
+        "wikidata": "Q7640934",
+        "wikipedia": "en:Sunnyvale Public Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4438772,
+        "lon": -122.1591921
+      },
+      "id": 68745087,
+      "tags": {
+        "addr:housenumber": "270",
+        "addr:street": "Forest Avenue",
+        "amenity": "library",
+        "building": "yes",
+        "check_date:opening_hours": "2024-03-30",
+        "ele": "16",
+        "gnis:feature_id": "1669756",
+        "name": "Palo Alto Downtown Library",
+        "opening_hours": "Tu-Sa 10:00-18:00",
+        "source": "USGS Geonames",
+        "wikidata": "Q66375422"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5088415,
+        "lon": -122.2932435
+      },
+      "id": 93416713,
+      "tags": {
+        "amenity": "library",
+        "building": "yes"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5056091,
+        "lon": -122.2894677
+      },
+      "id": 93417852,
+      "tags": {
+        "amenity": "library",
+        "building": "school",
+        "name": "Carlmont High School Library",
+        "source": "Yahoo"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4762482,
+        "lon": -122.1612255
+      },
+      "id": 123525465,
+      "tags": {
+        "addr:housenumber": "413",
+        "amenity": "library",
+        "building": "yes",
+        "name": "Belle Haven Community Library",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4554038,
+        "lon": -122.1917814
+      },
+      "id": 129478620,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "21",
+        "gnis:feature_id": "1786163",
+        "name": "Bowman Library",
+        "source": "USGS Geonames;bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4773673,
+        "lon": -122.2141583
+      },
+      "id": 130839448,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "2510",
+        "addr:postcode": "94063",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "6",
+        "gnis:feature_id": "1786261",
+        "name": "Fair Oaks Branch Redwood City Public Library",
+        "source": "USGS Geonames"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5303405,
+        "lon": -122.2586664
+      },
+      "id": 138890844,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "399",
+        "addr:postcode": "94065",
+        "addr:street": "Marine Parkway",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "name": "Redwood Shores Branch Library",
+        "opening_hours": "Mo-Th 10:00-20:00; Sa 10:00-17:00; Su 12:00-17:00",
+        "operator": "Redwood City",
+        "operator:type": "public",
+        "phone": "+1-650-780-5740",
+        "website": "http://Redwood City.org/library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3903045,
+        "lon": -122.0834382
+      },
+      "id": 148259758,
+      "tags": {
+        "addr:city": "Mountain View",
+        "addr:housenumber": "585",
+        "addr:postcode": "94041",
+        "addr:state": "CA",
+        "addr:street": "Franklin Street",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "building": "library",
+        "contact:facebook": "MVPLibrary",
+        "contact:instagram": "mvpubliclibrary",
+        "contact:twitter": "mvpubliclibrary",
+        "contact:youtube": "https://www.youtube.com/user/MVPublicLibrary",
+        "email": "library.customerservice@mountainview.gov",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "cmvlib",
+        "name": "Mountain View Public Library",
+        "opening_hours": "Mo-Th 10:00-21:00; Fr-Sa 10:00-18:00; Su 13:00-17:00; PH off",
+        "operator": "City of Mountain View",
+        "operator:type": "public",
+        "operator:wikidata": "Q486860",
+        "phone": "+1-650-903-6887",
+        "ref:isil": "US-cmv",
+        "website": "https://www.mountainview.gov/depts/library/default.asp",
+        "wheelchair": "yes",
+        "wikipedia": "en:Mountain View, California#Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4233732,
+        "lon": -122.1486797
+      },
+      "id": 160686211,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "2600",
+        "addr:postcode": "94306",
+        "addr:street": "Wellesley Avenue",
+        "amenity": "library",
+        "building": "yes",
+        "name": "College Terrace Library",
+        "phone": "+1-650-329-2436",
+        "wikidata": "Q66375416"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4449759,
+        "lon": -122.1390729
+      },
+      "id": 231246596,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1213",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Newell Road",
+        "alt_name": "Palo Alto Main Library",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "7",
+        "gnis:feature_id": "1669757",
+        "name": "Rinconada Library",
+        "operator": "Palo Alto City Library",
+        "operator:type": "public",
+        "operator:wikidata": "Q57733664",
+        "paloalto_ca:id": "13802",
+        "source": "USGS Geonames",
+        "wikidata": "Q66375424"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4301525,
+        "lon": -122.154999
+      },
+      "id": 232715643,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "691",
+        "addr:state": "CA",
+        "addr:street": "Pampas Lane",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "16",
+        "gnis:feature_id": "1669784",
+        "name": "Stanford Auxiliary Library",
+        "paloalto_ca:id": "29547",
+        "source": "USGS Geonames"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4292003,
+        "lon": -122.1673247
+      },
+      "id": 232805685,
+      "tags": {
+        "addr:city": "Stanford",
+        "addr:housenumber": "518",
+        "addr:street": "Memorial Way",
+        "amenity": "library",
+        "building": "university",
+        "building:levels": "4",
+        "name": "Lathrop Library",
+        "old_name": "Stanford Graduate School of Business",
+        "paloalto_ca:id": "29622",
+        "source": "City of Palo Alto CA 0713",
+        "wikidata": "Q18153439"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4807763,
+        "lon": -122.2024185
+      },
+      "id": 239257066,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "3004",
+        "addr:street": "Spring Street",
+        "amenity": "library",
+        "building": "yes",
+        "name": "Western Philatelic Library",
+        "redwood_city_ca:addr_id": "5756",
+        "redwood_city_ca:bldg_id": "31994",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4872845,
+        "lon": -122.2305478
+      },
+      "id": 240211833,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "710",
+        "addr:street": "Hamilton Street",
+        "amenity": "library",
+        "building": "yes",
+        "check_date": "2024-06-06",
+        "name": "San Mateo County Law Library",
+        "opening_hours": "Mo-Fr 09:00-15:00; Sa 11:00-15:00",
+        "redwood_city_ca:addr_id": "14568",
+        "redwood_city_ca:bld_gid": "32743",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4838847,
+        "lon": -122.2274475
+      },
+      "id": 240212005,
+      "tags": {
+        "addr:city": "Redwood City",
+        "addr:housenumber": "1050",
+        "addr:postcode": "94063",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "library",
+        "building": "civic",
+        "check_date": "2025-02-17",
+        "ele": "4",
+        "gnis:feature_id": "1786287",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Redwood City Public Library",
+        "opening_hours": "Mo-Th 10:00-21:00; Fr-Sat 10:00-17:00; Su 12:00-17:00; PH off",
+        "redwood_city_ca:addr_id": "1114",
+        "redwood_city_ca:bld_gid": "32950",
+        "source": "City of Redwood City, CA 1013"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4701535,
+        "lon": -122.2015573
+      },
+      "id": 259443485,
+      "tags": {
+        "addr:city": "Menlo Park",
+        "addr:housenumber": "3600",
+        "addr:postcode": "94025",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "library",
+        "building": "yes",
+        "name": "Garfield Community School Library",
+        "source": "bing"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3442472,
+        "lon": -122.0754765
+      },
+      "id": 261158084,
+      "tags": {
+        "addr:city": "Los Altos",
+        "addr:housenumber": "1975",
+        "addr:postcode": "94024",
+        "addr:state": "CA",
+        "addr:street": "Grant Road",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "71",
+        "email": "los_altos_manager@sccl.org",
+        "gnis:feature_id": "1828713",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Woodland Branch Library",
+        "old_name": "Los Altos-Woodland Branch Santa Clara County Free Library",
+        "opening_hours": "Mo-We 11:00-20:00; Th-Su 11:00-17:00; PH off",
+        "operator": "Santa Clara County Library District",
+        "operator:type": "public",
+        "operator:wikidata": "Q181372",
+        "phone": "+1-650-969-6030",
+        "source": "USGS Geonames",
+        "website": "https://sccld.org/locations/WO/",
+        "wikidata": "Q66375494"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4222049,
+        "lon": -122.1127347
+      },
+      "id": 325147938,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "3700",
+        "addr:postcode": "94303",
+        "addr:state": "CA",
+        "addr:street": "Middlefield Road",
+        "amenity": "library",
+        "building": "yes",
+        "name": "Mitchell Park Library",
+        "operator": "Palo Alto City Library",
+        "operator:type": "public",
+        "operator:wikidata": "Q57733664",
+        "wikidata": "Q137994436"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3371082,
+        "lon": -122.0489338
+      },
+      "id": 364586820,
+      "tags": {
+        "amenity": "library",
+        "building": "school",
+        "height": "6.7",
+        "library": "academic",
+        "name": "Homestead High School Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3854008,
+        "lon": -122.1084688
+      },
+      "id": 380981115,
+      "tags": {
+        "amenity": "library",
+        "building": "yes",
+        "name": "Library, Tutorial Center, College and Career Center"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5175365,
+        "lon": -122.2847263
+      },
+      "id": 391681834,
+      "tags": {
+        "amenity": "library",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Gellert Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4448179,
+        "lon": -122.1452687
+      },
+      "id": 396435450,
+      "tags": {
+        "addr:city": "Palo Alto",
+        "addr:housenumber": "1276",
+        "addr:state": "CA",
+        "addr:street": "Harriet Street",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "9",
+        "gnis:feature_id": "1669753",
+        "library": "children",
+        "name": "Palo Alto Children\u2019s Library",
+        "operator": "Palo Alto City Library",
+        "operator:type": "public",
+        "operator:wikidata": "Q57733664",
+        "paloalto_ca:id": "16455",
+        "source": "USGS Geonames",
+        "website": "https://library.cityofpaloalto.org/locations/C/",
+        "wikidata": "Q66375420"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.558543,
+        "lon": -122.2703517
+      },
+      "id": 722828802,
+      "tags": {
+        "addr:city": "Foster City",
+        "addr:housenumber": "1000",
+        "addr:postcode": "94404",
+        "addr:street": "East Hillsdale Boulevard",
+        "amenity": "library",
+        "building": "yes",
+        "name": "Foster City Library",
+        "opening_hours": "Mo-We 10:00-21:00; Th,Fr 10:00-18:00; Sa 10:00-17:00; Su 13:00-17:00",
+        "operator": "San Mateo County Library",
+        "website": "https://smcl.org/"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.5362796,
+        "lon": -122.0302312
+      },
+      "id": 1029614519,
+      "tags": {
+        "addr:housenumber": "6104;6116;6128",
+        "addr:street": "Thornton Avenue",
+        "amenity": "library",
+        "building": "yes",
+        "name": "Newark Library"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4631586,
+        "lon": -122.1966962
+      },
+      "id": 1218373386,
+      "tags": {
+        "addr:state": "CA",
+        "amenity": "library",
+        "building": "yes",
+        "ele": "17",
+        "gnis:feature_id": "1786212",
+        "layer": "1",
+        "name": "Atherton Branch San Mateo County Library",
+        "source": "USGS Geonames"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.4267457,
+        "lon": -122.1672835
+      },
+      "id": 1339364839,
+      "tags": {
+        "access": "permissive",
+        "addr:city": "Stanford",
+        "addr:housenumber": "557",
+        "addr:postcode": "94305",
+        "addr:state": "CA",
+        "addr:street": "Escondido Mall",
+        "amenity": "library",
+        "ele": "21",
+        "gnis:feature_id": "1669675",
+        "loc_name": "Green Library",
+        "name": "Cecil H. Green Library",
+        "operator": "Stanford University Libraries",
+        "operator:type": "university",
+        "operator:wikidata": "Q7598806",
+        "wikidata": "Q4405931"
+      },
+      "type": "way"
+    },
+    {
+      "center": {
+        "lat": 37.3688272,
+        "lon": -122.0261555
+      },
+      "id": 1344980589,
+      "tags": {
+        "amenity": "library",
+        "building": "school"
+      },
+      "type": "way"
+    }
+  ],
+  "generator": "Overpass API 0.7.62.10 2d4cfc48",
+  "osm3s": {
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+    "timestamp_osm_base": "2026-03-03T03:15:56Z"
+  },
+  "version": 0.6
+}
